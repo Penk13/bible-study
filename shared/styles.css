@@ -660,7 +660,7 @@ p.callout { font-weight: 700; color: var(--heading); text-align: center; border-
 
 .verse-stream-head {
   display: flex;
-  align-items: baseline;
+  align-items: center;
   gap: 0.55rem;
   margin-bottom: 0.35rem;
   font-family: var(--font-sans);
@@ -677,6 +677,31 @@ p.callout { font-weight: 700; color: var(--heading); text-align: center; border-
   font-size: 0.94rem;
   font-weight: 700;
   color: var(--heading);
+}
+
+.verse-stream-flip {
+  margin-left: auto;
+  flex: none;
+  min-height: 28px;
+  padding: 0.15rem 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--muted);
+  font: 700 0.72rem var(--font-sans);
+  letter-spacing: 0.03em;
+  cursor: pointer;
+}
+
+.verse-stream-flip:hover {
+  border-color: var(--accent-line);
+  color: var(--accent);
+}
+
+.verse-stream-flip.is-overridden {
+  background: var(--accent-soft);
+  border-color: var(--accent-line);
+  color: var(--accent);
 }
 
 .verse-stream-text {
@@ -734,7 +759,7 @@ p.callout { font-weight: 700; color: var(--heading); text-align: center; border-
 .verse-stream-details[open] > .verse-stream-summary { margin-bottom: 0.5rem; }
 
 @media print {
-  .bar, .pager, .search, #reading-progress, .verses-toolbar .verse-tabs { display: none; }
+  .bar, .pager, .search, #reading-progress, .verses-toolbar .verse-tabs, .verse-stream-flip { display: none; }
   .verses-toolbar { position: static; }
   .q .answer { display: block; }
 }

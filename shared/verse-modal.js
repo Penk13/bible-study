@@ -397,34 +397,99 @@
     list.before(toolbar);
 
     const dict = window.BIBLE_VERSES_NKJV || {};
+    const itemOverrides = new Map();
+
+    function nextFlipLang(curLang) {
+      if (streamLang === "both") {
+        if (curLang === "both") return "nkjv";
+        if (curLang === "nkjv") return "tb2";
+        return "both";
+      }
+      return curLang === "nkjv" ? "tb2" : "nkjv";
+    }
+
+    function flipLabel(curLang) {
+      if (streamLang === "both") {
+        if (curLang === "both") return "NKJV only";
+        if (curLang === "nkjv") return "TB2 only";
+        return "Show Both";
+      }
+      return curLang === "nkjv" ? "Show TB2" : "Show NKJV";
+    }
+
+    function renderStreamItem(item, idx) {
+      const refKey = item.getAttribute("data-ref") || "";
+      const data = dict[refKey];
+      const itemLang = itemOverrides.get(idx) || streamLang;
+      const existingDetails = item.querySelector(".verse-stream-details");
+      const wasOpen = existingDetails ? existingDetails.open : true;
+
+      item.className = "verse-stream-item";
+      const numText = String(idx + 1).padStart(2, "0");
+      const flipBtn = el("button", {
+        type: "button",
+        className: itemOverrides.has(idx) ? "verse-stream-flip is-overridden" : "verse-stream-flip",
+        textContent: flipLabel(itemLang)
+      });
+      flipBtn.setAttribute("aria-label", `${flipLabel(itemLang)} for ${refKey}`);
+      flipBtn.addEventListener("click", () => {
+        const nextLang = nextFlipLang(itemLang);
+        if (nextLang === streamLang) {
+          itemOverrides.delete(idx);
+        } else {
+          itemOverrides.set(idx, nextLang);
+        }
+        renderStreamItem(item, idx);
+      });
+
+      const head = el("div", { className: "verse-stream-head" }, [
+        el("span", { className: "verse-stream-num", textContent: numText }),
+        el("span", { className: "verse-stream-ref", textContent: formatStreamHeading(data, refKey, itemLang) }),
+        flipBtn
+      ]);
+      const bodyNodes = buildStreamBody(data, refKey, itemLang);
+      if (bodyNodes[0] && bodyNodes[0].classList && bodyNodes[0].classList.contains("verse-stream-details")) {
+        bodyNodes[0].open = wasOpen;
+      }
+      item.replaceChildren(head, ...bodyNodes);
+    }
 
     function renderStream() {
       tabs.forEach(tab => {
         tab.setAttribute("aria-pressed", String(tab.dataset.lang === streamLang));
       });
-      items.forEach((item, idx) => {
-        const refKey = item.getAttribute("data-ref") || "";
-        const data = dict[refKey];
-        item.className = "verse-stream-item";
-        const numText = String(idx + 1).padStart(2, "0");
-        const head = el("div", { className: "verse-stream-head" }, [
-          el("span", { className: "verse-stream-num", textContent: numText }),
-          el("span", { className: "verse-stream-ref", textContent: formatStreamHeading(data, refKey, streamLang) })
-        ]);
-        item.replaceChildren(head, ...buildStreamBody(data, refKey, streamLang));
-      });
+      items.forEach((item, idx) => renderStreamItem(item, idx));
+    }
+
+    function getAnchorItem() {
+      const toolbarBottom = toolbar.getBoundingClientRect().bottom;
+      for (const item of items) {
+        const rect = item.getBoundingClientRect();
+        if (rect.bottom > toolbarBottom + 6) {
+          return { item, offsetTop: rect.top };
+        }
+      }
+      return null;
     }
 
     tabs.forEach(tab => {
       tab.addEventListener("click", () => {
         const nextLang = tab.dataset.lang;
         if (!nextLang || nextLang === streamLang) return;
+        const anchor = getAnchorItem();
         streamLang = nextLang;
+        itemOverrides.clear();
         saveStreamLang(streamLang);
         if (streamLang === "nkjv" || streamLang === "tb2") {
           currentLang = streamLang;
         }
         renderStream();
+        if (anchor) {
+          const delta = anchor.item.getBoundingClientRect().top - anchor.offsetTop;
+          if (Math.abs(delta) > 1) {
+            window.scrollBy(0, delta);
+          }
+        }
       });
     });
 
