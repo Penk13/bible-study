@@ -25,9 +25,22 @@ page-head     eyebrow · h1 · dek · key verses
 recap         Rapid recall — 3–5 bullets
 section × 2–4 h2 · p · one component
 reflect       3–5 questions, each opens to an answer
-verses-stream Scriptures in original message order (optional / companion view)
+verses-stream Scriptures in original message order — every cited ref, in order
 pager         ← Previous      Next →
 ```
+
+Every section above is required on every message page, `verses-stream` included.
+
+### Scriptures in Message Order (`verses-stream`)
+
+Required. One `<li data-ref>` per Scripture citation in the original bibleread.online message, top to bottom, Scripture Reading line first:
+
+- Keep repeats: cited twice → listed twice.
+- Resolve bare refs to full ones: `(1:7)` in Romans → `Romans 1:7`; "verse 13" → current chapter.
+- Split lists: `Rom. 5:17, 21; 8:2` → `Romans 5:17`, `Romans 5:21`, `Romans 8:2`.
+- Whole chapter cited ("Romans 8", "chapter 8") → `Romans 8`.
+- One chapter per row at most. Split multi-chapter refs: `Romans 5-8` → `Romans 5`, `Romans 6`, `Romans 7`, `Romans 8`; `Romans 5:12-6:23` → `Romans 5:12-21`, `Romans 6`.
+- Hyphen in `data-ref` (`Romans 8:2-6`); every key must exist in `shared/verses.js`.
 
 ## Full page
 
