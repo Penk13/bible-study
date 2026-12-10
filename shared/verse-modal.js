@@ -289,10 +289,157 @@
     }
   });
 
-  // Initialize reading progress on DOM load
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", initReadingProgress);
-  } else {
+  // 3. Scriptures in Message Order (Scripture Stream)
+  const STREAM_LANG_KEY = "ls-verse-stream-lang";
+
+  function readSavedStreamLang() {
+    try {
+      const saved = localStorage.getItem(STREAM_LANG_KEY);
+      if (saved === "nkjv" || saved === "tb2" || saved === "both") return saved;
+    } catch (_) {}
+    return "nkjv";
+  }
+
+  function saveStreamLang(lang) {
+    try { localStorage.setItem(STREAM_LANG_KEY, lang); } catch (_) {}
+  }
+
+  function formatStreamHeading(data, refKey, lang) {
+    const enRef = (data && data.ref) || refKey;
+    const idRef = (data && data.refTB2) || convertToIndonesianRef(enRef);
+    if (lang === "tb2") return idRef;
+    if (lang === "both") return `${enRef} · ${idRef}`;
+    return enRef;
+  }
+
+  function isPassageText(text) {
+    return typeof text === "string" && text.includes("\n");
+  }
+
+  function makeStreamPara(text, langLabel) {
+    const cls = isPassageText(text) ? "verse-stream-text is-passage" : "verse-stream-text";
+    if (!langLabel) return el("p", { className: cls, textContent: text });
+    const labelText = isPassageText(text) ? `${langLabel}\n` : langLabel;
+    return el("p", { className: cls }, [
+      el("span", { className: "verse-stream-lang", textContent: labelText }),
+      text
+    ]);
+  }
+
+  function buildStreamBody(data, refKey, lang) {
+    if (!data) {
+      return [el("p", { className: "verse-stream-text", textContent: `Verse text for ${refKey} is unavailable.` })];
+    }
+
+    let nodes;
+    let sampleText = data.text || "";
+    if (lang === "tb2") {
+      if (data.tb2) {
+        sampleText = data.tb2;
+        nodes = [makeStreamPara(data.tb2)];
+      } else {
+        nodes = [
+          makeStreamPara(data.text),
+          el("p", { className: "verse-modal-note", textContent: "Terjemahan TB2 belum tersedia — menampilkan NKJV." })
+        ];
+      }
+    } else if (lang === "both") {
+      nodes = [makeStreamPara(data.text, "NKJV")];
+      if (data.tb2) nodes.push(makeStreamPara(data.tb2, "TB2"));
+    } else {
+      nodes = [makeStreamPara(data.text)];
+    }
+
+    if (isPassageText(sampleText)) {
+      const verseLines = sampleText.split("\n").filter(l => /^\d+\s/.test(l)).length;
+      const chapLines = sampleText.split("\n").filter(l => /^(Chapter|Pasal)\s+\d+/.test(l)).length;
+      const label = chapLines > 1
+        ? `Full section (${chapLines} chapters, ${verseLines} verses)`
+        : `Full passage (${verseLines} verses)`;
+      const details = el("details", { className: "verse-stream-details", open: true }, [
+        el("summary", { className: "verse-stream-summary", textContent: label }),
+        ...nodes
+      ]);
+      return [details];
+    }
+
+    return nodes;
+  }
+
+  function initVerseStream() {
+    const section = document.querySelector(".verses-stream");
+    const list = section && section.querySelector(".verse-stream");
+    if (!section || !list) return;
+
+    const items = Array.from(list.querySelectorAll("li[data-ref]"));
+    if (!items.length) return;
+
+    let streamLang = readSavedStreamLang();
+    if (streamLang === "nkjv" || streamLang === "tb2") {
+      currentLang = streamLang;
+    }
+
+    const toolbar = el("div", { className: "verses-toolbar" }, [
+      el("span", { className: "verses-count", textContent: `${items.length} ${items.length === 1 ? "reference" : "references"}` }),
+      el("span", { className: "verse-tabs", role: "group" }, [
+        el("button", { type: "button", className: "verse-tab", textContent: "NKJV" }),
+        el("button", { type: "button", className: "verse-tab", textContent: "TB2" }),
+        el("button", { type: "button", className: "verse-tab", textContent: "Both" })
+      ])
+    ]);
+    toolbar.querySelector(".verse-tabs").setAttribute("aria-label", "Scriptures translation");
+
+    const tabLangs = ["nkjv", "tb2", "both"];
+    const tabs = Array.from(toolbar.querySelectorAll(".verse-tab"));
+    tabs.forEach((tab, idx) => {
+      tab.dataset.lang = tabLangs[idx];
+    });
+    list.before(toolbar);
+
+    const dict = window.BIBLE_VERSES_NKJV || {};
+
+    function renderStream() {
+      tabs.forEach(tab => {
+        tab.setAttribute("aria-pressed", String(tab.dataset.lang === streamLang));
+      });
+      items.forEach((item, idx) => {
+        const refKey = item.getAttribute("data-ref") || "";
+        const data = dict[refKey];
+        item.className = "verse-stream-item";
+        const numText = String(idx + 1).padStart(2, "0");
+        const head = el("div", { className: "verse-stream-head" }, [
+          el("span", { className: "verse-stream-num", textContent: numText }),
+          el("span", { className: "verse-stream-ref", textContent: formatStreamHeading(data, refKey, streamLang) })
+        ]);
+        item.replaceChildren(head, ...buildStreamBody(data, refKey, streamLang));
+      });
+    }
+
+    tabs.forEach(tab => {
+      tab.addEventListener("click", () => {
+        const nextLang = tab.dataset.lang;
+        if (!nextLang || nextLang === streamLang) return;
+        streamLang = nextLang;
+        saveStreamLang(streamLang);
+        if (streamLang === "nkjv" || streamLang === "tb2") {
+          currentLang = streamLang;
+        }
+        renderStream();
+      });
+    });
+
+    renderStream();
+  }
+
+  // Initialize reading progress & verse stream on DOM load
+  function initPage() {
     initReadingProgress();
+    initVerseStream();
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initPage);
+  } else {
+    initPage();
   }
 })();

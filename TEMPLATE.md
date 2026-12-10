@@ -25,6 +25,7 @@ page-head     eyebrow · h1 · dek · key verses
 recap         Rapid recall — 3–5 bullets
 section × 2–4 h2 · p · one component
 reflect       3–5 questions, each opens to an answer
+verses-stream Scriptures in original message order (optional / companion view)
 pager         ← Previous      Next →
 ```
 
@@ -89,6 +90,14 @@ pager         ← Previous      Next →
           </div>
         </details>
       </div>
+    </section>
+
+    <section class="verses-stream" id="scriptures" aria-label="Scriptures in message order">
+      <h2>Scriptures in Message Order</h2>
+      <p class="dek">All verses and passages cited in the original message, in exact order of appearance.</p>
+      <ol class="verse-stream">
+        <li data-ref="Hebrews 2:3"></li>
+      </ol>
     </section>
 
     <nav class="pager" aria-label="Messages">

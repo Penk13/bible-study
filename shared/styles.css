@@ -607,7 +607,134 @@ p.callout { font-weight: 700; color: var(--heading); text-align: center; border-
   *, *::before, *::after { transition: none !important; }
 }
 
+/* ---------- Scriptures in message order (Scripture Stream) ---------- */
+
+.verses-stream { margin-top: 3rem; }
+.verses-stream h2 { margin-top: 0; }
+
+.verses-toolbar {
+  position: sticky;
+  top: calc(48px + var(--safe-top));
+  z-index: 40;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin: 0 -0.5rem 0.25rem;
+  padding: 0.5rem 0.5rem;
+  background: color-mix(in srgb, var(--bg) 90%, transparent);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+}
+
+.verses-count {
+  font-family: var(--font-sans);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.verses-toolbar .verse-tab {
+  min-width: 2.9rem;
+  padding: 0 0.65rem;
+}
+
+.verse-stream {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.verse-stream-item {
+  margin: 0;
+  padding: 1.05rem 0;
+  border-top: 1px solid var(--line);
+}
+
+.verse-stream-item:first-child { border-top: 0; }
+
+.verse-stream-head {
+  display: flex;
+  align-items: baseline;
+  gap: 0.55rem;
+  margin-bottom: 0.35rem;
+  font-family: var(--font-sans);
+}
+
+.verse-stream-num {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.verse-stream-ref {
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: var(--heading);
+}
+
+.verse-stream-text {
+  margin: 0;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: var(--text);
+}
+
+.verse-stream-text.is-passage {
+  white-space: pre-line;
+  font-size: 0.98rem;
+  line-height: 1.75;
+}
+
+.verse-stream-text + .verse-stream-text {
+  margin-top: 0.65rem;
+  padding-top: 0.65rem;
+  border-top: 1px dashed var(--line);
+  font-size: 0.98rem;
+  color: var(--muted);
+}
+
+.verse-stream-lang {
+  display: inline-block;
+  margin-right: 0.45rem;
+  font-family: var(--font-sans);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.verse-stream-details {
+  margin-top: 0.25rem;
+}
+
+.verse-stream-summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.2rem 0;
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--accent);
+  cursor: pointer;
+  list-style: none;
+}
+
+.verse-stream-summary::-webkit-details-marker { display: none; }
+.verse-stream-summary::before { content: "▸"; display: inline-block; transition: transform 150ms ease; }
+.verse-stream-details[open] > .verse-stream-summary::before { transform: rotate(90deg); }
+.verse-stream-details[open] > .verse-stream-summary { margin-bottom: 0.5rem; }
+
 @media print {
-  .bar, .pager, .search, #reading-progress { display: none; }
+  .bar, .pager, .search, #reading-progress, .verses-toolbar .verse-tabs { display: none; }
+  .verses-toolbar { position: static; }
   .q .answer { display: block; }
 }
