@@ -326,44 +326,40 @@
     ]);
   }
 
+  function getPassageMeta(data, lang) {
+    if (!data) return null;
+    const sampleText = lang === "tb2" && data.tb2 ? data.tb2 : data.text;
+    if (!isPassageText(sampleText)) return null;
+    const lines = sampleText.split("\n");
+    const verseLines = lines.filter(l => /^\d+\s/.test(l)).length;
+    const chapLines = lines.filter(l => /^(Chapter|Pasal)\s+\d+/.test(l)).length;
+    if (chapLines > 1) return `${chapLines} ch · ${verseLines} vv`;
+    if (verseLines > 0) return `${verseLines} ${verseLines === 1 ? "verse" : "verses"}`;
+    return null;
+  }
+
   function buildStreamBody(data, refKey, lang) {
     if (!data) {
       return [el("p", { className: "verse-stream-text", textContent: `Verse text for ${refKey} is unavailable.` })];
     }
 
-    let nodes;
-    let sampleText = data.text || "";
     if (lang === "tb2") {
       if (data.tb2) {
-        sampleText = data.tb2;
-        nodes = [makeStreamPara(data.tb2)];
-      } else {
-        nodes = [
-          makeStreamPara(data.text),
-          el("p", { className: "verse-modal-note", textContent: "Terjemahan TB2 belum tersedia — menampilkan NKJV." })
-        ];
+        return [makeStreamPara(data.tb2)];
       }
-    } else if (lang === "both") {
-      nodes = [makeStreamPara(data.text, "NKJV")];
+      return [
+        makeStreamPara(data.text),
+        el("p", { className: "verse-modal-note", textContent: "Terjemahan TB2 belum tersedia — menampilkan NKJV." })
+      ];
+    }
+
+    if (lang === "both") {
+      const nodes = [makeStreamPara(data.text, "NKJV")];
       if (data.tb2) nodes.push(makeStreamPara(data.tb2, "TB2"));
-    } else {
-      nodes = [makeStreamPara(data.text)];
+      return nodes;
     }
 
-    if (isPassageText(sampleText)) {
-      const verseLines = sampleText.split("\n").filter(l => /^\d+\s/.test(l)).length;
-      const chapLines = sampleText.split("\n").filter(l => /^(Chapter|Pasal)\s+\d+/.test(l)).length;
-      const label = chapLines > 1
-        ? `Full section (${chapLines} chapters, ${verseLines} verses)`
-        : `Full passage (${verseLines} verses)`;
-      const details = el("details", { className: "verse-stream-details", open: true }, [
-        el("summary", { className: "verse-stream-summary", textContent: label }),
-        ...nodes
-      ]);
-      return [details];
-    }
-
-    return nodes;
+    return [makeStreamPara(data.text)];
   }
 
   function initVerseStream() {
@@ -398,6 +394,7 @@
 
     const dict = window.BIBLE_VERSES_NKJV || {};
     const itemOverrides = new Map();
+    const expandedItems = new Set();
 
     function nextFlipLang(curLang) {
       if (streamLang === "both") {
@@ -421,37 +418,71 @@
       const refKey = item.getAttribute("data-ref") || "";
       const data = dict[refKey];
       const itemLang = itemOverrides.get(idx) || streamLang;
-      const existingDetails = item.querySelector(".verse-stream-details");
-      const wasOpen = existingDetails ? existingDetails.open : true;
+      const isOpen = expandedItems.has(idx);
 
-      item.className = "verse-stream-item";
+      item.className = isOpen ? "verse-stream-item is-open" : "verse-stream-item";
       const numText = String(idx + 1).padStart(2, "0");
-      const flipBtn = el("button", {
-        type: "button",
-        className: itemOverrides.has(idx) ? "verse-stream-flip is-overridden" : "verse-stream-flip",
-        textContent: flipLabel(itemLang)
-      });
-      flipBtn.setAttribute("aria-label", `${flipLabel(itemLang)} for ${refKey}`);
-      flipBtn.addEventListener("click", () => {
-        const nextLang = nextFlipLang(itemLang);
-        if (nextLang === streamLang) {
-          itemOverrides.delete(idx);
+
+      const toggleOpen = () => {
+        if (expandedItems.has(idx)) {
+          expandedItems.delete(idx);
         } else {
-          itemOverrides.set(idx, nextLang);
+          expandedItems.add(idx);
         }
         renderStreamItem(item, idx);
+      };
+
+      const toggleIcon = el("span", { className: "verse-stream-toggle", textContent: "▸" });
+      toggleIcon.setAttribute("aria-hidden", "true");
+
+      const headChildren = [
+        toggleIcon,
+        el("span", { className: "verse-stream-num", textContent: numText }),
+        el("span", { className: "verse-stream-ref", textContent: formatStreamHeading(data, refKey, itemLang) })
+      ];
+
+      const passageMeta = getPassageMeta(data, itemLang);
+      if (passageMeta) {
+        headChildren.push(el("span", { className: "verse-stream-badge", textContent: passageMeta }));
+      }
+
+      if (isOpen) {
+        const flipBtn = el("button", {
+          type: "button",
+          className: itemOverrides.has(idx) ? "verse-stream-flip is-overridden" : "verse-stream-flip",
+          textContent: flipLabel(itemLang)
+        });
+        flipBtn.setAttribute("aria-label", `${flipLabel(itemLang)} for ${refKey}`);
+        flipBtn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          const nextLang = nextFlipLang(itemLang);
+          if (nextLang === streamLang) {
+            itemOverrides.delete(idx);
+          } else {
+            itemOverrides.set(idx, nextLang);
+          }
+          renderStreamItem(item, idx);
+        });
+        headChildren.push(flipBtn);
+      }
+
+      const head = el("div", {
+        className: "verse-stream-head",
+        tabIndex: 0
+      }, headChildren);
+      head.setAttribute("role", "button");
+      head.setAttribute("aria-expanded", String(isOpen));
+      head.addEventListener("click", toggleOpen);
+      head.addEventListener("keydown", (e) => {
+        if (e.target.closest(".verse-stream-flip")) return;
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          toggleOpen();
+        }
       });
 
-      const head = el("div", { className: "verse-stream-head" }, [
-        el("span", { className: "verse-stream-num", textContent: numText }),
-        el("span", { className: "verse-stream-ref", textContent: formatStreamHeading(data, refKey, itemLang) }),
-        flipBtn
-      ]);
-      const bodyNodes = buildStreamBody(data, refKey, itemLang);
-      if (bodyNodes[0] && bodyNodes[0].classList && bodyNodes[0].classList.contains("verse-stream-details")) {
-        bodyNodes[0].open = wasOpen;
-      }
-      item.replaceChildren(head, ...bodyNodes);
+      const body = el("div", { className: "verse-stream-body" }, buildStreamBody(data, refKey, itemLang));
+      item.replaceChildren(head, body);
     }
 
     function renderStream() {
