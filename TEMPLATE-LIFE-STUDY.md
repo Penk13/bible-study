@@ -7,6 +7,7 @@ Page outline for one message of the *Life-Study of the Bible* by Witness Lee. Co
 ```
 bar           Life-Study / Book                         006
 page-head     eyebrow · h1 · dek · key verses
+outline       Message outline — the message's own I, II, III
 recap         Rapid recall — 3–5 bullets
 section × 2–4 h2 · p · one component
 reflect       3–5 questions, each opens to an answer
@@ -15,6 +16,8 @@ pager         ← Previous      Next →
 ```
 
 Every section above is required on every message page, `verses-stream` included (rules: [TEMPLATE.md › Scripture list rules](TEMPLATE.md#scripture-list-rules-verses-stream)).
+
+- **Message outline:** the main points of the message in its own order, taken from its headings (I, II, III). If the message has no headings, list its main movements in order. 3–7 short items; no sub-points. Pages written before this rule (Exodus, Romans, Hebrews) have no outline and are left as they are.
 
 ## Full page
 
@@ -48,6 +51,15 @@ Every section above is required on every message page, `verses-stream` included 
         <button type="button" class="verse-ref" data-ref="Hebrews 2:10">Heb. 2:10</button>
       </p>
     </header>
+
+    <figure class="figure">
+      <figcaption>Message outline</figcaption>
+      <ol>
+        <li>{{MAIN POINT I}}</li>
+        <li>{{MAIN POINT II}}</li>
+        <li>{{MAIN POINT III}}</li>
+      </ol>
+    </figure>
 
     <section class="recap" aria-label="Rapid recall">
       <h2>Rapid recall</h2>
