@@ -21,7 +21,7 @@ pager           ← Previous      Next →
 - **Number:** the eyebrow and bar use the file number (`006`), never the book's own chapter number. When the book's own label helps (Part 2, Chapter 1), put it in the dek.
 - **Key verses** are optional: many chapters have no Scripture Reading line.
 - **Sections:** 2–6. Long doctrinal chapters (*The Spiritual Man*) may need more than a message; still one component per section.
-- **Scriptures in Chapter Order** follows the same strict rules as Life-Study ([TEMPLATE.md › Scripture list rules](TEMPLATE.md#scripture-list-rules-verses-stream)). With no Scripture Reading line, start at the first citation.
+- **Scriptures in Chapter Order** follows the same strict rules as Life-Study ([TEMPLATE.md › Scripture list rules](TEMPLATE.md#scripture-list-rules-verses-stream)). With no Scripture Reading line, start at the first citation. If the chapter cites no Scripture at all (e.g. 001, Witness Lee's introduction), keep the section with an empty `<ol class="verse-stream"></ol>` and the dek "This chapter cites no Scripture references directly."
 
 ## Full page
 
@@ -115,7 +115,7 @@ pager           ← Previous      Next →
 </html>
 ```
 
-Omit `.prev` on the first chapter and `.next` on the latest one. When adding a chapter, also add a `.next` link to the previous page.
+Omit `.prev` on the first chapter and `.next` on the latest one (while a volume has a single page, leave the pager out; an empty `.pager` draws a stray border). When adding a chapter, also add a `.next` link to the previous page.
 
 ## Examine and practice
 

@@ -24,7 +24,8 @@ ROOT = Path(__file__).resolve().parent
 DIST = ROOT / "dist"
 REPO_ONLY = shutil.ignore_patterns("*.md", ".*", "Thumbs.db", "desktop.ini", "__pycache__")
 
-LINK_RE = re.compile(r'(?:href|src)="([^"#:?]+)[^"]*"')
+# Relative links only: absolute URLs (https:, mailto:, …) are skipped.
+LINK_RE = re.compile(r'(?:href|src)="(?![a-zA-Z][a-zA-Z0-9+.-]*:)([^"#?]+)[^"]*"')
 DATA_REF_RE = re.compile(r'data-ref="([^"]+)"')
 VERSE_KEY_RE = re.compile(r'^\s*"([^"]+)":\s*\{', re.M)
 VERSES_JS = ROOT / "shared" / "verses.js"
