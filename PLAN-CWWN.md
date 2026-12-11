@@ -2,7 +2,7 @@
 
 The site grows from a Life-Study-only site into a home for several collections. CWWN (Set 1) is the second collection.
 
-Status: commits 1 and 2 done; continue vol 1 from 002. Source confirmed (see [Source & volumes](#source--volumes)).
+Status: vol 1 complete (001–023); next volume: vol 2. Source confirmed (see [Source & volumes](#source--volumes)).
 
 ## Decisions
 
