@@ -2,7 +2,7 @@
 
 The site grows from a Life-Study-only site into a home for several collections. CWWN (Set 1) is the second collection.
 
-Status: vols 1 and 4 complete; next: vol 2, 3, 5, 12–14. Source confirmed (see [Source & volumes](#source--volumes)).
+Status: vols 1, 4 and 5 complete; next: vol 2, 3, 12–14. Source confirmed (see [Source & volumes](#source--volumes)).
 
 ## Decisions
 
@@ -128,7 +128,7 @@ Then continue vol 1 chapter by chapter.
 | `cwwn-set-1-vol-02` | Vol. 2 · The Word of the Cross | 11 | `https://bibleread.online/all-books-by-Watchman-Nee-and-Witness-Lee/book-collected-works-of-watchman-nee-the-set-1-vol-02-the-word-of-the-cross-Watchman-Nee-read-online/` |
 | `cwwn-set-1-vol-03` | Vol. 3 · The Christian (1) | 9 | `https://bibleread.online/all-books-by-Watchman-Nee-and-Witness-Lee/book-collected-works-of-watchman-nee-the-set-1-vol-03-the-christian-1-Watchman-Nee-read-online/` |
 | `cwwn-set-1-vol-04` | Vol. 4 · The Christian (2) | 5 | `https://bibleread.online/all-books-by-Watchman-Nee-and-Witness-Lee/book-collected-works-of-watchman-nee-the-set-1-vol-04-the-christian-2-Watchman-Nee-read-online/` (pattern from vol 3; unverified, site returned 500) |
-| `cwwn-set-1-vol-05` | Vol. 5 · The Christian (3) | 4 | Verify when `bibleread.online` is reachable (EPUBs in `results/cwwn-set-1-vol-05`) |
+| `cwwn-set-1-vol-05` | Vol. 5 · The Christian (3) | 4 | `https://bibleread.online/all-books-by-Watchman-Nee-and-Witness-Lee/book-collected-works-of-watchman-nee-the-set-1-vol-05-the-christian-3-Watchman-Nee-read-online/` (pattern; unverified, site returned 500) |
 | `cwwn-set-1-vol-12` | Vol. 12 · The Spiritual Man (1) | 15 | `https://bibleread.online/all-books-by-Watchman-Nee-and-Witness-Lee/book-collected-works-of-watchman-nee-the-set-1-vol-12-the-spiritual-man-1-Watchman-Nee-read-online/` |
 | `cwwn-set-1-vol-13` | Vol. 13 · The Spiritual Man (2) | 16 | Verify when `bibleread.online` is reachable (EPUBs in `results/cwwn-set-1-vol-13`) |
 | `cwwn-set-1-vol-14` | Vol. 14 · The Spiritual Man (3) | 12 | Verify when `bibleread.online` is reachable (EPUBs in `results/cwwn-set-1-vol-14`) |

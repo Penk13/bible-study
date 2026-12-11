@@ -705,6 +705,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "Then He said to Abram: “Know certainly that your descendants will be strangers in a land that is not theirs, and will serve them, and they will afflict them four hundred years. And also the nation whom they serve I will judge; afterward they shall come out with great possessions.",
     tb2: "Firman Tuhan kepada Abram: “Ketahuilah dengan sesungguhnya bahwa keturunanmu akan menjadi orang asing dalam suatu negeri, yang bukan kepunyaan mereka, dan bahwa mereka akan diperbudak dan dianiaya, empat ratus tahun lamanya. Tetapi bangsa yang akan memperbudak mereka, akan Kuhukum, dan sesudah itu mereka akan keluar dengan membawa harta benda yang banyak."
   },
+  "Genesis 15:16": {
+    ref: "Genesis 15:16",
+    refTB2: "Kejadian 15:16",
+    version: "NKJV",
+    text: "But in the fourth generation they shall return here, for the iniquity of the Amorites is not yet complete.”",
+    tb2: "Tetapi keturunan yang keempat akan kembali ke sini, sebab sebelum itu kedurjanaan orang Amori itu belum genap.”"
+  },
   "Genesis 16": {
     ref: "Genesis 16",
     refTB2: "Kejadian 16",
@@ -2827,6 +2834,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "13 Then the LORD said to Moses, “Rise early in the morning and stand before Pharaoh, and say to him, ‘Thus says the LORD God of the Hebrews: “Let My people go, that they may serve Me,\n14 for at this time I will send all My plagues to your very heart, and on your servants and on your people, that you may know that there is none like Me in all the earth.\n15 Now if I had stretched out My hand and struck you and your people with pestilence, then you would have been cut off from the earth.\n16 But indeed for this purpose I have raised you up, that I may show My power in you, and that My name may be declared in all the earth.\n17 As yet you exalt yourself against My people in that you will not let them go.\n18 Behold, tomorrow about this time I will cause very heavy hail to rain down, such as has not been in Egypt since its founding until now.\n19 Therefore send now and gather your livestock and all that you have in the field, for the hail shall come down on every man and every animal which is found in the field and is not brought home; and they shall die.” ’ ”\n20 He who feared the word of the LORD among the servants of Pharaoh made his servants and his livestock flee to the houses.\n21 But he who did not regard the word of the LORD left his servants and his livestock in the field.\n22 Then the LORD said to Moses, “Stretch out your hand toward heaven, that there may be hail in all the land of Egypt—on man, on beast, and on every herb of the field, throughout the land of Egypt.”\n23 And Moses stretched out his rod toward heaven; and the LORD sent thunder and hail, and fire darted to the ground. And the LORD rained hail on the land of Egypt.\n24 So there was hail, and fire mingled with the hail, so very heavy that there was none like it in all the land of Egypt since it became a nation.\n25 And the hail struck throughout the whole land of Egypt, all that was in the field, both man and beast; and the hail struck every herb of the field and broke every tree of the field.\n26 Only in the land of Goshen, where the children of Israel were, there was no hail.\n27 And Pharaoh sent and called for Moses and Aaron, and said to them, “I have sinned this time. The LORD is righteous, and my people and I are wicked.\n28 Entreat the LORD, that there may be no more mighty thundering and hail, for it is enough. I will let you go, and you shall stay no longer.”\n29 So Moses said to him, “As soon as I have gone out of the city, I will spread out my hands to the LORD; the thunder will cease, and there will be no more hail, that you may know that the earth is the LORD’s.\n30 But as for you and your servants, I know that you will not yet fear the LORD God.”\n31 Now the flax and the barley were struck, for the barley was in the head and the flax was in bud.\n32 But the wheat and the spelt were not struck, for they are late crops.\n33 So Moses went out of the city from Pharaoh and spread out his hands to the LORD; then the thunder and the hail ceased, and the rain was not poured on the earth.\n34 And when Pharaoh saw that the rain, the hail, and the thunder had ceased, he sinned yet more; and he hardened his heart, he and his servants.\n35 So the heart of Pharaoh was hard; neither would he let the children of Israel go, as the LORD had spoken by Moses.",
     tb2: "13 Berfirmanlah Tuhan kepada Musa: “Bangunlah pagi-pagi dan berdirilah menantikan Firaun dan katakan kepadanya: Beginilah firman Tuhan, Allah orang Ibrani: Biarkanlah umat-Ku pergi, supaya mereka beribadah kepada-Ku.\n14 Sebab sekali ini Aku akan melepaskan segala tulah-Ku terhadap engkau sendiri, terhadap pegawai-pegawaimu dan terhadap rakyatmu, dengan maksud supaya engkau mengetahui, bahwa tidak ada yang seperti Aku di seluruh bumi.\n15 Bukankah sudah lama Aku dapat mengacungkan tangan-Ku untuk membunuh engkau dan rakyatmu dengan penyakit sampar, sehingga engkau terhapus dari atas bumi;\n16 akan tetapi inilah sebabnya Aku membiarkan engkau hidup, yakni supaya memperlihatkan kepadamu kekuatan-Ku, dan supaya nama-Ku dimasyhurkan di seluruh bumi.\n17 Engkau masih selalu mengalangi umat-Ku, sehingga engkau tidak membiarkan mereka pergi.\n18 Sesungguhnya besok kira-kira waktu ini Aku akan menurunkan hujan es yang sangat dahsyat, seperti yang belum pernah terjadi di Mesir sejak Mesir dijadikan sampai sekarang ini.\n19 Oleh sebab itu, ternakmu dan segala yang kaupunyai di padang, suruhlah dibawa ke tempat yang aman; semua orang dan segala hewan, yang ada di padang dan tidak pulang berkumpul ke rumah, akan ditimpa oleh hujan es itu, sehingga mati.”\n20 Maka siapa di antara para pegawai Firaun yang takut kepada firman Tuhan, menyuruh hamba-hambanya serta ternaknya lari ke rumah,\n21 tetapi siapa yang tidak mengindahkan firman Tuhan, meninggalkan hamba-hambanya serta ternaknya di padang.\n22 Berfirmanlah Tuhan kepada Musa: “Ulurkanlah tanganmu ke langit, supaya hujan es turun di seluruh tanah Mesir, menimpa manusia dan binatang dan menimpa tumbuh-tumbuhan di padang di tanah Mesir.”\n23 Lalu Musa mengulurkan tongkatnya ke langit, maka Tuhan mengadakan guruh dan hujan es, dan api pun menyambar ke bumi, dan Tuhan menurunkan hujan es meliputi tanah Mesir.\n24 Dan turunlah hujan es, beserta api yang berkilat-kilat di tengah-tengah hujan es itu, terlalu dahsyat, seperti yang belum pernah terjadi di seluruh negeri orang Mesir, sejak mereka menjadi suatu bangsa.\n25 Hujan es itu menimpa binasa segala sesuatu yang ada di padang, di seluruh tanah Mesir, dari manusia sampai binatang; juga segala tumbuh-tumbuhan di padang ditimpa binasa oleh hujan itu dan segala pohon di padang ditumbangkannya.\n26 Hanya di tanah Gosyen, tempat kediaman orang Israel, tidak ada turun hujan es.\n27 Lalu Firaun menyuruh memanggil Musa dan Harun serta berkata kepada mereka: “Aku telah berdosa sekali ini, Tuhan itu yang benar, tetapi aku dan rakyatkulah yang bersalah.\n28 Berdoalah kepada Tuhan; guruh yang sangat dahsyat dan hujan es itu sudah cukup. Maka aku akan membiarkan kamu pergi, tidak usah kamu tinggal lebih lama lagi.”\n29 Dan berkatalah Musa kepadanya: “Sekeluar aku dari kota ini, aku akan mengembangkan tanganku kepada Tuhan; guruh akan berhenti dan hujan es tidak akan turun lagi, supaya engkau mengetahui, bahwa bumi adalah milik Tuhan.\n30 Tetapi tentang engkau dan para pegawaimu, aku tahu, bahwa kamu belum takut kepada Tuhan Allah.”\n31 -- Tanaman rami dan jelai telah tertimpa binasa, sebab jelai itu sedang berbulir dan rami itu sedang berbunga.\n32 Tetapi gandum dan sekoi tidak tertimpa binasa, sebab belum lagi musimnya. --\n33 Lalu keluarlah Musa dari kota itu meninggalkan Firaun, dikembangkannyalah tangannya kepada Tuhan, maka berhentilah guruh dan hujan es dan hujan tidak tercurah lagi ke bumi.\n34 Tetapi ketika Firaun melihat, bahwa hujan, hujan es dan guruh telah berhenti, maka teruslah ia berbuat dosa; ia tetap berkeras hati, baik ia maupun para pegawainya.\n35 Berkeraslah hati Firaun, sehingga ia tidak membiarkan orang Israel pergi -- seperti yang telah difirmankan Tuhan dengan perantaraan Musa."
   },
+  "Exodus 9:15": {
+    ref: "Exodus 9:15",
+    refTB2: "Keluaran 9:15",
+    version: "NKJV",
+    text: "Now if I had stretched out My hand and struck you and your people with pestilence, then you would have been cut off from the earth.",
+    tb2: "Bukankah sudah lama Aku dapat mengacungkan tangan-Ku untuk membunuh engkau dan rakyatmu dengan penyakit sampar, sehingga engkau terhapus dari atas bumi;"
+  },
   "Exodus 9:15-16": {
     ref: "Exodus 9:15–16",
     refTB2: "Keluaran 9:15–16",
@@ -4528,6 +4542,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "1 Now when the people saw that Moses delayed coming down from the mountain, the people gathered together to Aaron, and said to him, \"Come, make us gods that shall go before us; for as for this Moses, the man who brought us up out of the land of Egypt, we do not know what has become of him.\"\n2 And Aaron said to them, \"Break off the golden earrings which are in the ears of your wives, your sons, and your daughters, and bring them to me.\"\n3 So all the people broke off the golden earrings which were in their ears, and brought them to Aaron.\n4 And he received the gold from their hand, and he fashioned it with an engraving tool, and made a molded calf. Then they said, \"This is your god, O Israel, that brought you out of the land of Egypt!\"\n5 So when Aaron saw it, he built an altar before it. And Aaron made a proclamation and said, \"Tomorrow is a feast to the LORD.\"\n6 Then they rose early on the next day, offered burnt offerings, and brought peace offerings; and the people sat down to eat and drink, and rose up to play.\n7 And the LORD said to Moses, \"Go, get down! For your people whom you brought out of the land of Egypt have corrupted themselves.\n8 They have turned aside quickly out of the way which I commanded them. They have made themselves a molded calf, and worshiped it and sacrificed to it, and said, 'This is your god, O Israel, that brought you out of the land of Egypt!'\"\n9 And the LORD said to Moses, \"I have seen this people, and indeed it is a stiff-necked people!\n10 Now therefore, let Me alone, that My wrath may burn hot against them and I may consume them. And I will make of you a great nation.\"\n11 Then Moses pleaded with the LORD his God, and said: \"LORD, why does Your wrath burn hot against Your people whom You have brought out of the land of Egypt with great power and with a mighty hand?\n12 Why should the Egyptians speak, and say, 'He brought them out to harm them, to kill them in the mountains, and to consume them from the face of the earth'? Turn from Your fierce wrath, and relent from this harm to Your people.\n13 Remember Abraham, Isaac, and Israel, Your servants, to whom You swore by Your own self, and said to them, 'I will multiply your descendants as the stars of heaven; and all this land that I have spoken of I give to your descendants, and they shall inherit it forever.'\"\n14 So the LORD relented from the harm which He said He would do to His people.\n15 And Moses turned and went down from the mountain, and the two tablets of the Testimony were in his hand. The tablets were written on both sides; on the one side and on the other they were written.\n16 Now the tablets were the work of God, and the writing was the writing of God engraved on the tablets.\n17 And when Joshua heard the noise of the people as they shouted, he said to Moses, \"There is a noise of war in the camp.\"\n18 But he said: \"It is not the noise of the shout of victory, Nor the noise of the cry of defeat, But the sound of singing I hear.\"\n19 So it was, as soon as he came near the camp, that he saw the calf and the dancing. So Moses' anger became hot, and he cast the tablets out of his hands and broke them at the foot of the mountain.\n20 Then he took the calf which they had made, burned it in the fire, and ground it to powder; and he scattered it on the water and made the children of Israel drink it.\n21 And Moses said to Aaron, \"What did this people do to you that you have brought so great a sin upon them?\"\n22 So Aaron said, \"Do not let the anger of my lord become hot. You know the people, that they are set on evil.\n23 For they said to me, 'Make us gods that shall go before us; as for this Moses, the man who brought us out of the land of Egypt, we do not know what has become of him.'\n24 And I said to them, 'Whoever has any gold, let them break it off.' So they gave it to me, and I cast it into the fire, and this calf came out.\"\n25 Now when Moses saw that the people were unrestrained (for Aaron had not restrained them, to their shame among their enemies),\n26 then Moses stood in the entrance of the camp, and said, \"Whoever is on the LORD's side—come to me!\" And all the sons of Levi gathered themselves together to him.\n27 And he said to them, \"Thus says the LORD God of Israel: 'Let every man put his sword on his side, and go in and out from entrance to entrance throughout the camp, and let every man kill his brother, every man his companion, and every man his neighbor.'\"\n28 So the sons of Levi did according to the word of Moses. And about three thousand men of the people fell that day.\n29 Then Moses said, \"Consecrate yourselves today to the LORD, that He may bestow on you a blessing this day, for every man has opposed his son and his brother.\"\n30 Now it came to pass on the next day that Moses said to the people, \"You have committed a great sin. So now I will go up to the LORD; perhaps I can make atonement for your sin.\"\n31 Then Moses returned to the LORD and said, \"Oh, these people have committed a great sin, and have made for themselves a god of gold!\n32 Yet now, if You will forgive their sin—but if not, I pray, blot me out of Your book which You have written.\"\n33 And the LORD said to Moses, \"Whoever has sinned against Me, I will blot him out of My book.\n34 Now therefore, go, lead the people to the place of which I have spoken to you. Behold, My Angel shall go before you. Nevertheless, in the day when I visit for punishment, I will visit punishment upon them for their sin.\"\n35 So the LORD plagued the people because of what they did with the calf which Aaron made.",
     tb2: "1 Ketika bangsa itu melihat, bahwa Musa mengundur-undurkan turun dari gunung itu, maka berkumpullah mereka mengerumuni Harun dan berkata kepadanya: \"Mari, buatlah untuk kami allah, yang akan berjalan di depan kami sebab Musa ini, orang yang telah memimpin kita keluar dari tanah Mesir—kami tidak tahu apa yang telah terjadi dengan dia.\"\n2 Lalu berkatalah Harun kepada mereka: \"Tanggalkanlah anting-anting emas yang ada pada telinga istrimu, anakmu laki-laki dan perempuan, dan bawalah semuanya kepadaku.\"\n3 Lalu seluruh bangsa itu menanggalkan anting-anting emas yang ada pada telinga mereka dan membawanya kepada Harun.\n4 Diterimanyalah itu dari tangan mereka, dibentuknya dengan pahat, dan dibuatnyalah dari padanya anak lembu tuangan. Kemudian berkatalah mereka: \"Hai Israel, inilah Allahmu, yang telah menuntun engkau keluar dari tanah Mesir!\"\n5 Ketika Harun melihat itu, didirikannyalah mezbah di depan anak lembu itu. Berserulah Harun, katanya: \"Besok hari raya bagi TUHAN!\"\n6 Dan keesokan harinya pagi-pagi mereka mempersembahkan korban bakaran dan korban keselamatan, sesudah itu duduklah bangsa itu untuk makan dan minum; kemudian bangunlah mereka dan bersukaria.\n7 Berfirmanlah TUHAN kepada Musa: \"Pergilah, turunlah, sebab bangsamu yang kaupimpin keluar dari tanah Mesir telah rusak lakunya.\n8 Segera juga mereka menyimpang dari jalan yang Kuperintahkan kepada mereka; mereka telah membuat anak lembu tuangan, dan kepadanya mereka sujud menyembah dan mempersembahkan korban, sambil berkata: Hai Israel, inilah Allahmu, yang telah menuntun engkau keluar dari tanah Mesir.\"\n9 Lagi firman TUHAN kepada Musa: \"Telah Kulihat bangsa ini dan sesungguhnya mereka adalah suatu bangsa yang tegar tengkuk.\n10 Oleh sebab itu biarkanlah Aku, supaya murka-Ku bangkit terhadap mereka dan Aku akan membinasakan mereka, tetapi engkau akan Kubuat menjadi bangsa yang besar.\"\n11 Lalu Musa mencoba melunakkan hati TUHAN, Allahnya, dengan berkata: \"Mengapakah, TUHAN, murka-Mu bangkit terhadap umat-Mu, yang telah Kaubawa keluar dari tanah Mesir dengan kekuatan yang besar dan dengan tangan yang kuat?\n12 Mengapakah orang Mesir akan berkata: Dia membawa mereka keluar dengan maksud menimpakan malapetaka kepada mereka dan membunuh mereka di gunung dan membinasakannya dari muka bumi? Berbaliklah dari murka-Mu yang bernyala-nyala itu dan menyesallah karena malapetaka yang hendak Kaudatangkan kepada umat-Mu.\n13 Ingatlah kepada Abraham, Ishak dan Israel, hamba-hamba-Mu itu, sebab kepada mereka Engkau telah bersumpah demi diri-Mu sendiri dengan berfirman kepada mereka: Aku akan membuat keturunanmu sebanyak bintang di langit, dan seluruh negeri yang telah Kujanjikan ini akan Kuberikan kepada keturunanmu, supaya dimilikinya untuk selama-lamanya.\"\n14 Dan menyesallah TUHAN karena malapetaka yang dirancangkan-Nya atas umat-Nya.\n15 Setelah itu berpalinglah Musa, lalu turun dari gunung dengan kedua loh hukum Allah dalam tangannya, loh-loh yang bertulis pada kedua sisinya; bertulis sebelah-menyebelah.\n16 Kedua loh itu ialah pekerjaan Allah dan tulisan itu ialah tulisan Allah, ditukik pada loh-loh itu.\n17 Ketika Yosua mendengar suara bangsa itu bersorak, berkatalah ia kepada Musa: \"Ada bunyi sorak peperangan di perkemahan.\"\n18 Tetapi jawab Musa: \"Bukan bunyi nyanyian kemenangan, bukan bunyi nyanyian kekalahan—bunyi orang menyanyi berbalas-balasan, itulah yang kudengar.\"\n19 Dan ketika ia dekat ke perkemahan itu dan melihat anak lembu dan melihat orang menari-nari, maka bangkitlah amarah Musa; dilemparkannyalah kedua loh itu dari tangannya dan dipecahkannya pada kaki gunung itu.\n20 Sesudah itu diambilnyalah anak lembu yang dibuat mereka itu, dibakarnya dengan api dan digilingnya sampai halus, kemudian ditaburkannya ke atas air dan disuruhnya diminum oleh orang Israel.\n21 Lalu berkatalah Musa kepada Harun: \"Apakah yang dilakukan bangsa ini kepadamu, sehingga engkau mendatangkan dosa yang sebesar itu kepada mereka?\"\n22 Tetapi jawab Harun: \"Janganlah bangkit amarah tuanku; engkau sendiri tahu, bahwa bangsa ini jahat semata-mata.\n23 Mereka berkata kepadaku: Buatlah untuk kami allah, yang akan berjalan di depan kami, sebab Musa ini, orang yang telah memimpin kita keluar dari tanah Mesir—kami tidak tahu apa yang telah terjadi dengan dia.\n24 Lalu aku berkata kepada mereka: Siapa yang empunya emas haruslah menanggalkannya. Mereka memberikannya kepadaku dan aku melemparkannya ke dalam api, dan keluarlah anak lembu ini.\"\n25 Ketika Musa melihat, bahwa bangsa itu seperti kuda terlepas dari kandang—sebab Harun telah membiarkan mereka lepas dari kendali, sampai menjadi buah ejekan bagi lawan mereka—\n26 maka berdirilah Musa di pintu gerbang perkemahan itu serta berkata: \"Siapa yang memihak kepada TUHAN datanglah kepadaku!\" Lalu berkumpullah kepadanya seluruh bani Lewi.\n27 Berkatalah ia kepada mereka: \"Beginilah firman TUHAN, Allah Israel: Baiklah kamu masing-masing mengikatkan pedangnya pada pinggangnya dan berjalanlah kian ke mari melalui perkemahan itu dari pintu gerbang ke pintu gerbang, dan biarlah masing-masing membunuh saudaranya dan temannya dan tetangganya.\"\n28 Bani Lewi melakukan seperti yang dikatakan Musa dan pada hari itu tewaslah kira-kira tiga ribu orang dari bangsa itu.\n29 Kemudian berkatalah Musa: \"Baktikanlah dirimu mulai hari ini kepada TUHAN, masing-masing dengan membayarkan jiwa anaknya laki-laki dan saudaranya—yakni supaya kamu diberi berkat pada hari ini.\"\n30 Keesokan harinya berkatalah Musa kepada bangsa itu: \"Kamu telah berbuat dosa besar, tetapi sekarang aku akan naik menghadap TUHAN, mungkin aku akan dapat mengadakan pendamaian karena dosamu itu.\"\n31 Lalu kembalilah Musa menghadap TUHAN dan berkata: \"Ah, bangsa ini telah berbuat dosa besar, sebab mereka telah membuat allah emas bagi mereka.\n32 Tetapi sekarang, kiranya Engkau mengampuni dosa mereka itu—dan jika tidak, hapuskanlah kiranya namaku dari dalam kitab yang telah Kautulis.\"\n33 Tetapi TUHAN berfirman kepada Musa: \"Siapa yang berdosa kepada-Ku, nama orang itulah yang akan Kuhapuskan dari dalam kitab-Ku.\n34 Tetapi sekarang, pergilah, tuntunlah bangsa itu ke tempat yang telah Kusebutkan kepadamu; sesungguhnya, malaikat-Ku akan berjalan di depanmu dan pada hari pembalasan-Ku Aku akan membalaskan dosa mereka kepada mereka.\"\n35 Demikianlah TUHAN menulahi bangsa itu, karena mereka telah menyuruh membuat anak lembu buatan Harun itu."
   },
+  "Exodus 32:32-33": {
+    ref: "Exodus 32:32–33",
+    refTB2: "Keluaran 32:32–33",
+    version: "NKJV",
+    text: "32 Yet now, if You will forgive their sin—but if not, I pray, blot me out of Your book which You have written.\"\n33 And the LORD said to Moses, \"Whoever has sinned against Me, I will blot him out of My book.",
+    tb2: "32 Tetapi sekarang, kiranya Engkau mengampuni dosa mereka itu—dan jika tidak, hapuskanlah kiranya namaku dari dalam kitab yang telah Kautulis.\"\n33 Tetapi TUHAN berfirman kepada Musa: \"Siapa yang berdosa kepada-Ku, nama orang itulah yang akan Kuhapuskan dari dalam kitab-Ku."
+  },
   "Exodus 33": {
     ref: "Exodus 33",
     refTB2: "Keluaran 33",
@@ -4704,6 +4725,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "And if you bring as an offering a grain offering baked in the oven, it shall be unleavened cakes of fine flour mixed with oil, or unleavened wafers anointed with oil.",
     tb2: "Apabila engkau hendak mempersembahkan persembahan berupa korban sajian dari apa yang dibakar dalam pembakaran roti, maka haruslah itu dari tepung yang terbaik, berupa roti bundar yang tidak beragi, yang diolah dengan minyak, atau roti tipis yang tidak beragi, yang diolesi dengan minyak."
   },
+  "Leviticus 2:11": {
+    ref: "Leviticus 2:11",
+    refTB2: "Imamat 2:11",
+    version: "NKJV",
+    text: "No grain offering which you bring to the LORD shall be made with leaven, for you shall burn no leaven nor any honey in any offering to the LORD made by fire.",
+    tb2: "Segala korban sajian yang kamu persembahkan kepada TUHAN janganlah diolah beragi, sebab dari ragi atau dari madu tidak boleh kamu membakar sesuatu sebagai korban api-apian bagi TUHAN."
+  },
   "Leviticus 3:2": {
     ref: "Leviticus 3:2",
     refTB2: "Imamat 3:2",
@@ -4851,6 +4879,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "“Speak to all the congregation of the children of Israel, and say to them: ‘You shall be holy, for I the LORD your God am holy.",
     tb2: "“Berbicaralah kepada segenap jemaah Israel dan katakan kepada mereka: Kuduslah kamu, sebab Aku, Tuhan, Allahmu, kudus."
   },
+  "Leviticus 23": {
+    ref: "Leviticus 23",
+    refTB2: "Imamat 23",
+    version: "NKJV",
+    text: "1 And the LORD spoke to Moses, saying,\n2 Speak to the children of Israel, and say to them: 'The feasts of the LORD, which you shall proclaim to be holy convocations, these are My feasts.\n3 'Six days shall work be done, but the seventh day is a Sabbath of solemn rest, a holy convocation. You shall do no work on it; it is the Sabbath of the LORD in all your dwellings.\n4 'These are the feasts of the LORD, holy convocations which you shall proclaim at their appointed times.\n5 On the fourteenth day of the first month at twilight is the LORD's Passover.\n6 And on the fifteenth day of the same month is the Feast of Unleavened Bread to the LORD; seven days you must eat unleavened bread.\n7 On the first day you shall have a holy convocation; you shall do no customary work on it.\n8 But you shall offer an offering made by fire to the LORD for seven days. The seventh day shall be a holy convocation; you shall do no customary work on it.'\n9 And the LORD spoke to Moses, saying,\n10 Speak to the children of Israel, and say to them: 'When you come into the land which I give to you, and reap its harvest, then you shall bring a sheaf of the firstfruits of your harvest to the priest.\n11 He shall wave the sheaf before the LORD, to be accepted on your behalf; on the day after the Sabbath the priest shall wave it.\n12 And you shall offer on that day, when you wave the sheaf, a male lamb of the first year, without blemish, as a burnt offering to the LORD.\n13 Its grain offering shall be two-tenths of an ephah of fine flour mixed with oil, an offering made by fire to the LORD, for a sweet aroma; and its drink offering shall be of wine, one-fourth of a hin.\n14 You shall eat neither bread nor parched grain nor fresh grain until the same day that you have brought an offering to your God; it shall be a statute forever throughout your generations in all your dwellings.\n15 'And you shall count for yourselves from the day after the Sabbath, from the day that you brought the sheaf of the wave offering: seven Sabbaths shall be completed.\n16 Count fifty days to the day after the seventh Sabbath; then you shall offer a new grain offering to the LORD.\n17 You shall bring from your dwellings two wave loaves of two-tenths of an ephah. They shall be of fine flour; they shall be baked with leaven. They are the firstfruits to the LORD.\n18 And you shall offer with the bread seven lambs of the first year, without blemish, one young bull, and two rams. They shall be as a burnt offering to the LORD, with their grain offering and their drink offerings, an offering made by fire for a sweet aroma to the LORD.\n19 Then you shall sacrifice one kid of the goats as a sin offering, and two male lambs of the first year as a sacrifice of a peace offering.\n20 The priest shall wave them with the bread of the firstfruits as a wave offering before the LORD, with the two lambs. They shall be holy to the LORD for the priest.\n21 And you shall proclaim on the same day that it is a holy convocation to you. You shall do no customary work on it. It shall be a statute forever in all your dwellings throughout your generations.\n22 'When you reap the harvest of your land, you shall not wholly reap the corners of your field when you reap, nor shall you gather any gleaning from your harvest. You shall leave them for the poor and for the stranger: I am the LORD your God.'\n23 Then the LORD spoke to Moses, saying,\n24 Speak to the children of Israel, saying: 'In the seventh month, on the first day of the month, you shall have a sabbath-rest, a memorial of blowing of trumpets, a holy convocation.\n25 You shall do no customary work on it; and you shall offer an offering made by fire to the LORD.'\n26 And the LORD spoke to Moses, saying:\n27 Also the tenth day of this seventh month shall be the Day of Atonement. It shall be a holy convocation for you; you shall afflict your souls, and offer an offering made by fire to the LORD.\n28 And you shall do no work on that same day, for it is the Day of Atonement, to make atonement for you before the LORD your God.\n29 For any person who is not afflicted in soul on that same day shall be cut off from his people.\n30 And any person who does any work on that same day, that person I will destroy from among his people.\n31 You shall do no manner of work; it shall be a statute forever throughout your generations in all your dwellings.\n32 It shall be to you a sabbath of solemn rest, and you shall afflict your souls; on the ninth day of the month at evening, from evening to evening, you shall celebrate your sabbath.\n33 Then the LORD spoke to Moses, saying,\n34 Speak to the children of Israel, saying: 'The fifteenth day of this seventh month shall be the Feast of Tabernacles for seven days to the LORD.\n35 On the first day there shall be a holy convocation. You shall do no customary work on it.\n36 For seven days you shall offer an offering made by fire to the LORD. On the eighth day you shall have a holy convocation, and you shall offer an offering made by fire to the LORD. It is a sacred assembly, and you shall do no customary work on it.\n37 'These are the feasts of the LORD which you shall proclaim to be holy convocations, to offer an offering made by fire to the LORD, a burnt offering and a grain offering, a sacrifice and drink offerings, everything on its day—\n38 besides the Sabbaths of the LORD, besides your gifts, besides all your vows, and besides all your freewill offerings which you give to the LORD.\n39 'Also on the fifteenth day of the seventh month, when you have gathered in the fruit of the land, you shall keep the feast of the LORD for seven days; on the first day there shall be a sabbath-rest, and on the eighth day a sabbath-rest.\n40 And you shall take for yourselves on the first day the fruit of beautiful trees, branches of palm trees, the boughs of leafy trees, and willows of the brook; and you shall rejoice before the LORD your God for seven days.\n41 You shall keep it as a feast to the LORD for seven days in the year. It shall be a statute forever in your generations. You shall celebrate it in the seventh month.\n42 You shall dwell in booths for seven days. All who are native Israelites shall dwell in booths,\n43 that your generations may know that I made the children of Israel dwell in booths when I brought them out of the land of Egypt: I am the LORD your God.'\n44 So Moses declared to the children of Israel the feasts of the LORD.",
+    tb2: "1 TUHAN berfirman kepada Musa:\n2 Berbicaralah kepada orang Israel dan katakanlah kepada mereka: Hari-hari raya yang ditetapkan TUHAN, yang harus kamu maklumkan sebagai hari pertemuan kudus, inilah hari-hari raya yang Kutetapkan.\n3 Enam hari lamanya boleh dilakukan pekerjaan, tetapi pada hari yang ketujuh haruslah ada sabat, hari perhentian penuh, yakni hari pertemuan kudus; janganlah kamu melakukan sesuatu pekerjaan; itulah sabat bagi TUHAN di segala tempat kediamanmu.\n4 Inilah hari-hari raya yang ditetapkan TUHAN, hari-hari pertemuan kudus, yang harus kamu maklumkan masing-masing pada waktunya yang tetap.\n5 Dalam bulan yang pertama, pada tanggal empat belas bulan itu, pada waktu senja, ada Paskah bagi TUHAN.\n6 Dan pada hari yang kelima belas bulan itu ada hari raya Roti Tidak Beragi bagi TUHAN; tujuh hari lamanya kamu harus makan roti yang tidak beragi.\n7 Pada hari yang pertama kamu harus mengadakan pertemuan kudus, janganlah kamu melakukan sesuatu pekerjaan berat.\n8 Kamu harus mempersembahkan korban api-apian kepada TUHAN tujuh hari lamanya; pada hari yang ketujuh ada pertemuan kudus, janganlah kamu melakukan sesuatu pekerjaan berat.\n9 TUHAN berfirman kepada Musa:\n10 Berbicaralah kepada orang Israel dan katakan kepada mereka: Apabila kamu sampai ke negeri yang akan Kuberikan kepadamu, dan kamu menuai hasilnya, maka kamu harus membawa seberkas hasil pertama dari penuaianmu kepada imam,\n11 dan imam itu haruslah mengunjukkan berkas itu di hadapan TUHAN, supaya TUHAN berkenan akan kamu. Imam harus mengunjukkannya pada hari sesudah sabat itu.\n12 Pada hari kamu mengunjukkan berkas itu kamu harus mempersembahkan seekor domba berumur setahun yang tidak bercela sebagai korban bakaran bagi TUHAN,\n13 serta dengan korban sajiannya, yakni dua persepuluh efa tepung yang terbaik diolah dengan minyak, sebagai korban api-apian bagi TUHAN, suatu bau yang menyenangkan, serta dengan korban curahannya, yakni anggur seperempat hin.\n14 Sampai pada hari itu juga, sampai kamu membawa persembahan kepada Allahmu, janganlah kamu makan roti atau bertih gandum atau gandum baru; itulah suatu ketetapan untuk selama-lamanya bagi kamu turun-temurun di segala tempat kediamanmu.\n15 Kemudian kamu harus menghitung, mulai dari hari sesudah sabat itu, yaitu waktu kamu membawa berkas persembahan unjukan, harus ada genap tujuh minggu;\n16 sampai pada hari sesudah sabat yang ketujuh kamu hitung lima puluh hari; lalu kamu harus mempersembahkan korban sajian yang baru kepada TUHAN.\n17 Dari tempat kediamanmu kamu harus membawa dua buah roti unjukan yang harus dibuat dari dua persepuluh efa tepung yang terbaik dan dibakar dengan ragi sebagai hulu hasil bagi TUHAN.\n18 Beserta roti itu kamu harus mempersembahkan tujuh ekor domba yang berumur setahun yang tidak bercela, seekor lembu jantan muda dan dua ekor domba jantan; semuanya itu harus menjadi korban bakaran bagi TUHAN, beserta korban sajian dan korban-korban curahannya, sebagai korban api-apian yang baunya menyenangkan bagi TUHAN.\n19 Juga kamu harus mempersembahkan seekor kambing jantan sebagai korban penghapus dosa, dan dua ekor domba berumur setahun sebagai korban keselamatan.\n20 Imam harus mengunjukkan semuanya itu beserta roti hulu hasil sebagai persembahan unjukan di hadapan TUHAN, beserta kedua ekor domba itu; semuanya itu kudus bagi TUHAN dan adalah bagian imam.\n21 Pada hari itu juga kamu harus mengumumkan hari raya; kamu harus mengadakan pertemuan kudus dan janganlah kamu melakukan sesuatu pekerjaan berat. Itulah suatu ketetapan untuk selama-lamanya di segala tempat kediamanmu turun-temurun.\n22 Pada waktu kamu menuai hasil tanahmu, janganlah kausabit ladangmu habis-habis sampai ke tepinya dan janganlah kaupungut apa yang ketinggalan dari penuaianmu, tetapi semuanya itu harus kautinggalkan bagi orang miskin dan bagi orang asing; Akulah TUHAN, Allahmu.\n23 TUHAN berfirman kepada Musa:\n24 Katakanlah kepada orang Israel, begini: Dalam bulan yang ketujuh, pada tanggal satu bulan itu kamu harus mengadakan hari perhentian penuh yang diperingati dengan meniup serunai, yakni hari pertemuan kudus.\n25 Janganlah kamu melakukan sesuatu pekerjaan berat dan kamu harus mempersembahkan korban api-apian kepada TUHAN.\n26 TUHAN berfirman kepada Musa:\n27 Akan tetapi pada tanggal sepuluh bulan yang ketujuh itu ada hari Pendamaian; kamu harus mengadakan pertemuan kudus dan harus merendahkan diri dengan berpuasa dan mempersembahkan korban api-apian kepada TUHAN.\n28 Pada hari itu janganlah kamu melakukan sesuatu pekerjaan, karena hari itulah hari Pendamaian untuk mengadakan pendamaian bagimu di hadapan TUHAN, Allahmu.\n29 Karena setiap orang yang pada hari itu tidak merendahkan diri dengan berpuasa, haruslah dilenyapkan dari antara bangsanya.\n30 Setiap orang yang melakukan sesuatu pekerjaan pada hari itu, orang itu akan Kubinasakan dari tengah-tengah bangsanya.\n31 Janganlah kamu melakukan sesuatu pekerjaan; itulah suatu ketetapan untuk selama-lamanya bagimu turun-temurun di segala tempat kediamanmu.\n32 Itu harus menjadi suatu sabat, hari perhentian penuh bagimu, dan kamu harus merendahkan diri dengan berpuasa. Mulai pada malam tanggal sembilan bulan itu, dari matahari terbenam sampai matahari terbenam, kamu harus merayakan sabatmu.\n33 TUHAN berfirman kepada Musa:\n34 Katakanlah kepada orang Israel, begini: Pada hari yang kelima belas bulan yang ketujuh itu ada hari raya Pondok Daun bagi TUHAN tujuh hari lamanya.\n35 Pada hari yang pertama haruslah ada pertemuan kudus, janganlah kamu melakukan sesuatu pekerjaan berat.\n36 Tujuh hari lamanya kamu harus mempersembahkan korban api-apian kepada TUHAN, dan pada hari yang kedelapan kamu harus mengadakan pertemuan kudus dan mempersembahkan korban api-apian kepada TUHAN. Itulah hari raya perkumpulan, janganlah kamu melakukan sesuatu pekerjaan berat.\n37 Itulah hari-hari raya yang ditetapkan TUHAN, yang harus kamu maklumkan sebagai hari pertemuan kudus untuk mempersembahkan korban api-apian kepada TUHAN, yakni korban bakaran dan korban sajian, korban sembelihan dan korban-korban curahan, setiap hari sebanyak yang ditetapkan untuk hari itu,\n38 belum terhitung hari-hari Sabat TUHAN, belum terhitung persembahan-persembahanmu, belum terhitung segala korban nazarmu dan segala korban sukarelamu yang kamu persembahkan kepada TUHAN.\n39 Akan tetapi pada hari yang kelima belas bulan yang ketujuh, pada waktu mengumpulkan hasil tanahmu, kamu harus mengadakan perayaan bagi TUHAN tujuh hari lamanya; pada hari yang pertama haruslah ada perhentian penuh dan pada hari yang kedelapan pun harus ada perhentian penuh.\n40 Pada hari yang pertama kamu harus mengambil buah-buah dari pohon-pohon yang elok, pelepah-pelepah pohon-pohon korma, ranting-ranting dari pohon-pohon yang rimbun dan dari pohon-pohon gandarusa dan kamu harus bersukaria di hadapan Tuhan, Allahmu, tujuh hari lamanya.\n41 Kamu harus merayakannya sebagai hari raya bagi TUHAN tujuh hari lamanya dalam setahun; itulah suatu ketetapan untuk selama-lamanya bagimu turun-temurun. Dalam bulan yang ketujuh kamu harus merayakannya.\n42 Di dalam pondok-pondok daun kamu harus tinggal tujuh hari lamanya, setiap orang asli di Israel haruslah tinggal di dalam pondok-pondok daun,\n43 supaya diketahui oleh keturunanmu, bahwa Aku telah menyuruh orang Israel tinggal di dalam pondok-pondok selama Aku menuntun mereka keluar dari tanah Mesir, Akulah TUHAN, Allahmu.\n44 Dan Musa memberitahukan kepada orang Israel hari-hari raya yang ditetapkan TUHAN."
+  },
   "Leviticus 23:30": {
     ref: "Leviticus 23:30",
     refTB2: "Imamat 23:30",
@@ -4871,6 +4906,13 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "Then you shall cause the trumpet of the Jubilee to sound on the tenth day of the seventh month; on the Day of Atonement you shall make the trumpet to sound throughout all your land.",
     tb2: "Lalu engkau harus memperdengarkan bunyi sangkakala di mana-mana dalam bulan yang ketujuh pada tanggal sepuluh bulan itu; pada hari raya Pendamaian kamu harus memperdengarkan bunyi sangkakala itu di mana-mana di seluruh negerimu."
+  },
+  "Leviticus 26:25": {
+    ref: "Leviticus 26:25",
+    refTB2: "Imamat 26:25",
+    version: "NKJV",
+    text: "And I will bring a sword against you that will execute the vengeance of the covenant; when you are gathered together within your cities I will send pestilence among you; and you shall be delivered into the hand of the enemy.",
+    tb2: "Aku akan mendatangkan pedang ke atasmu untuk melakukan pembalasan karena perjanjian-Ku; dan apabila kamu berhimpun di kota-kotamu, maka Aku akan melepaskan penyakit sampar ke tengah-tengahmu, dan kamu akan diserahkan ke dalam tangan musuh."
   },
   // --- Numbers ---
   "Numbers 1:45-46": {
@@ -5594,6 +5636,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "Then he looked on Amalek, and he took up his oracle and said: “Amalek was first among the nations, But shall be last until he perishes.”",
     tb2: "Ketika ia melihat orang Amalek, diucapkannyalah sanjaknya, katanya: “Yang pertama di antara bangsa-bangsa ialah Amalek, tetapi akhirnya ia akan sampai kepada kebinasaan.”"
   },
+  "Numbers 25:8-9": {
+    ref: "Numbers 25:8–9",
+    refTB2: "Bilangan 25:8–9",
+    version: "NKJV",
+    text: "8 and he went after the man of Israel into the tent and thrust both of them through, the man of Israel, and the woman through her body. So the plague was stopped among the children of Israel.\n9 And those who died in the plague were twenty-four thousand.",
+    tb2: "8 maka pergilah ia mengikuti orang Israel itu masuk ke dalam kemah, lalu menikam mati keduanya, yakni orang Israel itu dan perempuan itu, tepat pada perutnya. Lalu berhentilah tulah itu di antara orang Israel.\n9 Jumlah orang yang mati kena tulah itu ada dua puluh empat ribu orang."
+  },
   "Numbers 32:6": {
     ref: "Numbers 32:6",
     refTB2: "Bilangan 32:6",
@@ -6307,6 +6356,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "But Samuel said, “As your sword has made women childless, so shall your mother be childless among women.” And Samuel hacked Agag in pieces before the LORD in Gilgal.",
     tb2: "Tetapi kata Samuel: “Seperti pedangmu membuat perempuan-perempuan kehilangan anak, demikianlah ibumu akan kehilangan anak di antara perempuan-perempuan.” Sesudah itu Samuel mencincang Agag di hadapan Tuhan di Gilgal."
   },
+  "1 Samuel 17:37": {
+    ref: "1 Samuel 17:37",
+    refTB2: "1 Samuel 17:37",
+    version: "NKJV",
+    text: "Moreover David said, \"The LORD, who delivered me from the paw of the lion and from the paw of the bear, He will deliver me from the hand of this Philistine.\" And Saul said to David, \"Go, and the LORD be with you!\"",
+    tb2: "Pula kata Daud: \"TUHAN yang telah melepaskan aku dari cakar singa dan dari cakar beruang, Dia juga akan melepaskan aku dari tangan orang Filistin itu.\" Kata Saul kepada Daud: \"Pergilah! TUHAN menyertai engkau.\""
+  },
   "1 Samuel 18:1": {
     ref: "1 Samuel 18:1",
     refTB2: "1 Samuel 18:1",
@@ -6371,6 +6427,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "He shall build a house for My name, and I will establish the throne of his kingdom forever.",
     tb2: "Dialah yang akan mendirikan rumah bagi nama-Ku dan Aku akan mengokohkan takhta kerajaannya untuk selama-lamanya."
   },
+  "2 Samuel 7:14": {
+    ref: "2 Samuel 7:14",
+    refTB2: "2 Samuel 7:14",
+    version: "NKJV",
+    text: "I will be his Father, and he shall be My son. If he commits iniquity, I will chasten him with the rod of men and with the blows of the sons of men.",
+    tb2: "Aku akan menjadi bapanya, dan ia akan menjadi anak-Ku. Apabila ia melakukan kesalahan, maka Aku akan menghukum dia dengan rotan yang dipakai orang dan dengan pukulan yang diberikan anak-anak manusia."
+  },
   "2 Samuel 7:16": {
     ref: "2 Samuel 7:16",
     refTB2: "2 Samuel 7:16",
@@ -6391,6 +6454,13 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "Then he took their king’s crown from his head. Its weight was a talent of gold, with precious stones. And it was set on David’s head. Also he brought out the spoil of the city in great abundance.",
     tb2: "Lalu diambilnyalah mahkota dari kepala raja mereka; beratnya satu talenta emas, dan padanya ada sebuah permata yang mahal; mahkota itu dikenakan pada kepala Daud. Juga sangat banyak jarahan yang diangkutnya dari kota itu."
+  },
+  "2 Samuel 19:18-20": {
+    ref: "2 Samuel 19:18–20",
+    refTB2: "2 Samuel 19:18–20",
+    version: "NKJV",
+    text: "18 Then a ferryboat went across to carry over the king's household, and to do what he thought good. Now Shimei the son of Gera fell down before the king when he had crossed the Jordan.\n19 Then he said to the king, \"Do not let my lord impute iniquity to me, or remember what wrong your servant did on the day that my lord the king left Jerusalem, that the king should take it to heart.\n20 For I, your servant, know that I have sinned. Therefore here I am, the first to come today of all the house of Joseph to go down to meet my lord the king.\"",
+    tb2: "18 dan terus menerus mereka bolak-balik menyeberang untuk membawa seisi rumah raja ke seberang dan untuk berbuat apa yang dipandangnya baik. Tetapi Simei bin Gera sujud di depan raja, ketika raja hendak menyeberangi sungai Yordan,\n19 dan ia berkata kepada raja: \"Janganlah kiranya tuanku memperhitungkan kesalahanku kepadaku, dan janganlah kiranya engkau mengingat-ingat, bagaimana hambamu ini berbuat salah pada hari tuanku raja berangkat dari Yerusalem, dan janganlah kiranya raja memasukkannya ke dalam hati.\n20 Sebab hambamu ini mengetahui, bahwa ia telah berbuat dosa. Tetapi sesungguhnya aku hari ini datang sebagai orang pertama dari seluruh keturunan Yusuf untuk menyongsong tuanku raja.\""
   },
   "2 Samuel 22:4": {
     ref: "2 Samuel 22:4",
@@ -6449,6 +6519,20 @@ window.BIBLE_VERSES_NKJV = {
     text: "The whole temple he overlaid with gold, until he had finished all the temple; also he overlaid with gold the entire altar that was by the inner sanctuary.",
     tb2: "Seluruh rumah itu dilapisinya dengan emas, sampai seluruh rumah itu selesai; juga seluruh mezbah yang di depan ruang belakang dilapisinya dengan emas."
   },
+  "1 Kings 7:15": {
+    ref: "1 Kings 7:15",
+    refTB2: "1 Raja-raja 7:15",
+    version: "NKJV",
+    text: "And he cast two pillars of bronze, each one eighteen cubits high, and a line of twelve cubits measured the circumference of each.",
+    tb2: "Ia membentuk kedua tiang yang dari tembaga itu; tinggi tiang yang satu ialah delapan belas hasta dan lilitannya dua belas hasta; demikian juga tiang yang kedua."
+  },
+  "1 Kings 7:21": {
+    ref: "1 Kings 7:21",
+    refTB2: "1 Raja-raja 7:21",
+    version: "NKJV",
+    text: "Then he set up the pillars by the vestibule of the temple; he set up the pillar on the right and called its name Jachin, and he set up the pillar on the left and called its name Boaz.",
+    tb2: "Kemudian ia mendirikan tiang-tiang itu dekat balai Bait Suci. Ia mendirikan tiang yang sebelah kanan dan menamainya Yakhin, dan ia mendirikan tiang yang sebelah kiri dan menamainya Boas."
+  },
   "1 Kings 7:23": {
     ref: "1 Kings 7:23",
     refTB2: "1 Raja-raja 7:23",
@@ -6491,12 +6575,33 @@ window.BIBLE_VERSES_NKJV = {
     text: "Now an old prophet dwelt in Bethel, and his sons came and told him all the works that the man of God had done that day in Bethel; they also told their father the words which he had spoken to the king.",
     tb2: "Di Betel tinggal seorang nabi tua. Anak-anaknya datang menceritakan kepadanya segala perbuatan yang dilakukan abdi Allah pada hari itu di Betel; juga perkataan yang dikatakannya kepada raja, diceritakan mereka kepada ayahnya."
   },
+  "1 Kings 16:33": {
+    ref: "1 Kings 16:33",
+    refTB2: "1 Raja-raja 16:33",
+    version: "NKJV",
+    text: "And Ahab made a wooden image. Ahab did more to provoke the LORD God of Israel to anger than all the kings of Israel who were before him.",
+    tb2: "Sesudah itu Ahab membuat patung Asyera, dan Ahab melanjutkan bertindak demikian, sehingga ia menimbulkan sakit hati TUHAN, Allah Israel, lebih dari pada semua raja-raja Israel yang mendahuluinya."
+  },
   "1 Kings 18:24": {
     ref: "1 Kings 18:24",
     refTB2: "1 Raja-raja 18:24",
     version: "NKJV",
     text: "Then you call on the name of your gods, and I will call on the name of the LORD; and the God who answers by fire, He is God.\" So all the people answered and said, \"It is well spoken.\"",
     tb2: "Kemudian biarlah kamu memanggil nama allahmu dan aku pun akan memanggil nama TUHAN. Maka allah yang menjawab dengan api, dialah Allah!\" Seluruh rakyat menyahut, katanya: \"Baiklah demikian!\""
+  },
+  "1 Kings 21:10": {
+    ref: "1 Kings 21:10",
+    refTB2: "1 Raja-raja 21:10",
+    version: "NKJV",
+    text: "and seat two men, scoundrels, before him to bear witness against him, saying, \"You have blasphemed God and the king.\" Then take him out, and stone him, that he may die.",
+    tb2: "Suruhlah juga dua orang dursila duduk di depannya, supaya mereka naik saksi terhadap dia, demikian: Engkau telah mengutuk Allah dan raja. Sesudah itu bawalah dia ke luar, lalu lemparilah dia dengan batu, sehingga ia mati.\""
+  },
+  "1 Kings 21:25-26": {
+    ref: "1 Kings 21:25–26",
+    refTB2: "1 Raja-raja 21:25–26",
+    version: "NKJV",
+    text: "25 But there was no one like Ahab who sold himself to do wickedness in the sight of the LORD, because Jezebel his wife stirred him up.\n26 And he behaved very abominably in following idols, according to all that the Amorites had done, whom the LORD had cast out before the children of Israel.",
+    tb2: "25 Sesungguhnya tidak pernah ada orang seperti Ahab yang memperbudak diri dengan melakukan apa yang jahat di mata TUHAN, karena ia telah dibujuk oleh Izebel, isterinya.\n26 Bahkan ia telah berlaku sangat keji dengan mengikuti berhala-berhala, tepat seperti yang dilakukan oleh orang Amori yang telah dihalau TUHAN dari depan orang Israel."
   },
   // --- 2 Kings ---
   "2 Kings 5:11": {
@@ -6505,6 +6610,20 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "But Naaman became furious, and went away and said, \"Indeed, I said to myself, 'He will surely come out to me, and stand and call on the name of the LORD his God, and wave his hand over the place, and heal the leprosy.'",
     tb2: "Tetapi pergilah Naaman dengan gusar sambil berkata: \"Aku sangka bahwa setidak-tidaknya ia datang ke luar dan berdiri memanggil nama TUHAN, Allahnya, lalu menggerak-gerakkan tangannya di atas tempat penyakit itu dan dengan demikian menyembuhkan penyakit kustaku!\""
+  },
+  "2 Kings 18:16": {
+    ref: "2 Kings 18:16",
+    refTB2: "2 Raja-raja 18:16",
+    version: "NKJV",
+    text: "At that time Hezekiah stripped the gold from the doors of the temple of the LORD, and from the pillars which Hezekiah king of Judah had overlaid, and gave it to the king of Assyria.",
+    tb2: "Pada waktu itu Hizkia mengelupas emas dari pintu-pintu bait TUHAN dan dari tiang-tiang pintu yang dilapisi oleh Hizkia, raja Yehuda, lalu memberikannya kepada raja Asyur."
+  },
+  "2 Kings 25:13-14": {
+    ref: "2 Kings 25:13–14",
+    refTB2: "2 Raja-raja 25:13–14",
+    version: "NKJV",
+    text: "13 The bronze pillars that were in the house of the LORD, and the carts and the bronze Sea that were in the house of the LORD, the Chaldeans broke in pieces, and carried their bronze to Babylon.\n14 They also took away the pots, the shovels, the trimmers, the spoons, and all the bronze utensils with which the priests ministered.",
+    tb2: "13 Tiang-tiang tembaga yang di rumah TUHAN dan kereta-kereta penopang serta laut-lautan dari tembaga yang di rumah TUHAN dipecahkan oleh orang Kasdim, lalu tembaganya diangkut mereka ke Babel.\n14 Juga kuali-kuali, penyodok-penyodok, pisau-pisau, sendok-sendok dan segala perkakas tembaga yang dipakai untuk ibadah, diambil mereka."
   },
 
   // --- 1 Chronicles ---
@@ -6594,6 +6713,13 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "And it came to pass in the month of Nisan, in the twentieth year of King Artaxerxes, when wine was before him, that I took the wine and gave it to the king. Now I had never been sad in his presence before.",
     tb2: "Pada bulan Nisan tahun kedua puluh pemerintahan raja Artahsasta, ketika menjadi tugasku untuk menyediakan anggur, aku mengangkat anggur dan menyampaikannya kepada raja. Karena aku kelihatan sedih, yang memang belum pernah terjadi di hadapan raja,"
+  },
+  "Nehemiah 4:3": {
+    ref: "Nehemiah 4:3",
+    refTB2: "Nehemia 4:3",
+    version: "NKJV",
+    text: "Now Tobiah the Ammonite was beside him, and he said, \"Whatever they build, if even a fox goes up on it, he will break down their stone wall.\"",
+    tb2: "Tetapi Tobia, orang Amon itu, yang ada di sampingnya berkata: \"Biar saja mereka membangun, kalau seekor anjing hutan melompat ke atasnya, runtuhlah tembok batu mereka!\""
   },
   "Nehemiah 8:15": {
     ref: "Nehemiah 8:15",
@@ -6718,12 +6844,26 @@ window.BIBLE_VERSES_NKJV = {
     text: "I will declare the decree: The LORD has said to Me, \"You are My Son, Today I have begotten You.\"",
     tb2: "Aku hendak menceritakan ketetapan TUHAN; Ia berfirman kepadaku, \"Engkaulah Anak-Ku! Pada hari ini telah Kuperanakkan Engkau.\""
   },
+  "Psalm 2:7-8": {
+    ref: "Psalm 2:7–8",
+    refTB2: "Mazmur 2:7–8",
+    version: "NKJV",
+    text: "7 I will declare the decree: The LORD has said to Me, \"You are My Son, Today I have begotten You.\"\n8 Ask of Me, and I will give You The nations for Your inheritance, And the ends of the earth for Your possession.",
+    tb2: "7 Aku hendak menceritakan ketetapan TUHAN; Ia berfirman kepadaku, \"Engkaulah Anak-Ku! Pada hari ini telah Kuperanakkan Engkau.\"\n8 Mintalah kepada-Ku, maka bangsa-bangsa akan Kuberikan kepada-Mu menjadi milik pusaka-Mu, dan ujung bumi menjadi kepunyaan-Mu."
+  },
   "Psalm 2:8": {
     ref: "Psalm 2:8",
     refTB2: "Mazmur 2:8",
     version: "NKJV",
     text: "Ask of Me, and I will give You The nations for Your inheritance, And the ends of the earth for Your possession.",
     tb2: "Mintalah kepada-Ku, maka bangsa-bangsa akan Kuberikan kepada-Mu menjadi milik pusaka-Mu, dan ujung bumi menjadi kepunyaan-Mu."
+  },
+  "Psalm 2:9": {
+    ref: "Psalm 2:9",
+    refTB2: "Mazmur 2:9",
+    version: "NKJV",
+    text: "You shall break them with a rod of iron; You shall dash them to pieces like a potter's vessel.",
+    tb2: "Engkau akan meremukkan mereka dengan gada besi, memecahkan mereka seperti tembikar tukang periuk."
   },
   "Psalm 3:3": {
     ref: "Psalm 3:3",
@@ -7040,6 +7180,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "Why are you cast down, O my soul? And why are you disquieted within me? Hope in God, for I shall yet praise Him For the help of His countenance.",
     tb2: "Mengapa engkau tertekan, hai jiwaku, dan gelisah di dalam diriku? Berharaplah kepada Allah! Sebab aku bersyukur lagi kepada-Nya, penolongku dan Allahku!"
   },
+  "Psalm 45:6": {
+    ref: "Psalm 45:6",
+    refTB2: "Mazmur 45:6",
+    version: "NKJV",
+    text: "Your throne, O God, is forever and ever; A scepter of righteousness is the scepter of Your kingdom.",
+    tb2: "Takhtamu kepunyaan Allah, tetap untuk seterusnya dan selamanya, dan tongkat kerajaanmu adalah tongkat kebenaran."
+  },
   "Psalm 50:15": {
     ref: "Psalm 50:15",
     refTB2: "Mazmur 50:15",
@@ -7075,6 +7222,20 @@ window.BIBLE_VERSES_NKJV = {
     text: "In God is my salvation and my glory; The rock of my strength, And my refuge, is in God.",
     tb2: "Hanya Dialah gunung batuku dan keselamatanku, kota bentengku, aku tidak akan goyah."
   },
+  "Psalm 62:12": {
+    ref: "Psalm 62:12",
+    refTB2: "Mazmur 62:12",
+    version: "NKJV",
+    text: "Also to You, O Lord, belongs mercy; For You render to each one according to his work.",
+    tb2: "dan dari pada-Mulah kasih setia, ya Tuhan; sebab Engkau membalas setiap orang menurut perbuatannya."
+  },
+  "Psalm 69:28": {
+    ref: "Psalm 69:28",
+    refTB2: "Mazmur 69:28",
+    version: "NKJV",
+    text: "Let them be blotted out of the book of the living, And not be written with the righteous.",
+    tb2: "Biarlah mereka dihapuskan dari dalam kitab kehidupan, janganlah mereka tercatat bersama-sama dengan orang-orang benar!"
+  },
   "Psalm 73:25": {
     ref: "Psalm 73:25",
     refTB2: "Mazmur 73:25",
@@ -7102,6 +7263,13 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "You called in trouble, and I delivered you; I answered you in the secret place of thunder; I tested you at the waters of Meribah. Selah",
     tb2: "“Aku telah mengangkat beban dari bahunya, tangannya telah bebas dari keranjang pikulan;"
+  },
+  "Psalm 84:6": {
+    ref: "Psalm 84:6",
+    refTB2: "Mazmur 84:6",
+    version: "NKJV",
+    text: "As they pass through the Valley of Baca, They make it a spring; The rain also covers it with pools.",
+    tb2: "Apabila melintasi lembah Baka, mereka membuatnya menjadi tempat yang bermata air; bahkan hujan pada awal musim menyelubunginya dengan berkat."
   },
   "Psalm 86:4": {
     ref: "Psalm 86:4",
@@ -7186,6 +7354,13 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "1 A Prayer of Moses the man of God. Lord, You have been our dwelling place in all generations.\n2 Before the mountains were brought forth, Or ever You had formed the earth and the world, Even from everlasting to everlasting, You are God.\n3 You turn man to destruction, And say, “Return, O children of men.”\n4 For a thousand years in Your sight Are like yesterday when it is past, And like a watch in the night.\n5 You carry them away like a flood; They are like a sleep. In the morning they are like grass which grows up:\n6 In the morning it flourishes and grows up; In the evening it is cut down and withers.\n7 For we have been consumed by Your anger, And by Your wrath we are terrified.\n8 You have set our iniquities before You, Our secret sins in the light of Your countenance.\n9 For all our days have passed away in Your wrath; We finish our years like a sigh.\n10 The days of our lives are seventy years; And if by reason of strength they are eighty years, Yet their boast is only labor and sorrow; For it is soon cut off, and we fly away.\n11 Who knows the power of Your anger? For as the fear of You, so is Your wrath.\n12 So teach us to number our days, That we may gain a heart of wisdom.\n13 Return, O LORD! How long? And have compassion on Your servants.\n14 Oh, satisfy us early with Your mercy, That we may rejoice and be glad all our days!\n15 Make us glad according to the days in which You have afflicted us, The years in which we have seen evil.\n16 Let Your work appear to Your servants, And Your glory to their children.\n17 And let the beauty of the LORD our God be upon us, And establish the work of our hands for us; Yes, establish the work of our hands.",
     tb2: "1 Doa Musa, abdi Allah. Tuhan, Engkaulah tempat perteduhan kami turun-temurun.\n2 Sebelum gunung-gunung dilahirkan, dan bumi dan dunia diperanakkan, bahkan dari selama-lamanya sampai selama-lamanya Engkaulah Allah.\n3 Engkau mengembalikan manusia kepada debu, dan berkata: “Kembalilah, hai anak-anak manusia!”\n4 Sebab di mata-Mu seribu tahun sama seperti hari kemarin, apabila berlalu, atau seperti suatu giliran jaga di waktu malam.\n5 Engkau menghanyutkan manusia; mereka seperti mimpi, seperti rumput yang bertumbuh,\n6 di waktu pagi berkembang dan bertumbuh, di waktu petang lisut dan layu.\n7 Sungguh, kami habis lenyap karena murka-Mu, dan karena kehangatan amarah-Mu kami terkejut.\n8 Engkau menaruh kesalahan kami di hadapan-Mu, dan dosa kami yang tersembunyi dalam cahaya wajah-Mu.\n9 Sungguh, segala hari kami berlalu karena gemas-Mu, kami menghabiskan tahun-tahun kami seperti keluh.\n10 Masa hidup kami tujuh puluh tahun dan jika kami kuat, delapan puluh tahun, dan kebanggaannya adalah kesukaran dan penderitaan; sebab berlalunya buru-buru, dan kami melayang lenyap.\n11 Siapakah yang mengenal kekuatan murka-Mu dan takut kepada gemas-Mu?\n12 Ajarlah kami menghitung hari-hari kami sedemikian, hingga kami beroleh hati yang bijaksana.\n13 Kembalilah, ya Tuhan -- berapa lama lagi? -- dan sayangilah hamba-hamba-Mu!\n14 Kenyangkanlah kami di waktu pagi dengan kasih setia-Mu, supaya kami bersorak-sorai dan bersukacita semasa hari-hari kami.\n15 Buatlah kami bersukacita seimbang dengan hari-hari Engkau menindas kami, seimbang dengan tahun-tahun kami mengalami celaka.\n16 Biarlah kelihatan kepada hamba-hamba-Mu perbuatan-Mu, dan semarak-Mu kepada anak-anak mereka.\n17 Kiranya kemurahan Tuhan, Allah kami, atas kami, dan teguhkanlah perbuatan tangan kami, ya, perbuatan tangan kami, teguhkanlah itu."
+  },
+  "Psalm 91:13": {
+    ref: "Psalm 91:13",
+    refTB2: "Mazmur 91:13",
+    version: "NKJV",
+    text: "You shall tread upon the lion and the cobra, The young lion and the serpent you shall trample underfoot.",
+    tb2: "Singa dan ular tedung akan kaulangkahi, engkau akan menginjak anak singa dan ular naga."
   },
   "Psalm 93:3-4": {
     ref: "Psalm 93:3–4",
@@ -7334,6 +7509,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "Blessed are those who keep His testimonies, Who seek Him with the whole heart!",
     tb2: "Berbahagialah orang-orang yang memegang peringatan-peringatan-Nya, yang mencari Dia dengan segenap hati,"
   },
+  "Psalm 119:11": {
+    ref: "Psalm 119:11",
+    refTB2: "Mazmur 119:11",
+    version: "NKJV",
+    text: "Your word I have hidden in my heart, That I might not sin against You.",
+    tb2: "Dalam hatiku aku menyimpan janji-Mu, supaya aku jangan berdosa terhadap Engkau."
+  },
   "Psalm 119:88": {
     ref: "Psalm 119:88",
     refTB2: "Mazmur 119:88",
@@ -7411,6 +7593,20 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "Keep your heart with all diligence, For out of it spring the issues of life.",
     tb2: "Jagalah hatimu dengan segala kewaspadaan, karena dari situlah terpancar kehidupan."
+  },
+  "Proverbs 8": {
+    ref: "Proverbs 8",
+    refTB2: "Amsal 8",
+    version: "NKJV",
+    text: "1 Does not wisdom cry out, And understanding lift up her voice?\n2 She takes her stand on the top of the high hill, Beside the way, where the paths meet.\n3 She cries out by the gates, at the entry of the city, At the entrance of the doors:\n4 \"To you, O men, I call, And my voice is to the sons of men.\n5 O you simple ones, understand prudence, And you fools, be of an understanding heart.\n6 Listen, for I will speak of excellent things, And from the opening of my lips will come right things;\n7 For my mouth will speak truth; Wickedness is an abomination to my lips.\n8 All the words of my mouth are with righteousness; Nothing crooked or perverse is in them.\n9 They are all plain to him who understands, And right to those who find knowledge.\n10 Receive my instruction, and not silver, And knowledge rather than choice gold;\n11 For wisdom is better than rubies, And all the things one may desire cannot be compared with her.\n12 \"I, wisdom, dwell with prudence, And find out knowledge and discretion.\n13 The fear of the LORD is to hate evil; Pride and arrogance and the evil way And the perverse mouth I hate.\n14 Counsel is mine, and sound wisdom; I am understanding, I have strength.\n15 By me kings reign, And rulers decree justice.\n16 By me princes rule, and nobles, All the judges of the earth.\n17 I love those who love me, And those who seek me diligently will find me.\n18 Riches and honor are with me, Enduring riches and righteousness.\n19 My fruit is better than gold, yes, than fine gold, And my revenue than choice silver.\n20 I traverse the way of righteousness, In the midst of the paths of justice,\n21 That I may cause those who love me to inherit wealth, That I may fill their treasuries.\n22 \"The LORD possessed me at the beginning of His way, Before His works of old.\n23 I have been established from everlasting, From the beginning, before there was ever an earth.\n24 When there were no depths I was brought forth, When there were no fountains abounding with water.\n25 Before the mountains were settled, Before the hills, I was brought forth;\n26 While as yet He had not made the earth or the fields, Or the primal dust of the world.\n27 When He prepared the heavens, I was there, When He drew a circle on the face of the deep,\n28 When He established the clouds above, When He strengthened the fountains of the deep,\n29 When He assigned to the sea its limit, So that the waters would not transgress His command, When He marked out the foundations of the earth,\n30 Then I was beside Him as a master craftsman; And I was daily His delight, Rejoicing always before Him,\n31 Rejoicing in His inhabited world, And my delight was with the sons of men.\n32 \"Now therefore, listen to me, my children, For blessed are those who keep my ways.\n33 Hear instruction and be wise, And do not disdain it.\n34 Blessed is the man who listens to me, Watching daily at my gates, Waiting at the posts of my doors.\n35 For whoever finds me finds life, And obtains favor from the LORD;\n36 But he who sins against me wrongs his own soul; All those who hate me love death.\"",
+    tb2: "1 Bukankah hikmat berseru-seru, dan kepandaian memperdengarkan suaranya?\n2 Di atas tempat-tempat yang tinggi di tepi jalan, di persimpangan jalan, di situlah ia berdiri.\n3 Di samping pintu-pintu gerbang, di jalan masuk ke kota, di jalan masuk pintu-pintu, ia berteriak:\n4 \"Hai para pria, kepadamulah aku berseru, kepada anak-anak manusia kutujukan suaraku.\n5 Hai orang yang tak berpengalaman, tuntutlah kecerdasan, hai orang bebal, mengertilah dalam hatimu.\n6 Dengarlah, karena aku hendak mengatakan perkara-perkara yang mulia, dan yang keluar dari bibirku adalah hal-hal yang benar.\n7 Karena lidahku mengatakan kebenaran, dan bibirku benci kepada kefasikan.\n8 Segala perkataan mulutku adalah adil, tidak ada yang belat-belit atau serong.\n9 Semuanya itu tepat bagi orang yang berpengertian, dan lurus bagi mereka yang mendapat pengetahuan.\n10 Terimalah didikanku, lebih dari pada perak, dan pengetahuan lebih dari pada emas pilihan.\n11 Karena hikmat lebih berharga dari pada permata, apapun yang diinginkan orang, tidak dapat menyamainya.\n12 Aku, hikmat, tinggal bersama-sama dengan kecerdasan, dan aku mendapat pengetahuan dan kebijaksanaan.\n13 Takut akan TUHAN ialah membenci kejahatan; aku benci kepada kesombongan, kecongkakan, tingkah laku yang jahat, dan mulut penuh tipu muslihat.\n14 Padaku ada nasihat dan pertimbangan, akulah pengertian, padakulah kekuatan.\n15 Karena aku raja-raja memerintah, dan para pembesar menetapkan keadilan.\n16 Karena aku pemimpin-pemimpin berkuasa dan bangsawan-bangsawan memerintah dengan adil.\n17 Aku mengasihi orang yang mengasihi aku, dan orang yang tekun mencari aku akan mendapatkan aku.\n18 Kekayaan dan kehormatan ada padaku, juga harta yang tetap dan keadilan.\n19 Buahku lebih berharga dari pada emas, bahkan dari pada emas tua, hasilku lebih dari pada perak pilihan.\n20 Aku berjalan pada jalan kebenaran, di tengah-tengah jalan keadilan,\n21 supaya kuwariskan harta kepada yang mengasihi aku, dan kuisi penuh perbendaharaan mereka.\n22 TUHAN telah menciptakan aku sebagai permulaan pekerjaan-Nya, sebagai perbuatan-Nya yang pertama-tama dahulu kala.\n23 Sudah pada zaman purbakala aku dibentuk, pada mula pertama, sebelum bumi ada.\n24 Sebelum air samudera raya ada, aku telah lahir, sebelum ada sumber-sumber yang sarat dengan air.\n25 Sebelum gunung-gunung tertanam dan lebih dahulu dari pada bukit-bukit aku telah lahir;\n26 sebelum Ia membuat bumi dengan padang-padangnya atau debu dataran yang pertama.\n27 Ketika Ia mempersiapkan langit, aku di sana, ketika Ia menggaris kaki langit pada permukaan air samudera raya,\n28 ketika Ia menetapkan awan-awan di atas, dan mata air samudera raya meluap dengan deras,\n29 ketika Ia menentukan batas kepada laut, supaya air jangan melanggar titah-Nya, dan ketika Ia menetapkan dasar-dasar bumi,\n30 aku ada serta-Nya sebagai anak kesayangan, setiap hari aku menjadi kesenangan-Nya, dan senantiasa bermain-main di hadapan-Nya;\n31 aku bermain-main di atas muka bumi-Nya dan anak-anak manusia menjadi kesenanganku.\n32 Oleh sebab itu, hai anak-anak, dengarkanlah aku, berbahagialah mereka yang memelihara jalan-jalanku.\n33 Dengarkanlah didikan, maka kamu menjadi bijak; janganlah mengabaikannya.\n34 Berbahagialah orang yang mendengarkan aku, yang setiap hari berjaga-jaga dekat pintuku, yang menanti-nanti di tiang pintu gerbangku.\n35 Karena siapa mendapatkan aku, mendapatkan hidup, dan TUHAN berkenan akan dia.\n36 Tetapi siapa tidak mendapatkan aku, merugikan dirinya; semua orang yang membenci aku, mencintai maut.\""
+  },
+  "Proverbs 8:22-23": {
+    ref: "Proverbs 8:22–23",
+    refTB2: "Amsal 8:22–23",
+    version: "NKJV",
+    text: "22 \"The LORD possessed me at the beginning of His way, Before His works of old.\n23 I have been established from everlasting, From the beginning, before there was ever an earth.",
+    tb2: "22 TUHAN telah menciptakan aku sebagai permulaan pekerjaan-Nya, sebagai perbuatan-Nya yang pertama-tama dahulu kala.\n23 Sudah pada zaman purbakala aku dibentuk, pada mula pertama, sebelum bumi ada."
   },
   "Proverbs 11:24": {
     ref: "Proverbs 11:24",
@@ -7533,6 +7729,20 @@ window.BIBLE_VERSES_NKJV = {
     text: "A garden enclosed Is my sister, my spouse, A spring shut up, A fountain sealed.",
     tb2: "Dinda, pengantinku, kebun tertutup engkau, kebun tertutup dan mata air termeterai."
   },
+  "Song of Songs 5": {
+    ref: "Song of Songs 5",
+    refTB2: "Kidung Agung 5",
+    version: "NKJV",
+    text: "1 I have come to my garden, my sister, my spouse; I have gathered my myrrh with my spice; I have eaten my honeycomb with my honey; I have drunk my wine with my milk. Eat, O friends! Drink, yes, drink deeply, O beloved ones!\n2 I sleep, but my heart is awake; It is the voice of my beloved! He knocks, saying, \"Open for me, my sister, my love, My dove, my perfect one; For my head is covered with dew, My locks with the drops of the night.\"\n3 I have taken off my robe; How can I put it on again? I have washed my feet; How can I defile them?\n4 My beloved put his hand By the latch of the door, And my heart yearned for him.\n5 I arose to open for my beloved, And my hands dripped with myrrh, My fingers with liquid myrrh, On the handles of the lock.\n6 I opened for my beloved, But my beloved had turned away and was gone. My heart leaped up when he spoke. I sought him, but I could not find him; I called him, but he gave me no answer.\n7 The watchmen who went about the city found me. They struck me, they wounded me; The keepers of the walls Took my veil away from me.\n8 I charge you, O daughters of Jerusalem, If you find my beloved, That you tell him I am lovesick!\n9 What is your beloved More than another beloved, O fairest among women? What is your beloved More than another beloved, That you so charge us?\n10 My beloved is white and ruddy, Chief among ten thousand.\n11 His head is like the finest gold; His locks are wavy, And black as a raven.\n12 His eyes are like doves By the rivers of waters, Washed with milk, And fitly set.\n13 His cheeks are like a bed of spices, Banks of scented herbs. His lips are lilies, Dripping liquid myrrh.\n14 His hands are rods of gold Set with beryl. His body is carved ivory Inlaid with sapphires.\n15 His legs are pillars of marble Set on bases of fine gold. His countenance is like Lebanon, Excellent as the cedars.\n16 His mouth is most sweet, Yes, he is altogether lovely. This is my beloved, And this is my friend, O daughters of Jerusalem!",
+    tb2: "1 Aku datang ke kebunku, dinda, pengantinku, kukumpulkan mur dan rempah-rempahku, kumakan sambang dan maduku, kuminum anggur dan susuku. Makanlah, teman-teman, minumlah, minumlah sampai mabuk cinta!\n2 Aku tidur, tetapi hatiku bangun. Dengarlah, kekasihku mengetuk. \"Bukalah pintu, dinda, manisku, merpatiku, idamanku, karena kepalaku penuh embun, dan rambutku penuh tetesan embun malam.\"\n3 Bajuku telah kutanggalkan, apakah aku akan mengenakannya lagi? Kakiku telah kubasuh, apakah aku akan mengotorkannya pula?\n4 Kekasihku memasukkan tangannya melalui lobang pintu, berdebar-debarlah hatiku.\n5 Aku bangun untuk membuka pintu bagi kekasihku, tanganku bertetesan mur; jari-jariku bertetesan cairan mur pada pegangan pintu.\n6 Kekasihku kubukakan pintu, tetapi kekasihku sudah pergi, lenyap. Seperti pingsan aku ketika ia menghilang. Kucari dia, tetapi tak kutemukan, kupanggil, tetapi tak disahutnya.\n7 Aku ditemui peronda-peronda kota, aku dipukul dan dilukai; selendangku dirampas oleh penjaga-penjaga tembok.\n8 Kusumpahi kamu, puteri-puteri Yerusalem: bila kamu menemukan kekasihku, apakah yang akan kamu katakan kepadanya? Katakanlah, bahwa sakit asmara aku!\n9 Apakah kelebihan kekasihmu dari pada kekasih yang lain, hai jelita di antara wanita? Apakah kelebihan kekasihmu dari pada kekasih yang lain, sehingga engkau menyumpahi kami demikian?\n10 Kekasihku putih bersih dan merah segar, menyolok mata di antara selaksa orang.\n11 Kepalanya bagaikan emas, emas tua, rambutnya mayang korma, hitam seperti gagak.\n12 Matanya bagaikan merpati pada batang air, bermandi dalam susu, duduk di atas kolam.\n13 Pipinya bagaikan bedeng rempah-rempah, bukit-bukit tumbuhan yang harum. Bibirnya bunga bakung, bertetesan cairan mur.\n14 Tangannya bundar seperti emas, berhiaskan permata Tarsis. Tubuhnya gading yang licin, bertabur batu nilam.\n15 Kakinya tiang-tiang marmar putih, bertumpu pada alas emas murni. Perawakannya seperti gunung Libanon, terpilih seperti pohon-pohon aras.\n16 Kata-katanya manis semata-mata, segala sesuatu padanya menarik. Demikianlah kekasihku, demikianlah temanku, hai puteri-puteri Yerusalem."
+  },
+  "Song of Songs 5:2": {
+    ref: "Song of Songs 5:2",
+    refTB2: "Kidung Agung 5:2",
+    version: "NKJV",
+    text: "I sleep, but my heart is awake; It is the voice of my beloved! He knocks, saying, \"Open for me, my sister, my love, My dove, my perfect one; For my head is covered with dew, My locks with the drops of the night.\"",
+    tb2: "Aku tidur, tetapi hatiku bangun. Dengarlah, kekasihku mengetuk. \"Bukalah pintu, dinda, manisku, merpatiku, idamanku, karena kepalaku penuh embun, dan rambutku penuh tetesan embun malam.\""
+  },
   "Song of Songs 6:4": {
     ref: "Song of Songs 6:4",
     refTB2: "Kidung Agung 6:4",
@@ -7618,6 +7828,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "Also I heard the voice of the Lord, saying: \"Whom shall I send, And who will go for Us?\" Then I said, \"Here am I! Send me.\"",
     tb2: "Lalu aku mendengar suara Tuhan berfirman: \"Siapakah yang akan Kuutus, dan siapakah yang mau pergi untuk Aku?\" Maka sahutku: \"Ini aku, utuslah aku!\""
   },
+  "Isaiah 7:9": {
+    ref: "Isaiah 7:9",
+    refTB2: "Yesaya 7:9",
+    version: "NKJV",
+    text: "The head of Ephraim is Samaria, And the head of Samaria is Remaliah's son. If you will not believe, Surely you shall not be established.\" '",
+    tb2: "Dan kepala Efraim ialah Samaria, dan kepala Samaria ialah anak Remalya. Jika kamu tidak percaya, sungguh, kamu tidak teguh jaya.\""
+  },
   "Isaiah 8:8": {
     ref: "Isaiah 8:8",
     refTB2: "Yesaya 8:8",
@@ -7702,6 +7919,55 @@ window.BIBLE_VERSES_NKJV = {
     text: "For you have said in your heart: 'I will ascend into heaven, I will exalt my throne above the stars of God; I will also sit on the mount of the congregation On the farthest sides of the north;",
     tb2: "Engkau yang tadinya berkata dalam hatimu: Aku hendak naik ke langit, aku hendak mendirikan takhtaku mengatasi bintang-bintang Allah, dan aku hendak duduk di atas bukit pertemuan, jauh di sebelah utara."
   },
+  "Isaiah 22": {
+    ref: "Isaiah 22",
+    refTB2: "Yesaya 22",
+    version: "NKJV",
+    text: "1 The burden against the Valley of Vision. What ails you now, that you have all gone up to the housetops,\n2 You who are full of noise, A tumultuous city, a joyous city? Your slain men are not slain with the sword, Nor dead in battle.\n3 All your rulers have fled together; They are captured by the archers. All who are found in you are bound together; They have fled from afar.\n4 Therefore I said, \"Look away from me, I will weep bitterly; Do not labor to comfort me Because of the plundering of the daughter of my people.\"\n5 For it is a day of trouble and treading down and perplexity By the Lord GOD of hosts In the Valley of Vision— Breaking down the walls And of crying to the mountain.\n6 Elam bore the quiver With chariots of men and horsemen, And Kir uncovered the shield.\n7 It shall come to pass that your choicest valleys Shall be full of chariots, And the horsemen shall set themselves in array at the gate.\n8 He removed the protection of Judah. You looked in that day to the armor of the House of the Forest;\n9 You also saw the damage to the city of David, That it was great; And you gathered together the waters of the lower pool.\n10 You numbered the houses of Jerusalem, And the houses you broke down To fortify the wall.\n11 You also made a reservoir between the two walls For the water of the old pool. But you did not look to its Maker, Nor did you have respect for Him who fashioned it long ago.\n12 And in that day the Lord GOD of hosts Called for weeping and for mourning, For baldness and for girding with sackcloth.\n13 But instead, joy and gladness, Slaying oxen and killing sheep, Eating meat and drinking wine: \"Let us eat and drink, for tomorrow we die!\"\n14 Then it was revealed in my hearing by the LORD of hosts, \"Surely for this iniquity there will be no atonement for you, Even to your death,\" says the Lord GOD of hosts.\n15 Thus says the Lord GOD of hosts: \"Go, proceed to this steward, To Shebna, who is over the house, and say:\n16 'What have you here, and whom have you here, That you have hewn a sepulcher here, As he who hews himself a sepulcher on high, Who carves a tomb for himself in a rock?\n17 Indeed, the LORD will throw you away violently, O mighty man, And will surely seize you.\n18 He will surely turn violently and toss you like a ball Into a large country; There you shall die, and there your glorious chariots Shall be the shame of your master's house.\n19 So I will drive you out of your office, And from your position he will pull you down.\n20 'Then it shall be in that day, That I will call My servant Eliakim the son of Hilkiah;\n21 I will clothe him with your robe And strengthen him with your belt; I will commit your responsibility into his hand. He shall be a father to the inhabitants of Jerusalem And to the house of Judah.\n22 The key of the house of David I will lay on his shoulder; So he shall open, and no one shall shut; And he shall shut, and no one shall open.\n23 I will fasten him as a peg in a secure place, And he will become a glorious throne to his father's house.\n24 'They will hang on him all the glory of his father's house, the offspring and the posterity, all vessels of small quantity, from the cups to all the pitchers.\n25 In that day,' says the LORD of hosts, 'the peg that is fastened in the secure place will be removed and be cut down and fall, and the burden that was on it will be cut off; for the LORD has spoken.' \"",
+    tb2: "1 Ucapan ilahi terhadap Lembah Penglihatan. Apakah gerangan yang terjadi padamu, sehingga sekalian pendudukmu naik ke atas sotoh rumah?\n2 Hai kota yang penuh keributan, kota yang ramai, kota yang bersukaria! Orang-orangmu yang tewas bukan tewas oleh pedang dan bukan mati dalam pertempuran.\n3 Semua pemimpinmu sama-sama melarikan diri, tetapi mereka tertawan tanpa panah; semua orang yang didapati padamu ditawan, walaupun sudah lari jauh-jauh.\n4 Sebab itu aku berkata: \"Biarkanlah aku, aku mau menangis dengan pedih; janganlah coba menghiburkan aku karena kebinasaan puteri bangsaku!\"\n5 Sebab Tuhan ALLAH semesta alam menentukan suatu hari kegemparan, hari penginjak-injakan dan hari kekacauan di Lembah Penglihatan. Tembok kota diruntuhkan dan teriakan minta tolong menggema ke gunung-gunung.\n6 Orang Elam mengangkat tabung panah, orang Aram mengendarai kuda, dan orang Kir menanggalkan sarung perisai.\n7 Lembah-lembahmu yang terpilih penuh dengan kereta, dan orang-orang berkuda mengambil kedudukan menghadap pintu gerbang.\n8 Dan Ia menyingkirkan tudung Yehuda. Pada waktu itu kamu melihat kepada persediaan senjata di Gedung Hutan,\n9 dan kamu memperhatikan, betapa banyaknya pecahan-pecahan di kota Daud. Kamu mengumpulkan air di kolam bawah,\n10 kamu menghitung rumah-rumah di Yerusalem dan merobohkan rumah-rumah untuk memperkuat tembok.\n11 Kamu membuat kolam di antara kedua tembok untuk air dari kolam yang lama, tetapi kamu tidak memandang kepada Dia yang telah menentukannya, dan kamu tidak melihat kepada Dia yang telah merancangkannya dari jauh.\n12 Pada waktu itu Tuhan ALLAH semesta alam menyerukan untuk menangis dan meratap, untuk menggundul kepala dan mengenakan kain kabung;\n13 tetapi lihat, di sana ada kegirangan dan sukacita, orang membantai lembu dan menyembelih domba, makan daging dan minum anggur, sambil berseru: \"Marilah kita makan dan minum, sebab besok kita mati!\"\n14 TUHAN semesta alam menyatakan diri kepadaku: \"Sesungguhnya, kesalahan ini tidak akan diampuni kepadamu sampai kamu mati,\" firman Tuhan ALLAH semesta alam.\n15 Beginilah firman Tuhan ALLAH semesta alam: \"Mari, pergilah kepada pengurus istana itu, yaitu Sebna, kepala istana, dan katakanlah kepadanya:\n16 Apakah urusanmu di sini, dan siapakah kaum keluargamu di sini, maka engkau menggali kubur di sini bagimu? Engkau menggali kubur di tempat yang tinggi, dan memahat tempat kediamanmu di bukit batu!\n17 Sesungguhnya, TUHAN akan melemparkan engkau jauh-jauh, hai orang perkasa! Ia akan mencengkam engkau erat-erat\n18 dan menggulung engkau bulat-bulat seperti bola, lalu melemparkan engkau ke negeri yang luas; di sanalah nanti engkau mati, dan di sanalah nanti kereta-keretamu yang indah-indah, hai engkau yang memalukan bagi rumah tuanmu!\n19 Aku akan melemparkan engkau dari jabatanmu, dan dari pangkatmu engkau akan dijatuhkan.\n20 Maka pada waktu itu Aku akan memanggil hamba-Ku, Elyakim bin Hilkia:\n21 Aku akan mengenakan kepadanya jubahmu, dan ikat pinggangmu akan Kuikatkan kepadanya, kekuasaanmu akan Kuserahkan ke tangannya; maka ia akan menjadi bapa bagi penduduk Yerusalem dan bagi kaum Yehuda.\n22 Aku akan menaruh kunci rumah Daud ke atas bahunya: apabila ia membuka, tidak ada yang dapat menutup; apabila ia menutup, tidak ada yang dapat membuka.\n23 Aku akan memberi dia kedudukan yang teguh seperti gantungan yang tertancap kuat-kuat pada tempat yang kokoh, dan ia akan menjadi kursi kehormatan bagi kaum keluarganya.\n24 Maka pada gantungan itu akan digantungkan segenap kemuliaan kaum keluarganya, anak cucu, dan segala keturunannya, perkakas-perkakas kecil, baik yang berupa piala-piala maupun yang berupa buli-buli.\n25 Pada waktu itu, demikianlah firman TUHAN semesta alam, gantungan yang tertancap kuat-kuat pada tempat yang kokoh itu akan bergeser dan patah lalu jatuh, sehingga beban yang ada padanya akan hancur, sebab TUHAN yang mengatakannya.\""
+  },
+  "Isaiah 22:5": {
+    ref: "Isaiah 22:5",
+    refTB2: "Yesaya 22:5",
+    version: "NKJV",
+    text: "For it is a day of trouble and treading down and perplexity By the Lord GOD of hosts In the Valley of Vision— Breaking down the walls And of crying to the mountain.",
+    tb2: "Sebab Tuhan ALLAH semesta alam menentukan suatu hari kegemparan, hari penginjak-injakan dan hari kekacauan di Lembah Penglihatan. Tembok kota diruntuhkan dan teriakan minta tolong menggema ke gunung-gunung."
+  },
+  "Isaiah 22:13": {
+    ref: "Isaiah 22:13",
+    refTB2: "Yesaya 22:13",
+    version: "NKJV",
+    text: "But instead, joy and gladness, Slaying oxen and killing sheep, Eating meat and drinking wine: \"Let us eat and drink, for tomorrow we die!\"",
+    tb2: "tetapi lihat, di sana ada kegirangan dan sukacita, orang membantai lembu dan menyembelih domba, makan daging dan minum anggur, sambil berseru: \"Marilah kita makan dan minum, sebab besok kita mati!\""
+  },
+  "Isaiah 22:14": {
+    ref: "Isaiah 22:14",
+    refTB2: "Yesaya 22:14",
+    version: "NKJV",
+    text: "Then it was revealed in my hearing by the LORD of hosts, \"Surely for this iniquity there will be no atonement for you, Even to your death,\" says the Lord GOD of hosts.",
+    tb2: "TUHAN semesta alam menyatakan diri kepadaku: \"Sesungguhnya, kesalahan ini tidak akan diampuni kepadamu sampai kamu mati,\" firman Tuhan ALLAH semesta alam."
+  },
+  "Isaiah 22:15-22": {
+    ref: "Isaiah 22:15–22",
+    refTB2: "Yesaya 22:15–22",
+    version: "NKJV",
+    text: "15 Thus says the Lord GOD of hosts: \"Go, proceed to this steward, To Shebna, who is over the house, and say:\n16 'What have you here, and whom have you here, That you have hewn a sepulcher here, As he who hews himself a sepulcher on high, Who carves a tomb for himself in a rock?\n17 Indeed, the LORD will throw you away violently, O mighty man, And will surely seize you.\n18 He will surely turn violently and toss you like a ball Into a large country; There you shall die, and there your glorious chariots Shall be the shame of your master's house.\n19 So I will drive you out of your office, And from your position he will pull you down.\n20 'Then it shall be in that day, That I will call My servant Eliakim the son of Hilkiah;\n21 I will clothe him with your robe And strengthen him with your belt; I will commit your responsibility into his hand. He shall be a father to the inhabitants of Jerusalem And to the house of Judah.\n22 The key of the house of David I will lay on his shoulder; So he shall open, and no one shall shut; And he shall shut, and no one shall open.",
+    tb2: "15 Beginilah firman Tuhan ALLAH semesta alam: \"Mari, pergilah kepada pengurus istana itu, yaitu Sebna, kepala istana, dan katakanlah kepadanya:\n16 Apakah urusanmu di sini, dan siapakah kaum keluargamu di sini, maka engkau menggali kubur di sini bagimu? Engkau menggali kubur di tempat yang tinggi, dan memahat tempat kediamanmu di bukit batu!\n17 Sesungguhnya, TUHAN akan melemparkan engkau jauh-jauh, hai orang perkasa! Ia akan mencengkam engkau erat-erat\n18 dan menggulung engkau bulat-bulat seperti bola, lalu melemparkan engkau ke negeri yang luas; di sanalah nanti engkau mati, dan di sanalah nanti kereta-keretamu yang indah-indah, hai engkau yang memalukan bagi rumah tuanmu!\n19 Aku akan melemparkan engkau dari jabatanmu, dan dari pangkatmu engkau akan dijatuhkan.\n20 Maka pada waktu itu Aku akan memanggil hamba-Ku, Elyakim bin Hilkia:\n21 Aku akan mengenakan kepadanya jubahmu, dan ikat pinggangmu akan Kuikatkan kepadanya, kekuasaanmu akan Kuserahkan ke tangannya; maka ia akan menjadi bapa bagi penduduk Yerusalem dan bagi kaum Yehuda.\n22 Aku akan menaruh kunci rumah Daud ke atas bahunya: apabila ia membuka, tidak ada yang dapat menutup; apabila ia menutup, tidak ada yang dapat membuka."
+  },
+  "Isaiah 24:22": {
+    ref: "Isaiah 24:22",
+    refTB2: "Yesaya 24:22",
+    version: "NKJV",
+    text: "They will be gathered together, As prisoners are gathered in the pit, And will be shut up in the prison; After many days they will be punished.",
+    tb2: "Mereka akan dikumpulkan bersama-sama, seperti orang tahanan dalam liang, dan mereka akan dikurung dalam kurungan, dan sesudah beberapa waktu lamanya barulah mereka akan dihukum."
+  },
+  "Isaiah 26:20": {
+    ref: "Isaiah 26:20",
+    refTB2: "Yesaya 26:20",
+    version: "NKJV",
+    text: "Come, my people, enter your chambers, And shut your doors behind you; Hide yourself, as it were, for a little moment, Until the indignation is past.",
+    tb2: "Mari, hai bangsaku, masuklah ke dalam kamar-kamarmu, tutuplah pintu sesudah engkau masuk, bersembunyilah barang sesaat lamanya, sampai amarah itu berlalu!"
+  },
   "Isaiah 27:8": {
     ref: "Isaiah 27:8",
     refTB2: "Yesaya 27:8",
@@ -7765,6 +8031,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "Thus says the LORD, the King of Israel, And his Redeemer, the LORD of hosts: 'I am the First and I am the Last; Besides Me there is no God.",
     tb2: "Beginilah firman TUHAN, Raja dan Penebus Israel, TUHAN semesta alam: \"Akulah yang terdahulu dan Akulah yang terkemudian; tidak ada Allah selain dari pada-Ku."
   },
+  "Isaiah 48:10": {
+    ref: "Isaiah 48:10",
+    refTB2: "Yesaya 48:10",
+    version: "NKJV",
+    text: "Behold, I have refined you, but not as silver; I have tested you in the furnace of affliction.",
+    tb2: "Sesungguhnya, Aku telah memurnikan engkau, namun bukan seperti perak, tetapi Aku telah menguji engkau dalam dapur kesengsaraan."
+  },
   "Isaiah 48:12": {
     ref: "Isaiah 48:12",
     refTB2: "Yesaya 48:12",
@@ -7778,6 +8051,13 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "And He has made My mouth like a sharp sword; In the shadow of His hand He has hidden Me, And made Me a polished shaft; In His quiver He has hidden Me.”",
     tb2: "Ia telah membuat mulutku sebagai pedang yang tajam dan membuat aku berlindung dalam naungan tangan-Nya. Ia telah membuat aku menjadi anak panah yang runcing dan menyembunyikan aku dalam tabung panah-Nya."
+  },
+  "Isaiah 49:9": {
+    ref: "Isaiah 49:9",
+    refTB2: "Yesaya 49:9",
+    version: "NKJV",
+    text: "That you may say to the prisoners, 'Go forth,' To those who are in darkness, 'Show yourselves.' \"They shall feed along the roads, And their pastures shall be on all desolate heights.",
+    tb2: "untuk mengatakan kepada orang-orang yang terkurung: \"Keluarlah!\" dan kepada orang-orang yang ada dalam gelap: \"Tampillah!\" Di sepanjang jalan mereka akan mendapat makanan, dan di segala bukit yang gundul akan ada padang rumput bagi mereka."
   },
   "Isaiah 53": {
     ref: "Isaiah 53",
@@ -7821,6 +8101,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "Therefore I will divide Him a portion with the great, And He shall divide the spoil with the strong, Because He poured out His soul unto death, And He was numbered with the transgressors, And He bore the sin of many, And made intercession for the transgressors.",
     tb2: "Sebab itu Aku akan membagikan kepadanya orang-orang besar sebagai rampasan, dan ia akan memperoleh orang-orang kuat sebagai jarahan, yaitu sebagai ganti karena ia telah menyerahkan nyawanya ke dalam maut dan karena ia terhitung di antara pemberontak-pemberontak, sekalipun ia menanggung dosa banyak orang dan berdoa untuk pemberontak-pemberontak."
   },
+  "Isaiah 55:1": {
+    ref: "Isaiah 55:1",
+    refTB2: "Yesaya 55:1",
+    version: "NKJV",
+    text: "\"Ho! Everyone who thirsts, Come to the waters; And you who have no money, Come, buy and eat. Yes, come, buy wine and milk Without money and without price.",
+    tb2: "Ayo, hai semua orang yang haus, marilah dan minumlah air, dan hai orang yang tidak mempunyai uang, marilah! Terimalah gandum tanpa uang pembeli dan makanlah, juga anggur dan susu tanpa bayaran!"
+  },
   "Isaiah 55:1-6": {
     ref: "Isaiah 55:1–6",
     refTB2: "Yesaya 55:1–6",
@@ -7834,6 +8121,13 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "Indeed I have given him as a witness to the people, A leader and commander for the people.",
     tb2: "Sesungguhnya, Aku telah menetapkan dia menjadi saksi bagi bangsa-bangsa, menjadi seorang raja dan pemerintah bagi suku-suku bangsa;"
+  },
+  "Isaiah 59:15": {
+    ref: "Isaiah 59:15",
+    refTB2: "Yesaya 59:15",
+    version: "NKJV",
+    text: "So truth fails, And he who departs from evil makes himself a prey. Then the LORD saw it, and it displeased Him That there was no justice.",
+    tb2: "Dengan demikian kebenaran telah hilang, dan siapa yang menjauhi kejahatan, ia menjadi korban rampasan. Melihat itu TUHAN menjadi tidak senang, sebab tidak ada keadilan."
   },
   "Isaiah 61:10": {
     ref: "Isaiah 61:10",
@@ -7926,6 +8220,20 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "“Therefore prophesy against them all these words, and say to them: ‘The LORD will roar from on high, And utter His voice from His holy habitation; He will roar mightily against His fold. He will give a shout, as those who tread the grapes, Against all the inhabitants of the earth.",
     tb2: "Tetapi engkau ini, bernubuatlah kepada mereka segala perkataan ini dan katakanlah kepada mereka: TUHAN mengaum dari tempat tinggi, dan dari kediaman-Nya yang kudus Ia memperdengarkan suara-Nya; Ia mengaum dengan dahsyat terhadap padang-Nya, bersorak seperti orang-orang yang mengirik anggur terhadap segala penduduk bumi."
+  },
+  "Jeremiah 30:7": {
+    ref: "Jeremiah 30:7",
+    refTB2: "Yeremia 30:7",
+    version: "NKJV",
+    text: "Alas! For that day is great, So that none is like it; And it is the time of Jacob's trouble, But he shall be saved out of it.",
+    tb2: "Sungguh, hari itu hari yang besar, tidak ada taranya; suatu masa kesesakan bagi Yakub, tetapi ia akan diselamatkan dari padanya."
+  },
+  "Jeremiah 30:11": {
+    ref: "Jeremiah 30:11",
+    refTB2: "Yeremia 30:11",
+    version: "NKJV",
+    text: "For I am with you,' says the LORD, 'to save you; Though I make a full end of all nations where I have scattered you, Yet I will not make a complete end of you. But I will correct you in justice, And will not let you go altogether unpunished.'",
+    tb2: "Sebab Aku menyertai engkau, demikianlah firman TUHAN, untuk menyelamatkan engkau; Aku akan membinasakan sama sekali segala bangsa ke mana engkau Kuserakkan, tetapi engkau tidak akan Kubinasakan sama sekali; Aku akan menghajar engkau menurut hukum dan sekali-kali tidak akan membebaskan engkau dari hukuman."
   },
   "Jeremiah 31:31-34": {
     ref: "Jeremiah 31:31–34",
@@ -8020,12 +8328,26 @@ window.BIBLE_VERSES_NKJV = {
     text: "and the LORD said to him, \"Go through the midst of the city, through the midst of Jerusalem, and put a mark on the foreheads of the men who sigh and cry over all the abominations that are done within it.\"",
     tb2: "Lalu TUHAN berfirman kepadanya: \"Jalanilah seluruh kota, yaitu seluruh Yerusalem, dan bubuhilah tanda di dahi orang-orang yang berkeluh kesah dan mengaduh karena segala perbuatan-perbuatan keji yang dilakukan di sana.\""
   },
+  "Ezekiel 10": {
+    ref: "Ezekiel 10",
+    refTB2: "Yehezkiel 10",
+    version: "NKJV",
+    text: "1 And I looked, and there in the firmament that was above the head of the cherubim, there appeared something like a sapphire stone, having the appearance of the likeness of a throne.\n2 Then He spoke to the man clothed with linen, and said, \"Go in among the wheels, under the cherub, fill your hands with coals of fire from among the cherubim, and scatter them over the city.\" And he went in as I watched.\n3 Now the cherubim were standing on the south side of the temple when the man went in, and the cloud filled the inner court.\n4 Then the glory of the LORD went up from the cherub, and paused over the threshold of the temple; and the house was filled with the cloud, and the court was full of the brightness of the LORD's glory.\n5 And the sound of the wings of the cherubim was heard even in the outer court, like the voice of Almighty God when He speaks.\n6 Then it happened, when He commanded the man clothed in linen, saying, \"Take fire from among the wheels, from among the cherubim,\" that he went in and stood beside the wheels.\n7 And the cherub stretched out his hand from among the cherubim to the fire that was among the cherubim, and took some of it and put it into the hands of the man clothed with linen, who took it and went out.\n8 The cherubim appeared to have the form of a man's hand under their wings.\n9 And when I looked, there were four wheels by the cherubim, one wheel by one cherub and another wheel by each other cherub; the wheels appeared to have the color of a beryl stone.\n10 As for their appearance, all four looked alike—as it were, a wheel in the middle of a wheel.\n11 When they went, they went toward any of their four directions; they did not turn aside when they went, but followed in the direction the head was facing. They did not turn aside when they went.\n12 And their whole body, with their back, their hands, their wings, and the wheels that the four had, were full of eyes all around.\n13 As for the wheels, they were called in my hearing, \"Wheel.\"\n14 Each one had four faces: the first face was the face of a cherub, the second face the face of a man, the third the face of a lion, and the fourth the face of an eagle.\n15 And the cherubim were lifted up. This was the living creature I saw by the River Chebar.\n16 When the cherubim went, the wheels went beside them; and when the cherubim lifted their wings to mount up from the earth, the same wheels also did not turn from beside them.\n17 When the cherubim stood still, the wheels stood still, and when one was lifted up, the other lifted itself up, for the spirit of the living creature was in them.\n18 Then the glory of the LORD departed from the threshold of the temple and stood over the cherubim.\n19 And the cherubim lifted their wings and mounted up from the earth in my sight. When they went out, the wheels were beside them; and they stood at the door of the east gate of the LORD's house, and the glory of the God of Israel was above them.\n20 This is the living creature I saw under the God of Israel by the River Chebar, and I knew they were cherubim.\n21 Each one had four faces and each one four wings, and the likeness of the hands of a man was under their wings.\n22 And the likeness of their faces was the same as the faces which I had seen by the River Chebar, their appearance and their persons. They each went straight forward.",
+    tb2: "1 Kemudian aku melihat, sungguh, di atas cakrawala yang ada di atas kepala kerub-kerub itu kelihatan sesuatu seperti permata lazurit; kelihatannya seperti takhta.\n2 Lalu Ia berfirman kepada orang yang berpakaian kain lenan itu: \"Masuklah ke tengah-tengah roda-roda di bawah kerub-kerub itu dan isilah kedua tanganmu penuh dengan bara api dari tengah-tengah kerub-kerub itu dan siramkanlah itu ke atas kota itu.\" Lalu masuklah ia ke situ di depan mataku.\n3 Pada waktu orang itu masuk, kerub-kerub itu berdiri di sebelah selatan Bait Suci dan awan memenuhi pelataran dalam.\n4 Kemudian kemuliaan TUHAN naik dari atas kerub-kerub itu ke ambang pintu Bait Suci; Bait Suci dipenuhi awan dan pelataran penuh dengan sinar kemuliaan TUHAN.\n5 Dan bunyi kepak sayap kerub-kerub itu terdengar sampai ke pelataran luar, seperti suara Allah Yang Mahakuasa, kalau Ia berfirman.\n6 Waktu Ia memerintahkan orang yang berpakaian kain lenan itu: \"Ambillah api dari tengah-tengah roda-roda, dari tengah-tengah kerub-kerub itu,\" maka masuklah orang itu dan berdiri di samping sebuah roda.\n7 Lalu salah satu kerub itu mengulurkan tangannya ke tengah-tengah kerub-kerub itu kepada api yang ada di tengah-tengah kerub-kerub itu dan mengambil api, lalu menaruhnya ke tangan orang yang berpakaian kain lenan itu; orang ini menerimanya dan pergi.\n8 Pada kerub-kerub itu kelihatan sesuatu seperti tangan manusia di bawah sayapnya.\n9 Dan aku melihat, sungguh, ada empat roda di sisi kerub-kerub itu, setiap roda di sisi satu kerub dan roda-roda itu kelihatannya seperti kilauan permata pirus.\n10 Keempat roda itu kelihatannya serupa, seolah-olah roda yang satu di tengah-tengah roda yang lain.\n11 Kalau mereka berjalan, mereka dapat menuju keempat jurusan; mereka tidak usah berbalik kalau berjalan, tetapi mereka berjalan ke jurusan yang dituju oleh kepala, tanpa berbalik waktu berjalan.\n12 Seluruh tubuh mereka, punggungnya, tangannya dan sayapnya penuh dengan mata sekelilingnya, juga keempat roda itu.\n13 Roda-roda itu, demikian aku mendengar, dinamai \"pusaran angin\".\n14 Masing-masing kerub mempunyai empat muka; muka yang pertama ialah muka kerub, muka yang kedua ialah muka manusia, muka yang ketiga muka singa dan muka yang keempat muka burung rajawali.\n15 Lalu kerub-kerub itu naik ke atas; itulah makhluk-makhluk hidup yang kulihat dekat sungai Kebar.\n16 Kalau kerub-kerub itu berjalan, roda-roda itu berjalan di sampingnya dan kalau kerub-kerub itu mengembangkan sayapnya untuk naik dari bumi, roda-roda itu tidak berpisah dari sampingnya.\n17 Kalau mereka berhenti, roda-roda itupun berhenti dan kalau mereka naik, roda-roda itupun naik bersama-sama dengan mereka, sebab roh makhluk-makhluk hidup itu berada di dalam roda-roda itu.\n18 Kemudian kemuliaan TUHAN pergi dari ambang pintu Bait Suci dan hinggap di atas kerub-kerub itu.\n19 Lalu kerub-kerub itu mengembangkan sayapnya dan naik dari bumi di depan mataku dan roda-roda itu di samping mereka; mereka berhenti di pintu gerbang timur rumah TUHAN, sedang kemuliaan Allah Israel ada di atas mereka.\n20 Itulah makhluk-makhluk hidup yang kulihat di bawah Allah Israel dekat sungai Kebar, dan aku tahu bahwa mereka itu kerub-kerub.\n21 Masing-masing mempunyai empat muka dan empat sayap dan di bawah sayapnya ada sesuatu seperti tangan manusia.\n22 Dan muka mereka sama dengan muka yang kulihat dekat sungai Kebar. Masing-masing berjalan lurus ke depan."
+  },
   "Ezekiel 10:15": {
     ref: "Ezekiel 10:15",
     refTB2: "Yehezkiel 10:15",
     version: "NKJV",
     text: "And the cherubim were lifted up. This was the living creature I saw by the River Chebar.",
     tb2: "Lalu kerub-kerub itu naik ke atas; itulah makhluk-makhluk hidup yang kulihat dekat sungai Kebar."
+  },
+  "Ezekiel 11": {
+    ref: "Ezekiel 11",
+    refTB2: "Yehezkiel 11",
+    version: "NKJV",
+    text: "1 Then the Spirit lifted me up and brought me to the East Gate of the LORD's house, which faces eastward; and there at the door of the gate were twenty-five men, among whom I saw Jaazaniah the son of Azzur, and Pelatiah the son of Benaiah, princes of the people.\n2 And He said to me: \"Son of man, these are the men who devise iniquity and give wicked counsel in this city,\n3 who say, 'The time is not near to build houses; this city is the caldron, and we are the meat.'\n4 Therefore prophesy against them, prophesy, O son of man!\"\n5 Then the Spirit of the LORD fell upon me, and said to me, \"Speak! 'Thus says the LORD: \"Thus you have said, O house of Israel; for I know the things that come into your mind.\n6 You have multiplied your slain in this city, and you have filled its streets with the slain.\"\n7 Therefore thus says the Lord GOD: \"Your slain whom you have laid in its midst, they are the meat, and this city is the caldron; but I shall bring you out of the midst of it.\n8 You have feared the sword; and I will bring a sword upon you,\" says the Lord GOD.\n9 \"And I will bring you out of its midst, and deliver you into the hands of strangers, and execute judgments on you.\n10 You shall fall by the sword. I will judge you at the border of Israel. Then you shall know that I am the LORD.\n11 This city shall not be your caldron, nor shall you be the meat in its midst. I will judge you at the border of Israel.\n12 And you shall know that I am the LORD; for you have not walked in My statutes nor executed My judgments, but have done according to the customs of the Gentiles which are all around you.\" ' \"\n13 Now it happened, while I was prophesying, that Pelatiah the son of Benaiah died. Then I fell on my face and cried with a loud voice, and said, \"Ah, Lord GOD! Will You make a complete end of the remnant of Israel?\"\n14 Again the word of the LORD came to me, saying,\n15 \"Son of man, your brethren, your relatives, your countrymen, and all the house of Israel in its entirety, are those about whom the inhabitants of Jerusalem have said, 'Get far away from the LORD; this land has been given to us as a possession.'\n16 Therefore say, 'Thus says the Lord GOD: \"Although I have cast them far off among the Gentiles, and although I have scattered them among the countries, yet I shall be a little sanctuary for them in the countries where they have gone.\" '\n17 Therefore say, 'Thus says the Lord GOD: \"I will gather you from the peoples, assemble you from the countries where you have been scattered, and I will give you the land of Israel.\" '\n18 And they will go there, and they will take away all its detestable things and all its abominations from there.\n19 Then I will give them one heart, and I will put a new spirit within them, and take the stony heart out of their flesh, and give them a heart of flesh,\n20 that they may walk in My statutes and keep My judgments and do them; and they shall be My people, and I will be their God.\n21 But as for those whose hearts follow the desire for their detestable things and their abominations, I will recompense their deeds on their own heads,\" says the Lord GOD.\n22 So the cherubim lifted up their wings, with the wheels beside them, and the glory of the God of Israel was high above them.\n23 And the glory of the LORD went up from the midst of the city and stood on the mountain, which is on the east side of the city.\n24 Then the Spirit took me up and brought me in a vision by the Spirit of God into Chaldea, to those in captivity. And the vision that I had seen went up from me.\n25 So I spoke to those in captivity of all the things the LORD had shown me.",
+    tb2: "1 Lalu Roh itu mengangkat aku dan membawa aku ke pintu gerbang Timur dari rumah TUHAN, pintu yang menghadap ke sebelah timur. Lihat, di dalam pintu gerbang itu ada dua puluh lima orang dan di antara mereka kulihat Yaazanya bin Azur dan Pelaca bin Benaya, yaitu pemimpin-pemimpin bangsa.\n2 Firman-Nya kepadaku: \"Hai anak manusia, inilah orang-orang yang merancang kedurjanaan dan menaburkan nasihat jahat di kota ini,\n3 yang mengatakan: Bukankah belum lama berselang rumah-rumah kita dibangun kembali? Kota inilah periuk dan kita dagingnya.\n4 Oleh sebab itu bernubuatlah melawan mereka, bernubuatlah, hai anak manusia!\"\n5 Maka Roh TUHAN meliputi aku dan TUHAN berfirman kepadaku: \"Katakanlah: Beginilah firman TUHAN: Kamu berkata-kata begini, hai kaum Israel, dan Aku tahu apa yang timbul dalam hatimu.\n6 Orang-orang yang kamu bunuh di kota ini bertambah banyak dan kamu penuhi jalan-jalannya dengan mereka.\n7 Oleh sebab itu beginilah firman Tuhan ALLAH: Orang-orang yang kamu bunuh di kota ini, merekalah dagingnya dan kota inilah periuk, tetapi kamu akan Kugiring keluar dari dalamnya.\n8 Kamu takut kepada pedang, tetapi Aku akan mendatangkan pedang atasmu, demikianlah firman Tuhan ALLAH.\n9 Aku akan menggiring kamu keluar dari dalamnya dan menyerahkan kamu di tangan orang-orang asing dan menjatuhkan hukuman-hukuman kepadamu.\n10 Kamu akan berebahan karena pedang dan di tanah Israel Aku akan menghukum kamu; dan kamu akan mengetahui, bahwa Akulah TUHAN.\n11 Kota ini tidak akan menjadi periuk bagimu ataupun kamu seakan-akan daging di dalamnya; di tanah Israel Aku akan menghukum kamu.\n12 Dan kamu akan mengetahui, bahwa Akulah TUHAN, karena kelakuanmu tidak selaras dengan ketetapan-ketetapan-Ku dan peraturan-peraturan-Ku tidak kamu lakukan; bahkan engkau melakukan peraturan-peraturan bangsa-bangsa yang di sekitarmu.\"\n13 Maka sedang aku bernubuat, matilah Pelaca bin Benaya. Lalu sujudlah aku dan berseru dengan suara yang nyaring: \"Ya Tuhan ALLAH, Engkau hendak menghabiskan sisa-sisa Israel sepenuhnya?\"\n14 Kemudian datanglah firman TUHAN kepadaku:\n15 \"Hai anak manusia, penduduk-penduduk Yerusalem berkata tentang semua saudara-saudaramu, tentang kaum kerabatmu dan segenap kaum Israel dalam keseluruhannya: Mereka telah jauh dari TUHAN, kepada kami tanah ini diberikan menjadi milik.\n16 Sebab itu katakanlah: Beginilah firman Tuhan ALLAH: Walaupun Aku membawa mereka jauh-jauh di antara bangsa-bangsa dan menyerakkan mereka di negeri-negeri itu dan Aku menjadi tempat kudus yang sedikit artinya bagi mereka di negeri-negeri ke mana mereka datang,\n17 oleh sebab itu katakanlah: Beginilah firman Tuhan ALLAH: Aku akan menghimpunkan kamu dari bangsa-bangsa dan mengumpulkan kamu dari negeri-negeri di mana kamu berserak, dan Aku akan memberikan kamu tanah Israel.\n18 Maka sesudah mereka datang di sana, mereka akan menjauhkan segala dewa-dewanya yang menjijikkan dan segala perbuatan-perbuatan yang keji dari tanah itu.\n19 Aku akan memberikan mereka hati yang lain dan roh yang baru di dalam batin mereka; juga Aku akan menjauhkan dari tubuh mereka hati yang keras dan memberikan mereka hati yang taat,\n20 supaya mereka hidup menurut segala ketetapan-Ku dan peraturan-peraturan-Ku dengan setia; maka mereka akan menjadi umat-Ku dan Aku akan menjadi Allah mereka.\n21 Mengenai mereka, yang hatinya berpaut pada dewa-dewanya yang menjijikkan dan pada perbuatan-perbuatannya yang keji, Aku akan menimpakan kelakuan mereka atas kepalanya sendiri, demikianlah firman Tuhan ALLAH.\"\n22 Maka kerub-kerub itu mengangkat sayap mereka, dan roda-rodanya bergerak bersama-sama dengan mereka, sedang kemuliaan Allah Israel berada di atas mereka.\n23 Lalu kemuliaan TUHAN naik ke atas dari tengah-tengah kota dan hinggap di atas gunung yang di sebelah timur kota.\n24 Dan Roh itu mengangkat aku dan membawa aku kembali di dalam penglihatan yang dari Roh Allah ke negeri Kasdim kepada para buangan. Lalu menghilanglah penglihatan yang kulihat itu dari padaku\n25 dan aku sampaikan kepada para buangan itu segala sesuatu yang diperlihatkan TUHAN kepadaku."
   },
   "Ezekiel 16:8": {
     ref: "Ezekiel 16:8",
@@ -8110,6 +8432,13 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "And behold, the glory of the God of Israel came from the way of the east. His voice was like the sound of many waters; and the earth shone with His glory.",
     tb2: "Lihat, kemuliaan Allah Israel datang dari sebelah timur dan suara-Nya seperti desau air terjun yang menderu, dan bumi bersinar karena kemuliaan-Nya."
+  },
+  "Ezekiel 43:7": {
+    ref: "Ezekiel 43:7",
+    refTB2: "Yehezkiel 43:7",
+    version: "NKJV",
+    text: "And He said to me, \"Son of man, this is the place of My throne and the place of the soles of My feet, where I will dwell in the midst of the children of Israel forever. No more shall the house of Israel defile My holy name, they nor their kings, by their harlotry or with the carcasses of their kings on their high places.",
+    tb2: "Firman-Nya kepadaku: \"Hai anak manusia, inilah tempat takhta-Ku dan inilah tempat tumpuan kaki-Ku; di sini Aku akan diam di tengah-tengah orang Israel untuk selama-lamanya. Kaum Israel tidak lagi akan menajiskan nama-Ku yang kudus, baik mereka sendiri maupun raja-raja mereka, dengan persundalan mereka dan dengan mayat raja-raja mereka,"
   },
   "Ezekiel 47:19": {
     ref: "Ezekiel 47:19",
@@ -8358,6 +8687,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "Now it shall come to pass in the latter days That the mountain of the LORD's house Shall be established on the top of the mountains, And shall be exalted above the hills; And peoples shall flow to it.",
     tb2: "Akan terjadi pada hari-hari terakhir: gunung rumah TUHAN akan berdiri tegak mengatasi gunung-gunung dan menjulang tinggi mengatasi bukit-bukit; bangsa-bangsa akan berduyun-duyun ke sana,"
   },
+  "Micah 4:13": {
+    ref: "Micah 4:13",
+    refTB2: "Mikha 4:13",
+    version: "NKJV",
+    text: "\"Arise and thresh, O daughter of Zion; For I will make your horn iron, And I will make your hooves bronze; You shall beat in pieces many peoples; I will consecrate their gain to the LORD, And their substance to the Lord of the whole earth.\"",
+    tb2: "Bangkitlah dan iriklah, hai puteri Sion! Sebab tandukmu akan Kubuat dari besi dan kukumu akan Kubuat dari tembaga, dan engkau akan meremukkan banyak bangsa; engkau akan mengkhususkan jarahan mereka bagi TUHAN, dan harta kekayaan mereka bagi Tuhan seluruh bumi."
+  },
 
   // --- Habakkuk ---
   "Habakkuk 2:4": {
@@ -8390,6 +8726,13 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "Then Haggai, the LORD's messenger, spoke the LORD's message to the people, saying, \"I am with you, says the LORD.\"",
     tb2: "Maka berkatalah Hagai, utusan TUHAN itu, sesuai dengan pesan TUHAN kepada bangsa itu: \"Aku ini menyertai kamu, demikianlah firman TUHAN.\""
+  },
+  "Haggai 2:5": {
+    ref: "Haggai 2:5",
+    refTB2: "Hagai 2:5",
+    version: "NKJV",
+    text: "'according to the word that I covenanted with you when you came out of Egypt, so My Spirit remains among you; do not fear!'",
+    tb2: "sesuai dengan janji yang telah Kuikat dengan kamu pada waktu kamu keluar dari Mesir. Dan Roh-Ku tetap tinggal di tengah-tengahmu. Janganlah takut!"
   },
   "Haggai 2:6": {
     ref: "Haggai 2:6",
@@ -8435,6 +8778,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "And I said, “Let them put a clean turban on his head.” So they put a clean turban on his head, and they put the clothes on him. And the Angel of the LORD stood by.",
     tb2: "Kemudian ia berkata: “Taruhlah serban tahir pada kepalanya!” Maka mereka menaruh serban tahir pada kepalanya dan mengenakan pakaian kepadanya, sedang Malaikat Tuhan berdiri di situ."
   },
+  "Zechariah 3:9": {
+    ref: "Zechariah 3:9",
+    refTB2: "Zakharia 3:9",
+    version: "NKJV",
+    text: "For behold, the stone That I have laid before Joshua: Upon the stone are seven eyes. Behold, I will engrave its inscription,' Says the LORD of hosts, 'And I will remove the iniquity of that land in one day.",
+    tb2: "Sebab sesungguhnya, batu yang Kuletakkan di depan Yosua--pada batu yang satu itu ada tujuh mata--sesungguhnya Aku akan mengukir ukirannya, demikianlah firman TUHAN semesta alam, dan Aku akan menghapuskan kesalahan negeri ini dalam satu hari saja."
+  },
   "Zechariah 4:1-14": {
     ref: "Zechariah 4:1–14",
     refTB2: "Zakharia 4:1–14",
@@ -8442,12 +8792,26 @@ window.BIBLE_VERSES_NKJV = {
     text: "1 Now the angel who talked with me came back and wakened me, as a man who is wakened out of his sleep.\n2 And he said to me, \"What do you see?\" So I said, \"I am looking, and there is a lampstand of solid gold with a bowl on top of it, and on the stand seven lamps with seven pipes to the seven lamps.\n3 Two olive trees are by it, one at the right of the bowl and the other at its left.\"\n4 So I answered and spoke to the angel who talked with me, saying, \"What are these, my lord?\"\n5 Then the angel who talked with me answered and said to me, \"Do you not know what these are?\" And I said, \"No, my lord.\"\n6 So he answered and said to me: \"This is the word of the LORD to Zerubbabel: 'Not by might nor by power, but by My Spirit,' Says the LORD of hosts.\n7 'Who are you, O great mountain? Before Zerubbabel you shall become a plain! And he shall bring forth the capstone With shouts of \"Grace, grace to it!\"'\"\n8 Moreover the word of the LORD came to me, saying:\n9 \"The hands of Zerubbabel Have laid the foundation of this temple; His hands shall also finish it. Then you will know That the LORD of hosts has sent Me to you.\n10 For who has despised the day of small things? For these seven rejoice to see The plumb line in the hand of Zerubbabel. They are the eyes of the LORD, Which scan to and fro throughout the whole earth.\"\n11 Then I answered and said to him, \"What are these two olive trees—at the right of the lampstand and at its left?\"\n12 And I further answered and said to him, \"What are these two olive branches that drip into the receptacles of the two gold pipes from which the golden oil drains?\"\n13 Then he answered me and said, \"Do you not know what these are?\" And I said, \"No, my lord.\"\n14 So he said, \"These are the two anointed ones, who stand beside the Lord of the whole earth.\"",
     tb2: "1 Kemudian kembalilah malaikat yang berbicara dengan aku itu, lalu membangunkan aku seperti seorang yang dibangunkan dari tidurnya.\n2 Ia berkata kepadaku: \"Apakah yang kaulihat?\" Jawabku: \"Aku melihat: tampak sebuah kandil, dari emas seluruhnya, dan tempat minyaknya di bagian atasnya, dengan tujuh pelita padanya dan tujuh corot pada pelita-pelita yang di bagian atasnya itu.\n3 Dan ada dua pohon zaitun di sebelahnya, sebelah kanan dan sebelah kiri tempat minyak itu.\"\n4 Lalu berbicaralah aku kepada malaikat yang berbicara dengan aku itu, kataku: \"Apakah arti semuanya ini, tuanku?\"\n5 Jawab malaikat yang berbicara dengan aku itu, katanya kepadaku: \"Tidakkah engkau tahu apa arti semuanya ini?\" Jawabku: \"Tidak, tuanku!\"\n6 Maka berbicaralah ia, katanya: \"Inilah firman TUHAN kepada Zerubabel bunyinya: Bukan dengan keperkasaan dan bukan dengan kekuatan, melainkan dengan roh-Ku, firman TUHAN semesta alam.\n7 Siapakah engkau, gunung yang besar? Di depan Zerubabel engkau menjadi tanah rata. Ia akan mengangkat batu utama, sedang orang bersorak: Bagus, bagus sekali batu itu!\"\n8 Lalu datanglah firman TUHAN kepadaku, bunyinya:\n9 \"Tangan Zerubabel telah meletakkan dasar Rumah ini, dan tangannya juga akan menyelesaikannya. Maka kamu akan mengetahui, bahwa TUHAN semesta alam yang mengutus aku kepadamu.\n10 Sebab siapa yang memandang hina hari peristiwa-peristiwa yang kecil, mereka akan bersukaria melihat batu pilihan di tangan Zerubabel. Yang tujuh ini adalah mata TUHAN, yang menjelajah seluruh bumi.\"\n11 Berbicaralah aku, kataku kepadanya: \"Apakah arti kedua pohon zaitun ini di sebelah kanan dan di sebelah kiri kandil?\"\n12 Untuk kedua kalinya berbicaralah aku, kataku kepadanya: \"Apakah arti kedua cabang pohon zaitun di samping kedua pipa emas yang mencurahkan minyak keemasan itu?\"\n13 Lalu berbicaralah ia kepadaku, katanya: \"Tidakkah engkau tahu apa arti semuanya ini?\" Jawabku: \"Tidak, tuanku!\"\n14 Lalu berkatalah ia: \"Inilah kedua orang yang diurapi yang berdiri di dekat Tuhan seluruh bumi.\""
   },
+  "Zechariah 4:6": {
+    ref: "Zechariah 4:6",
+    refTB2: "Zakharia 4:6",
+    version: "NKJV",
+    text: "So he answered and said to me: \"This is the word of the LORD to Zerubbabel: 'Not by might nor by power, but by My Spirit,' Says the LORD of hosts.",
+    tb2: "Maka berbicaralah ia, katanya: \"Inilah firman TUHAN kepada Zerubabel bunyinya: Bukan dengan keperkasaan dan bukan dengan kekuatan, melainkan dengan roh-Ku, firman TUHAN semesta alam."
+  },
   "Zechariah 4:7": {
     ref: "Zechariah 4:7",
     refTB2: "Zakharia 4:7",
     version: "NKJV",
     text: "'Who are you, O great mountain? Before Zerubbabel you shall become a plain! And he shall bring forth the capstone With shouts of \"Grace, grace to it!\"'\"",
     tb2: "Siapakah engkau, gunung yang besar? Di depan Zerubabel engkau menjadi tanah rata. Ia akan mengangkat batu utama, sedang orang bersorak: Bagus, bagus sekali batu itu!\""
+  },
+  "Zechariah 4:10": {
+    ref: "Zechariah 4:10",
+    refTB2: "Zakharia 4:10",
+    version: "NKJV",
+    text: "For who has despised the day of small things? For these seven rejoice to see The plumb line in the hand of Zerubbabel. They are the eyes of the LORD, Which scan to and fro throughout the whole earth.\"",
+    tb2: "Sebab siapa yang memandang hina hari peristiwa-peristiwa yang kecil, mereka akan bersukaria melihat batu pilihan di tangan Zerubabel. Yang tujuh ini adalah mata TUHAN, yang menjelajah seluruh bumi.\""
   },
   "Zechariah 6:12-13": {
     ref: "Zechariah 6:12–13",
@@ -8504,6 +8868,13 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "I will bring the one-third through the fire, Will refine them as silver is refined, And test them as gold is tested. They will call on My name, And I will answer them. I will say, 'This is My people'; And each one will say, 'The LORD is my God.'\"",
     tb2: "Aku akan menaruh yang sepertiga itu dalam api dan akan memurnikan mereka seperti orang memurnikan perak. Aku akan menguji mereka, seperti orang menguji emas. Mereka akan memanggil nama-Ku, dan Aku akan menjawab mereka. Aku akan berkata: Mereka adalah umat-Ku, dan mereka akan menjawab: TUHAN adalah Allahku!\""
+  },
+  "Zechariah 14": {
+    ref: "Zechariah 14",
+    refTB2: "Zakharia 14",
+    version: "NKJV",
+    text: "1 Behold, the day of the LORD is coming, And your spoil will be divided in your midst.\n2 For I will gather all the nations to battle against Jerusalem; The city shall be taken, The houses rifled, And the women ravished. Half of the city shall go into captivity, But the remnant of the people shall not be cut off from the city.\n3 Then the LORD will go forth And fight against those nations, As He fights in the day of battle.\n4 And in that day His feet will stand on the Mount of Olives, Which faces Jerusalem on the east. And the Mount of Olives shall be split in two, From east to west, Making a very large valley; Half of the mountain shall move toward the north And half of it toward the south.\n5 Then you shall flee through My mountain valley, For the mountain valley shall reach to Azal. Yes, you shall flee As you fled from the earthquake In the days of Uzziah king of Judah. Thus the LORD my God will come, And all the saints with You.\n6 It shall come to pass in that day That there will be no light; The lights will diminish.\n7 It shall be one day Which is known to the LORD— Neither day nor night. But at evening time it shall happen That it will be light.\n8 And in that day it shall be That living waters shall flow from Jerusalem, Half of them toward the eastern sea And half of them toward the western sea; In both summer and winter it shall occur.\n9 And the LORD shall be King over all the earth. In that day it shall be— \"The LORD is one,\" And His name one.\n10 All the land shall be turned into a plain from Geba to Rimmon south of Jerusalem. Jerusalem shall be raised up and inhabited in her place from Benjamin's Gate to the place of the First Gate and the Corner Gate, and from the Tower of Hananel to the king's winepresses.\n11 The people shall dwell in it; And no longer shall there be utter destruction, But Jerusalem shall be safely inhabited.\n12 And this shall be the plague with which the LORD will strike all the people who fought against Jerusalem: Their flesh shall dissolve while they stand on their feet, Their eyes shall dissolve in their sockets, And their tongues shall dissolve in their mouths.\n13 It shall come to pass in that day That a great panic from the LORD will be among them. Everyone will seize the hand of his neighbor, And raise his hand against his neighbor's hand;\n14 Judah also will fight at Jerusalem. And the wealth of all the surrounding nations Shall be gathered together: Gold, silver, and apparel in great abundance.\n15 Such also shall be the plague On the horse and the mule, On the camel and the donkey, And on all the cattle that will be in those camps. So shall this plague be.\n16 And it shall come to pass that everyone who is left of all the nations which came against Jerusalem shall go up from year to year to worship the King, the LORD of hosts, and to keep the Feast of Tabernacles.\n17 And it shall be that whichever of the families of the earth do not come up to Jerusalem to worship the King, the LORD of hosts, on them there will be no rain.\n18 If the family of Egypt will not come up and enter in, they shall have no rain; they shall receive the plague with which the LORD strikes the nations who do not come up to keep the Feast of Tabernacles.\n19 This shall be the punishment of Egypt and the punishment of all the nations that do not come up to keep the Feast of Tabernacles.\n20 In that day \"HOLINESS TO THE LORD\" shall be engraved on the bells of the horses. The pots in the LORD's house shall be like the bowls before the altar.\n21 Yes, every pot in Jerusalem and Judah shall be holiness to the LORD of hosts. Everyone who sacrifices shall come and take them and cook in them. In that day there shall no longer be a Canaanite in the house of the LORD of hosts.",
+    tb2: "1 Sesungguhnya, akan datang hari TUHAN, maka jarahan yang dirampas dari padamu akan dibagi-bagi di tengah-tengahmu.\n2 Aku akan mengumpulkan segala bangsa untuk memerangi Yerusalem; kota itu akan direbut, rumah-rumah akan dirampoki dan perempuan-perempuan akan ditiduri. Setengah dari penduduk kota itu harus pergi ke pembuangan, tetapi selebihnya dari bangsa itu tidak akan dilenyapkan dari kota itu.\n3 Kemudian TUHAN akan maju berperang melawan bangsa-bangsa itu seperti Ia berperang pada hari pertempuran.\n4 Pada waktu itu kaki-Nya akan berjejak di bukit Zaitun yang terletak di depan Yerusalem di sebelah timur. Bukit Zaitun itu akan terbelah dua dari timur ke barat, sehingga terjadi suatu lembah yang sangat besar; setengah dari bukit itu akan bergeser ke utara dan setengah lagi ke selatan.\n5 Lembah antara gunung-gunung-Ku itu akan tertutup, sebab lembah antara gunung-gunung itu akan sampai ke Azal; dan akan tertutup seperti tertutupnya oleh gempa bumi pada zaman Uzia, raja Yehuda. Lalu TUHAN, Allahku, akan datang, dan semua orang kudus bersama-sama dengan Dia.\n6 Pada waktu itu tidak akan ada terang; akan ada dingin dan embun beku.\n7 Hari itu akan menjadi hari yang tunggal--TUHAN yang mengetahuinya--tanpa pergantian siang dan malam, dan pada waktu petang hari akan terang.\n8 Maka pada waktu itu akan mengalir air kehidupan dari Yerusalem; setengahnya mengalir ke laut timur dan setengahnya ke laut barat; hal itu akan terjadi dalam musim panas dan dalam musim dingin.\n9 Maka TUHAN akan menjadi Raja atas seluruh bumi; pada waktu itu TUHAN adalah satu-satunya dan nama-Nya satu-satunya.\n10 Seluruh tanah itu akan berubah menjadi tanah datar, dari Geba sampai Rimon di sebelah selatan Yerusalem; tetapi Yerusalem akan tetap tinggi dan tetap di tempatnya, dari pintu gerbang Benyamin sampai ke tempat pintu gerbang yang dahulu, sampai ke pintu gerbang Penjuru, dan dari menara Hananeel sampai ke tempat-tempat pemerasan anggur raja.\n11 Orang akan tinggal di sana, dan tidak akan ada lagi kutuk; Yerusalem akan tetap aman.\n12 Dan inilah tulah yang dengannya TUHAN akan menghajar segala bangsa yang telah maju berperang melawan Yerusalem: Daging mereka akan membusuk selagi mereka berdiri, mata mereka akan membusuk dalam rongganya dan lidah mereka akan membusuk dalam mulutnya.\n13 Pada waktu itu TUHAN akan mendatangkan kepanikan yang besar di antara mereka, sehingga yang seorang akan memegang tangan yang lain dan saling mengangkat tangan.\n14 Juga Yehuda akan berperang di Yerusalem. Maka kekayaan segala bangsa di sekeliling akan dikumpulkan, yakni emas, perak dan pakaian, sangat banyak.\n15 Seperti tulah itu demikian jugalah tulah yang akan menimpa kuda, bagal, unta, keledai dan segala hewan yang ada di perkemahan-perkemahan itu.\n16 Maka semua orang yang tinggal dari segala bangsa yang telah datang menyerang Yerusalem, akan datang tahun demi tahun untuk sujud menyembah kepada Raja, TUHAN semesta alam, dan untuk merayakan hari raya Pondok Daun.\n17 Dan barangsiapa dari kaum-kaum di bumi tidak datang ke Yerusalem untuk sujud menyembah kepada Raja, TUHAN semesta alam, kepada mereka tidak akan turun hujan.\n18 Dan jika kaum Mesir tidak datang dan tidak masuk, maka kepada mereka akan datang tulah yang dengannya TUHAN akan menghajar bangsa-bangsa yang tidak datang untuk merayakan hari raya Pondok Daun.\n19 Itulah hukuman bagi orang Mesir dan hukuman bagi segala bangsa yang tidak datang untuk merayakan hari raya Pondok Daun.\n20 Pada waktu itu pada giring-giring kuda akan tertulis: \"Kudus bagi TUHAN!\" Dan kuali-kuali di rumah TUHAN akan sama seperti bokor-bokor penyiraman di depan mezbah.\n21 Dan setiap kuali di Yerusalem dan di Yehuda akan kudus bagi TUHAN semesta alam; semua orang yang hendak mempersembahkan korban akan datang mengambil beberapa kuali itu dan memasak daging di dalamnya. Dan tidak akan ada lagi pedagang di rumah TUHAN semesta alam pada waktu itu."
   },
   "Zechariah 14:2": {
     ref: "Zechariah 14:2",
@@ -8576,6 +8947,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "But to you who fear My name The Sun of Righteousness shall arise With healing in His wings; And you shall go out And grow fat like stall-fed calves.",
     tb2: "Tetapi kamu yang takut akan nama-Ku, bagimu akan terbit surya kebenaran dengan kesembuhan pada sayapnya. Kamu akan keluar dan berjingkrak-jingkrak seperti anak lembu lepas kandang."
   },
+  "Malachi 4:5": {
+    ref: "Malachi 4:5",
+    refTB2: "Maleakhi 4:5",
+    version: "NKJV",
+    text: "Behold, I will send you Elijah the prophet Before the coming of the great and dreadful day of the LORD.",
+    tb2: "Sesungguhnya Aku akan mengutus nabi Elia kepadamu menjelang datangnya hari TUHAN yang besar dan dahsyat itu."
+  },
 
   // --- Matthew ---
   "Matthew 1": {
@@ -8605,6 +8983,13 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "And she will bring forth a Son, and you shall call His name JESUS, for He will save His people from their sins.",
     tb2: "Ia akan melahirkan anak laki-laki dan engkau akan menamakan Dia Yesus, karena Dialah yang akan menyelamatkan umat-Nya dari dosa mereka."
+  },
+  "Matthew 1:23": {
+    ref: "Matthew 1:23",
+    refTB2: "Matius 1:23",
+    version: "NKJV",
+    text: "\"Behold, the virgin shall be with child, and bear a Son, and they shall call His name Immanuel,\" which is translated, \"God with us.\"",
+    tb2: "\"Sesungguhnya, anak dara itu akan mengandung dan melahirkan seorang anak laki-laki, dan mereka akan menamakan Dia Imanuel\"—yang berarti: Allah menyertai kita."
   },
   "Matthew 2:15": {
     ref: "Matthew 2:15",
@@ -8963,6 +9348,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "11 Blessed are you when they revile and persecute you, and say all kinds of evil against you falsely for My sake.\n12 Rejoice and be exceedingly glad, for great is your reward in heaven, for so they persecuted the prophets who were before you.",
     tb2: "11 Berbahagialah kamu, jika karena Aku kamu dicela dan dianiaya dan kepadamu difitnahkan segala yang jahat.\n12 Bersukacita dan bergembiralah, karena upahmu besar di sorga, sebab demikian juga telah dianiaya nabi-nabi yang sebelum kamu.\""
   },
+  "Matthew 5:13": {
+    ref: "Matthew 5:13",
+    refTB2: "Matius 5:13",
+    version: "NKJV",
+    text: "\"You are the salt of the earth; but if the salt loses its flavor, how shall it be seasoned? It is then good for nothing but to be thrown out and trampled underfoot by men.",
+    tb2: "\"Kamu adalah garam dunia. Jika garam itu menjadi tawar, dengan apakah ia diasinkan? Tidak ada lagi gunanya selain dibuang dan diinjak orang."
+  },
   "Matthew 5:14": {
     ref: "Matthew 5:14",
     refTB2: "Matius 5:14",
@@ -9005,6 +9397,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "1 \"Take heed that you do not do your charitable deeds before men, to be seen by them. Otherwise you have no reward from your Father in heaven.\n2 Therefore, when you do a charitable deed, do not sound a trumpet before you as the hypocrites do in the synagogues and in the streets, that they may have glory from men. Assuredly, I say to you, they have their reward.\n3 But when you do a charitable deed, do not let your left hand know what your right hand is doing,\n4 that your charitable deed may be in secret; and your Father who sees in secret will Himself reward you openly.\n5 \"And when you pray, you shall not be like the hypocrites. For they love to pray standing in the synagogues and on the corners of the streets, that they may be seen by men. Assuredly, I say to you, they have their reward.\n6 But you, when you pray, go into your room, and when you have shut your door, pray to your Father who is in the secret place; and your Father who sees in secret will reward you openly.\n7 And when you pray, do not use vain repetitions as the heathen do. For they think that they will be heard for their many words.\n8 \"Therefore do not be like them. For your Father knows the things you have need of before you ask Him.\n9 In this manner, therefore, pray: Our Father in heaven, Hallowed be Your name.\n10 Your kingdom come. Your will be done on earth as it is in heaven.\n11 Give us this day our daily bread.\n12 And forgive us our debts, As we forgive our debtors.\n13 And do not lead us into temptation, But deliver us from the evil one. For Yours is the kingdom and the power and the glory forever. Amen.\n14 \"For if you forgive men their trespasses, your heavenly Father will also forgive you.\n15 But if you do not forgive men their trespasses, neither will your Father forgive your trespasses.\n16 \"Moreover, when you fast, do not be like the hypocrites, with a sad countenance. For they disfigure their faces that they may appear to men to be fasting. Assuredly, I say to you, they have their reward.\n17 But you, when you fast, anoint your head and wash your face,\n18 so that you do not appear to men to be fasting, but to your Father who is in the secret place; and your Father who sees in secret will reward you openly.\n19 \"Do not lay up for yourselves treasures on earth, where moth and rust destroy and where thieves break in and steal;\n20 but lay up for yourselves treasures in heaven, where neither moth nor rust destroys and where thieves do not break in and steal.\n21 For where your treasure is, there your heart will be also.\n22 \"The lamp of the body is the eye. If therefore your eye is good, your whole body will be full of light.\n23 But if your eye is bad, your whole body will be full of darkness. If therefore the light that is in you is darkness, how great is that darkness!\n24 \"No one can serve two masters; for either he will hate the one and love the other, or else he will be loyal to the one and despise the other. You cannot serve God and mammon.\n25 \"Therefore I say to you, do not worry about your life, what you will eat or what you will drink; nor about your body, what you will put on. Is not life more than food and the body more than clothing?\n26 Look at the birds of the air, for they neither sow nor reap nor gather into barns; yet your heavenly Father feeds them. Are you not of more value than they?\n27 Which of you by worrying can add one cubit to his stature?\n28 \"So why do you worry about clothing? Consider the lilies of the field, how they grow: they neither toil nor spin;\n29 and yet I say to you that even Solomon in all his glory was not arrayed like one of these.\n30 Now if God so clothes the grass of the field, which today is, and tomorrow is thrown into the oven, will He not much more clothe you, O you of little faith?\n31 \"Therefore do not worry, saying, 'What shall we eat?' or 'What shall we drink?' or 'What shall we wear?'\n32 For after all these things the Gentiles seek. For your heavenly Father knows that you need all these things.\n33 But seek first the kingdom of God and His righteousness, and all these things shall be added to you.\n34 Therefore do not worry about tomorrow, for tomorrow will worry about its own things. Sufficient for the day is its own trouble.",
     tb2: "1 \"Ingatlah, jangan kamu melakukan kewajiban agamamu di hadapan orang supaya dilihat mereka, karena jika demikian, kamu tidak beroleh upah dari Bapamu yang di sorga.\n2 Jadi apabila engkau memberi sedekah, janganlah engkau mencanangkan hal itu, seperti yang dilakukan orang munafik di rumah-rumah ibadat dan di lorong-lorong, supaya mereka dipuji orang. Aku berkata kepadamu: Mereka sudah mendapat upahnya.\n3 Tetapi jika engkau memberi sedekah, janganlah diketahui tangan kirimu apa yang diperbuat tangan kananmu.\n4 Hendaklah sedekahmu itu diberikan dengan tersembunyi, maka Bapamu yang melihat yang tersembunyi akan membalasnya kepadamu.\"\n5 \"Dan apabila kamu berdoa, janganlah berdoa seperti orang munafik. Mereka suka mengucapkan doanya dengan berdiri dalam rumah-rumah ibadat dan pada tikungan-tikungan jalan raya, supaya mereka dilihat orang. Aku berkata kepadamu: Mereka sudah mendapat upahnya.\n6 Tetapi jika engkau berdoa, masuklah ke dalam kamarmu, tutuplah pintu dan berdoalah kepada Bapamu yang ada di tempat tersembunyi. Maka Bapamu yang melihat yang tersembunyi akan membalasnya kepadamu.\n7 Lagipula dalam doamu itu janganlah kamu bertele-tele seperti kebiasaan orang yang tidak mengenal Allah. Mereka menyangka bahwa karena banyaknya kata-kata doanya akan dikabulkan.\n8 Jadi janganlah kamu seperti mereka, karena Bapamu mengetahui apa yang kamu perlukan, sebelum kamu minta kepada-Nya.\n9 Karena itu berdoalah demikian: Bapa kami yang di sorga, Dikuduskanlah nama-Mu,\n10 datanglah Kerajaan-Mu, jadilah kehendak-Mu di bumi seperti di surga.\n11 Berikanlah kami pada hari ini makanan kami yang secukupnya\n12 dan ampunilah kami akan kesalahan kami, seperti kami juga mengampuni orang yang bersalah kepada kami;\n13 dan janganlah membawa kami ke dalam pencobaan, tetapi lepaskanlah kami dari pada yang jahat. Karena Engkaulah yang empunya Kerajaan dan kuasa dan kemuliaan sampai selama-lamanya. Amin.\n14 Karena jikalau kamu mengampuni kesalahan orang, Bapamu yang di sorga akan mengampuni kamu juga.\n15 Tetapi jikalau kamu tidak mengampuni orang, Bapamu juga tidak akan mengampuni kesalahanmu.\"\n16 \"Dan apabila kamu berpuasa, janganlah muram mukamu seperti orang munafik. Mereka mengubah air mukanya, supaya orang melihat bahwa mereka sedang berpuasa. Aku berkata kepadamu: Mereka sudah mendapat upahnya.\n17 Tetapi apabila engkau berpuasa, minyakilah kepalamu dan cucilah mukamu,\n18 supaya jangan dilihat oleh orang bahwa engkau sedang berpuasa, melainkan hanya oleh Bapamu yang ada di tempat tersembunyi. Maka Bapamu yang melihat yang tersembunyi akan membalasnya kepadamu.\"\n19 \"Janganlah kamu mengumpulkan harta di bumi; di bumi ngengat dan karat merusakkannya dan pencuri membongkar serta mencurinya.\n20 Tetapi kumpulkanlah bagimu harta di sorga; di sorga ngengat dan karat tidak merusakkannya dan pencuri tidak membongkar serta mencurinya.\n21 Karena di mana hartamu berada, di situ juga hatimu berada.\n22 Mata adalah pelita tubuh. Jika matamu baik, teranglah seluruh tubuhmu;\n23 jika matamu jahat, gelaplah seluruh tubuhmu. Jadi jika terang yang ada padamu gelap, betapa gelapnya kegelapan itu.\n24 Tak seorang pun dapat mengabdi kepada dua tuan. Karena jika demikian, ia akan membenci yang seorang dan mengasihi yang lain, atau ia akan setia kepada yang seorang dan tidak mengindahkan yang lain. Kamu tidak dapat mengabdi kepada Allah dan kepada Mamon.\"\n25 \"Karena itu Aku berkata kepadamu: Janganlah kuatir akan hidupmu, akan apa yang hendak kamu makan atau minum, dan janganlah kuatir pula akan tubuhmu, akan apa yang hendak kamu pakai. Bukankah hidup itu lebih penting dari pada makanan dan tubuh itu lebih penting dari pada pakaian?\n26 Pandanglah burung-burung di langit, yang tidak menabur dan tidak menuai dan tidak mengumpulkan bekal dalam lumbung, namun diberi makan oleh Bapamu yang di sorga. Bukankah kamu jauh melebihi burung-burung itu?\n27 Siapakah di antara kamu yang karena kekuatirannya dapat menambahkan sehasta saja pada jalan hidupnya?\n28 Dan mengapa kamu kuatir akan pakaian? Perhatikanlah bunga bakung di ladang, yang tumbuh tanpa bekerja dan tanpa memintal,\n29 namun Aku berkata kepadamu: Salomo dalam segala kemegahannya pun tidak berpakaian seindah salah satu dari bunga itu.\n30 Jadi jika demikian Allah mendandani rumput di ladang, yang hari ini ada dan besok dibuang ke dalam api, tidakkah Ia akan terlebih lagi mendandani kamu, hai orang yang kurang percaya?\n31 Sebab itu janganlah kamu kuatir dan berkata: Apakah yang akan kami makan? Apakah yang akan kami minum? Apakah yang akan kami pakai?\n32 Semua itu dicari bangsa-bangsa yang tidak mengenal Allah. Akan tetapi Bapamu yang di sorga tahu, bahwa kamu memerlukan semuanya itu.\n33 Tetapi carilah dahulu Kerajaan Allah dan kebenarannya, maka semuanya itu akan ditambahkan kepadamu.\n34 Sebab itu janganlah kamu kuatir akan hari besok, karena hari besok mempunyai kesusahannya sendiri. Kesusahan sehari cukuplah untuk sehari."
   },
+  "Matthew 6:6": {
+    ref: "Matthew 6:6",
+    refTB2: "Matius 6:6",
+    version: "NKJV",
+    text: "But you, when you pray, go into your room, and when you have shut your door, pray to your Father who is in the secret place; and your Father who sees in secret will reward you openly.",
+    tb2: "Tetapi jika engkau berdoa, masuklah ke dalam kamarmu, tutuplah pintu dan berdoalah kepada Bapamu yang ada di tempat tersembunyi. Maka Bapamu yang melihat yang tersembunyi akan membalasnya kepadamu."
+  },
   "Matthew 6:9": {
     ref: "Matthew 6:9",
     refTB2: "Matius 6:9",
@@ -9018,6 +9417,20 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "And do not lead us into temptation, But deliver us from the evil one. For Yours is the kingdom and the power and the glory forever. Amen.",
     tb2: "dan janganlah membawa kami ke dalam pencobaan, tetapi lepaskanlah kami dari pada yang jahat. Karena Engkaulah yang empunya Kerajaan dan kuasa dan kemuliaan sampai selama-lamanya. Amin."
+  },
+  "Matthew 6:19": {
+    ref: "Matthew 6:19",
+    refTB2: "Matius 6:19",
+    version: "NKJV",
+    text: "\"Do not lay up for yourselves treasures on earth, where moth and rust destroy and where thieves break in and steal;",
+    tb2: "\"Janganlah kamu mengumpulkan harta di bumi; di bumi ngengat dan karat merusakkannya dan pencuri membongkar serta mencurinya."
+  },
+  "Matthew 6:22": {
+    ref: "Matthew 6:22",
+    refTB2: "Matius 6:22",
+    version: "NKJV",
+    text: "\"The lamp of the body is the eye. If therefore your eye is good, your whole body will be full of light.",
+    tb2: "Mata adalah pelita tubuh. Jika matamu baik, teranglah seluruh tubuhmu;"
   },
   "Matthew 6:33": {
     ref: "Matthew 6:33",
@@ -9165,6 +9578,13 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "And from the days of John the Baptist until now the kingdom of heaven suffers violence, and the violent take it by force.",
     tb2: "Sejak tampilnya Yohanes Pembaptis hingga sekarang, Kerajaan Sorga diserong dan orang yang menyerongnya mencoba menguasainya."
+  },
+  "Matthew 11:21-24": {
+    ref: "Matthew 11:21–24",
+    refTB2: "Matius 11:21–24",
+    version: "NKJV",
+    text: "21 \"Woe to you, Chorazin! Woe to you, Bethsaida! For if the mighty works which were done in you had been done in Tyre and Sidon, they would have repented long ago in sackcloth and ashes.\n22 But I say to you, it will be more tolerable for Tyre and Sidon in the day of judgment than for you.\n23 And you, Capernaum, who are exalted to heaven, will be brought down to Hades; for if the mighty works which were done in you had been done in Sodom, it would have remained until this day.\n24 But I say to you that it shall be more tolerable for the land of Sodom in the day of judgment than for you.\"",
+    tb2: "21 \"Celakalah engkau Khorazim! Celakalah engkau Betsaida! Karena jika di Tirus dan di Sidon terjadi mujizat-mujizat yang telah terjadi di tengah-tengah kamu, sudah lama mereka bertobat dan berkabung.\n22 Tetapi Aku berkata kepadamu: Pada hari penghakiman, tanggungan Tirus dan Sidon akan lebih ringan dari pada tanggunganmu.\n23 Dan engkau Kapernaum, apakah engkau akan dinaikkan sampai ke langit? Tidak, engkau akan diturunkan sampai ke dunia orang mati! Karena jika di Sodom terjadi mujizat-mujizat yang telah terjadi di tengah-tengah kamu, kota itu tentu masih berdiri sampai hari ini.\n24 Tetapi Aku berkata kepadamu: Pada hari penghakiman, tanggungan negeri Sodom akan lebih ringan dari pada tanggunganmu.\""
   },
   "Matthew 11:27": {
     ref: "Matthew 11:27",
@@ -9376,6 +9796,20 @@ window.BIBLE_VERSES_NKJV = {
     text: "1 Then the Pharisees and Sadducees came, and testing Him asked that He would show them a sign from heaven.\n2 He answered and said to them, “When it is evening you say, ‘It will be fair weather, for the sky is red’;\n3 and in the morning, ‘It will be foul weather today, for the sky is red and threatening.’ Hypocrites! You know how to discern the face of the sky, but you cannot discern the signs of the times.\n4 A wicked and adulterous generation seeks after a sign, and no sign shall be given to it except the sign of the prophet Jonah.” And He left them and departed.\n5 Now when His disciples had come to the other side, they had forgotten to take bread.\n6 Then Jesus said to them, “Take heed and beware of the leaven of the Pharisees and the Sadducees.”\n7 And they reasoned among themselves, saying, “It is because we have taken no bread.”\n8 But Jesus, being aware of it, said to them, “O you of little faith, why do you reason among yourselves because you have brought no bread?\n9 Do you not yet understand, or remember the five loaves of the five thousand and how many baskets you took up?\n10 Nor the seven loaves of the four thousand and how many large baskets you took up?\n11 How is it you do not understand that I did not speak to you concerning bread?—but to beware of the leaven of the Pharisees and Sadducees.”\n12 Then they understood that He did not tell them to beware of the leaven of bread, but of the doctrine of the Pharisees and Sadducees.\n13 When Jesus came into the region of Caesarea Philippi, He asked His disciples, saying, “Who do men say that I, the Son of Man, am?”\n14 So they said, “Some say John the Baptist, some Elijah, and others Jeremiah or one of the prophets.”\n15 He said to them, “But who do you say that I am?”\n16 Simon Peter answered and said, “You are the Christ, the Son of the living God.”\n17 Jesus answered and said to him, “Blessed are you, Simon Bar-Jonah, for flesh and blood has not revealed this to you, but My Father who is in heaven.\n18 And I also say to you that you are Peter, and on this rock I will build My church, and the gates of Hades shall not prevail against it.\n19 And I will give you the keys of the kingdom of heaven, and whatever you bind on earth will be bound in heaven, and whatever you loose on earth will be loosed in heaven.”\n20 Then He commanded His disciples that they should tell no one that He was Jesus the Christ.\n21 From that time Jesus began to show to His disciples that He must go to Jerusalem, and suffer many things from the elders and chief priests and scribes, and be killed, and be raised the third day.\n22 Then Peter took Him aside and began to rebuke Him, saying, “Far be it from You, Lord; this shall not happen to You!”\n23 But He turned and said to Peter, “Get behind Me, Satan! You are an offense to Me, for you are not mindful of the things of God, but the things of men.”\n24 Then Jesus said to His disciples, “If anyone desires to come after Me, let him deny himself, and take up his cross, and follow Me.\n25 For whoever desires to save his life will lose it, but whoever loses his life for My sake will find it.\n26 For what profit is it to a man if he gains the whole world, and loses his own soul? Or what will a man give in exchange for his soul?\n27 For the Son of Man will come in the glory of His Father with His angels, and then He will reward each according to his works.\n28 “Assuredly, I say to you, there are some standing here who shall not taste death till they see the Son of Man coming in His kingdom.”",
     tb2: "1 Kemudian datanglah orang-orang Farisi dan Saduki hendak mencobai Yesus. Mereka meminta supaya Ia memperlihatkan suatu tanda dari sorga kepada mereka.\n2 Tetapi jawab Yesus: “Pada petang hari karena langit merah, kamu berkata: Hari akan cerah,\n3 dan pada pagi hari, karena langit merah dan redup, kamu berkata: Hari buruk. Rupa langit kamu tahu membedakannya tetapi tanda-tanda zaman tidak.\n4 Angkatan yang jahat dan tidak setia ini menuntut suatu tanda. Tetapi kepada mereka tidak akan diberikan tanda selain tanda nabi Yunus.” Lalu Yesus meninggalkan mereka dan pergi.\n5 Pada waktu murid-murid Yesus menyeberang danau, mereka lupa membawa roti.\n6 Yesus berkata kepada mereka: “Berjaga-jagalah dan waspadalah terhadap ragi orang Farisi dan Saduki.”\n7 Maka mereka berpikir-pikir dan seorang berkata kepada yang lain: “Itu dikatakan-Nya karena kita tidak membawa roti.”\n8 Dan ketika Yesus mengetahui apa yang mereka perbincangkan, Ia berkata: “Mengapa kamu memperbincangkan soal tidak ada roti? Hai orang-orang yang kurang percaya!\n9 Belum juga kamu mengerti? Tidak kamu ingat lagi akan lima roti untuk lima ribu orang itu dan berapa bakul roti kamu kumpulkan kemudian?\n10 Ataupun akan tujuh roti untuk empat ribu orang itu dan berapa bakul kamu kumpulkan kemudian?\n11 Bagaimana mungkin kamu tidak mengerti bahwa bukan roti yang Kumaksudkan. Aku berkata kepadamu: Waspadalah terhadap ragi orang Farisi dan Saduki.”\n12 Ketika itu barulah mereka mengerti bahwa bukan maksud-Nya supaya mereka waspada terhadap ragi roti, melainkan terhadap ajaran orang Farisi dan Saduki.\n13 Setelah Yesus tiba di daerah Kaisarea Filipi, Ia bertanya kepada murid-murid-Nya: “Kata orang, siapakah Anak Manusia itu?”\n14 Jawab mereka: “Ada yang mengatakan: Yohanes Pembaptis, ada juga yang mengatakan: Elia dan ada pula yang mengatakan: Yeremia atau salah seorang dari para nabi.”\n15 Lalu Yesus bertanya kepada mereka: “Tetapi apa katamu, siapakah Aku ini?”\n16 Maka jawab Simon Petrus: “Engkau adalah Mesias, Anak Allah yang hidup!”\n17 Kata Yesus kepadanya: “Berbahagialah engkau Simon bin Yunus sebab bukan manusia yang menyatakan itu kepadamu, melainkan Bapa-Ku yang di sorga.\n18 Dan Aku pun berkata kepadamu: Engkau adalah Petrus dan di atas batu karang ini Aku akan mendirikan jemaat-Ku dan alam maut tidak akan menguasainya.\n19 Kepadamu akan Kuberikan kunci Kerajaan Sorga. Apa yang kauikat di dunia ini akan terikat di sorga dan apa yang kaulepaskan di dunia ini akan terlepas di sorga.”\n20 Lalu Yesus melarang murid-murid-Nya supaya jangan memberitahukan kepada siapa pun bahwa Ia Mesias.\n21 Sejak waktu itu Yesus mulai menyatakan kepada murid-murid-Nya bahwa Ia harus pergi ke Yerusalem dan menanggung banyak penderitaan dari pihak tua-tua, imam-imam kepala dan ahli-ahli Taurat, lalu dibunuh dan dibangkitkan pada hari ketiga.\n22 Tetapi Petrus menarik Yesus ke samping dan menegor Dia, katanya: “Tuhan, kiranya Allah menjauhkan hal itu! Hal itu sekali-kali takkan menimpa Engkau.”\n23 Maka Yesus berpaling dan berkata kepada Petrus: “Enyahlah Iblis. Engkau suatu batu sandungan bagi-Ku, sebab engkau bukan memikirkan apa yang dipikirkan Allah, melainkan apa yang dipikirkan manusia.”\n24 Lalu Yesus berkata kepada murid-murid-Nya: “Setiap orang yang mau mengikut Aku, ia harus menyangkal dirinya, memikul salibnya dan mengikut Aku.\n25 Karena barangsiapa mau menyelamatkan nyawanya, ia akan kehilangan nyawanya; tetapi barangsiapa kehilangan nyawanya karena Aku, ia akan memperolehnya.\n26 Apa gunanya seorang memperoleh seluruh dunia tetapi kehilangan nyawanya? Dan apakah yang dapat diberikannya sebagai ganti nyawanya?\n27 Sebab Anak Manusia akan datang dalam kemuliaan Bapa-Nya diiringi malaikat-malaikat-Nya; pada waktu itu Ia akan membalas setiap orang menurut perbuatannya.\n28 Aku berkata kepadamu: Sesungguhnya di antara orang yang hadir di sini ada yang tidak akan mati sebelum mereka melihat Anak Manusia datang sebagai Raja dalam Kerajaan-Nya.”"
   },
+  "Matthew 16:3": {
+    ref: "Matthew 16:3",
+    refTB2: "Matius 16:3",
+    version: "NKJV",
+    text: "and in the morning, ‘It will be foul weather today, for the sky is red and threatening.’ Hypocrites! You know how to discern the face of the sky, but you cannot discern the signs of the times.",
+    tb2: "dan pada pagi hari, karena langit merah dan redup, kamu berkata: Hari buruk. Rupa langit kamu tahu membedakannya tetapi tanda-tanda zaman tidak."
+  },
+  "Matthew 16:12": {
+    ref: "Matthew 16:12",
+    refTB2: "Matius 16:12",
+    version: "NKJV",
+    text: "Then they understood that He did not tell them to beware of the leaven of bread, but of the doctrine of the Pharisees and Sadducees.",
+    tb2: "Ketika itu barulah mereka mengerti bahwa bukan maksud-Nya supaya mereka waspada terhadap ragi roti, melainkan terhadap ajaran orang Farisi dan Saduki."
+  },
   "Matthew 16:16": {
     ref: "Matthew 16:16",
     refTB2: "Matius 16:16",
@@ -9523,6 +9957,20 @@ window.BIBLE_VERSES_NKJV = {
     text: "\"Again I say to you that if two of you agree on earth concerning anything that they ask, it will be done for them by My Father in heaven.",
     tb2: "Dan lagi Aku berkata kepadamu: Jika dua orang dari padamu di dunia ini sepakat meminta apa pun juga, permintaan mereka itu akan dikabulkan oleh Bapa-Ku yang di sorga."
   },
+  "Matthew 18:20": {
+    ref: "Matthew 18:20",
+    refTB2: "Matius 18:20",
+    version: "NKJV",
+    text: "For where two or three are gathered together in My name, I am there in the midst of them.\"",
+    tb2: "Sebab di mana dua atau tiga orang berkumpul dalam Nama-Ku, di situ Aku ada di tengah-tengah mereka.\""
+  },
+  "Matthew 19:23-24": {
+    ref: "Matthew 19:23–24",
+    refTB2: "Matius 19:23–24",
+    version: "NKJV",
+    text: "23 Then Jesus said to His disciples, “Assuredly, I say to you that it is hard for a rich man to enter the kingdom of heaven.\n24 And again I say to you, it is easier for a camel to go through the eye of a needle than for a rich man to enter the kingdom of God.”",
+    tb2: "23 Yesus berkata kepada murid-murid-Nya: “Aku berkata kepadamu, sesungguhnya sukar sekali bagi seorang kaya untuk masuk ke dalam Kerajaan Sorga.\n24 Sekali lagi Aku berkata kepadamu, lebih mudah seekor unta masuk melalui lobang jarum dari pada seorang kaya masuk ke dalam Kerajaan Allah.”"
+  },
   "Matthew 19:23-30": {
     ref: "Matthew 19:23–30",
     refTB2: "Matius 19:23–30",
@@ -9628,6 +10076,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "Therefore he who swears by the altar, swears by it and by all things on it.",
     tb2: "Karena itu barangsiapa bersumpah demi mezbah, ia bersumpah demi mezbah dan juga demi segala sesuatu yang terletak di atasnya."
   },
+  "Matthew 23:29": {
+    ref: "Matthew 23:29",
+    refTB2: "Matius 23:29",
+    version: "NKJV",
+    text: "“Woe to you, scribes and Pharisees, hypocrites! Because you build the tombs of the prophets and adorn the monuments of the righteous,",
+    tb2: "Celakalah kamu, hai ahli-ahli Taurat dan orang-orang Farisi, hai kamu orang-orang munafik, sebab kamu membangun makam nabi-nabi dan memperindah tugu orang-orang saleh"
+  },
   "Matthew 23:38": {
     ref: "Matthew 23:38",
     refTB2: "Matius 23:38",
@@ -9642,6 +10097,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "1 Then Jesus went out and departed from the temple, and His disciples came up to show Him the buildings of the temple.\n2 And Jesus said to them, \"Do you not see all these things? Assuredly, I say to you, not one stone shall be left here upon another, that shall not be thrown down.\"\n3 Now as He sat on the Mount of Olives, the disciples came to Him privately, saying, “Tell us, when will these things be? And what will be the sign of Your coming, and of the end of the age?”\n4 And Jesus answered and said to them: \"Take heed that no one deceives you.\n5 For many will come in My name, saying, 'I am the Christ,' and will deceive many.\n6 And you will hear of wars and rumors of wars. See that you are not troubled; for all these things must come to pass, but the end is not yet.\n7 For nation will rise against nation, and kingdom against kingdom. And there will be famines, pestilences, and earthquakes in various places.\n8 All these are the beginning of sorrows.\n9 \"Then they will deliver you up to tribulation and kill you, and you will be hated by all nations for My name's sake.\n10 And then many will be offended, will betray one another, and will hate one another.\n11 Then many false prophets will rise up and deceive many.\n12 And because lawlessness will abound, the love of many will grow cold.\n13 But he who endures to the end shall be saved.\n14 And this gospel of the kingdom will be preached in all the world as a witness to all the nations, and then the end will come.\n15 \"Therefore when you see the 'abomination of desolation,' spoken of by Daniel the prophet, standing in the holy place\" (whoever reads, let him understand),\n16 \"then let those who are in Judea flee to the mountains.\n17 Let him who is on the housetop not go down to take anything out of his house.\n18 And let him who is in the field not go back to get his clothes.\n19 But woe to those who are pregnant and to those who are nursing babies in those days!\n20 And pray that your flight may not be in winter or on the Sabbath.\n21 For then there will be great tribulation, such as has not been since the beginning of the world until this time, no, nor ever shall be.\n22 And unless those days were shortened, no flesh would be saved; but for the elect's sake those days will be shortened.\n23 \"Then if anyone says to you, 'Look, here is the Christ!' or 'There!' do not believe it.\n24 For false christs and false prophets will rise and show great signs and wonders to deceive, if possible, even the elect.\n25 See, I have told you beforehand.\n26 \"Therefore if they say to you, 'Look, He is in the desert!' do not go out; or 'Look, He is in the inner rooms!' do not believe it.\n27 For as the lightning comes from the east and flashes to the west, so also will the coming of the Son of Man be.\n28 For wherever the carcass is, there the eagles will be gathered together.\n29 \"Immediately after the tribulation of those days the sun will be darkened, and the moon will not give its light; the stars will fall from heaven, and the powers of the heavens will be shaken.\n30 Then the sign of the Son of Man will appear in heaven, and then all the tribes of the earth will mourn, and they will see the Son of Man coming on the clouds of heaven with power and great glory.\n31 And He will send His angels with a great sound of a trumpet, and they will gather together His elect from the four winds, from one end of heaven to the other.\n32 \"Now learn this parable from the fig tree: When its branch has already become tender and puts forth leaves, you know that summer is near.\n33 So you also, when you see all these things, know that it is near—at the doors!\n34 Assuredly, I say to you, this generation will by no means pass away till all these things take place.\n35 Heaven and earth will pass away, but My words will by no means pass away.\n36 \"But of that day and hour no one knows, not even the angels of heaven, but My Father only.\n37 But as the days of Noah were, so also will the coming of the Son of Man be.\n38 For as in the days before the flood, they were eating and drinking, marrying and giving in marriage, until the day that Noah entered the ark,\n39 and did not know until the flood came and took them all away, so also will the coming of the Son of Man be.\n40 Then two men will be in the field: one will be taken and the other left.\n41 Two women will be grinding at the mill: one will be taken and the other left.\n42 Watch therefore, for you do not know what hour your Lord is coming.\n43 But know this, that if the master of the house had known what hour the thief would come, he would have watched and not allowed his house to be broken into.\n44 Therefore you also be ready, for the Son of Man is coming at an hour you do not expect.\n45 \"Who then is a faithful and wise servant, whom his master made ruler over his household, to give them food in due season?\n46 Blessed is that servant whom his master, when he comes, will find so doing.\n47 Assuredly, I say to you that he will make him ruler over all his goods.\n48 But if that evil servant says in his heart, 'My master is delaying his coming,'\n49 and begins to beat his fellow servants, and to eat and drink with the drunkards,\n50 the master of that servant will come on a day when he is not looking for him and at an hour that he is not aware of,\n51 and will cut him in two and appoint him his portion with the hypocrites. There shall be weeping and gnashing of teeth.",
     tb2: "1 Sesudah itu Yesus keluar dari Bait Allah, lalu pergi. Maka datanglah murid-murid-Nya dan menunjuk kepada bangunan-bangunan Bait Allah.\n2 Ia berkata kepada mereka: \"Kamu melihat semuanya itu? Aku berkata kepadamu, sesungguhnya tidak satu batu pun di sini akan dibiarkan terletak di atas batu yang lain; semuanya akan diruntuhkan.\"\n3 Ketika Yesus duduk di atas Bukit Zaitun, datanglah murid-murid-Nya kepada-Nya untuk bercakap-cakap sendirian dengan Dia. Kata mereka: “Katakanlah kepada kami, bilamanakah itu akan terjadi dan apakah tanda kedatangan-Mu dan tanda kesudahan dunia?”\n4 Jawab Yesus kepada mereka: \"Waspadalah supaya jangan ada orang yang menyesatkan kamu!\n5 Sebab banyak orang akan datang dengan memakai nama-Ku dan berkata: Akulah Mesias, dan mereka akan menyesatkan banyak orang.\n6 Kamu akan mendengar deru perang atau kabar-kabar tentang perang. Namun berawas-awaslah dan jangan kamu gelisah; sebab semuanya itu harus terjadi, tetapi itu belum kesudahannya.\n7 Sebab bangsa akan bangkit melawan bangsa, dan kerajaan melawan kerajaan. Akan ada kelaparan dan gempa bumi di berbagai tempat.\n8 Akan tetapi semuanya itu barulah permulaan penderitaan menjelang zaman baru.\n9 Pada waktu itu kamu akan diserahkan supaya disiksa, dan kamu akan dibunuh dan akan dibenci semua bangsa oleh karena nama-Ku,\n10 dan banyak orang akan murtad dan mereka akan saling menyerahkan dan saling membenci.\n11 Banyak nabi palsu akan muncul dan menyesatkan banyak orang.\n12 Dan karena makin bertambahnya kedurhakaan, maka kasih kebanyakan orang akan menjadi dingin.\n13 Tetapi orang yang bertahan sampai pada kesudahannya akan selamat.\n14 Dan Injil Kerajaan ini akan diberitakan di seluruh dunia menjadi kesaksian bagi semua bangsa, sesudah itu barulah tiba kesudahannya.\n15 \"Jadi apabila kamu melihat Pembinasa keji berdiri di tempat kudus, menurut firman yang disampaikan oleh nabi Daniel—para pembaca hendaklah memperhatikannya—\n16 maka orang-orang yang di Yudea haruslah melarikan diri ke pegunungan.\n17 Orang yang sedang di peranginan di atas rumah janganlah ia turun untuk mengambil barang-barang dari rumahnya,\n18 dan orang yang sedang di ladang, janganlah ia kembali untuk mengambil pakaiannya.\n19 Celakalah ibu-ibu yang sedang hamil atau yang menyusukan bayi pada masa itu.\n20 Berdoalah, supaya waktu kamu melarikan diri itu jangan jatuh pada musim dingin dan jangan pada hari Sabat.\n21 Sebab pada masa itu akan terjadi siksaan yang dahsyat seperti yang belum pernah terjadi sejak awal dunia sampai sekarang dan yang tidak akan terjadi lagi.\n22 Dan sekiranya waktunya tidak dipersingkat, maka dari segala yang hidup tidak akan ada yang selamat; akan tetapi oleh karena orang-orang pilihan waktu itu akan dipersingkat.\n23 Pada waktu itu jika orang berkata kepada kamu: Lihat, Mesias ada di sini, atau Mesias ada di sana, jangan kamu percaya.\n24 Sebab Mesias-mesias palsu dan nabi-nabi palsu akan muncul dan mereka akan mengadakan tanda-tanda yang dahsyat dan mujizat-mujizat, sehingga sekiranya mungkin, mereka menyesatkan orang-orang pilihan juga.\n25 Camkanlah, Aku sudah mengatakannya terlebih dahulu kepadamu.\n26 Jadi, apabila orang berkata kepadamu: Lihat, Ia ada di padang gurun, janganlah kamu pergi ke situ; atau: Lihat, Ia ada di dalam bilik, janganlah kamu percaya.\n27 Sebab sama seperti kilat memancar dari sebelah timur dan melontarkan cahayanya sampai ke barat, demikian pulalah kelak kedatangan Anak Manusia.\n28 Di mana ada bangkai, di situ burung nasar berkerumun.\"\n29 \"Segera sesudah siksaan pada masa itu, matahari akan menjadi gelap dan bulan tidak bercahaya dan bintang-bintang akan berjatuhan dari langit dan kuasa-kuasa langit akan goncang.\n30 Pada waktu itu akan tampak tanda Anak Manusia di langit dan semua bangsa di bumi akan meratap dan mereka akan melihat Anak Manusia itu datang di atas awan-awan di langit dengan segala kekuasaan dan kemuliaan-Nya.\n31 Dan Ia akan menyuruh keluar malaikat-malaikat-Nya dengan meniup sangkakala yang dahsyat bunyinya dan mereka akan mengumpulkan orang-orang pilihan-Nya dari keempat penjuru bumi, dari ujung langit yang satu ke ujung langit yang lain.\n32 \"Tariklah pelajaran dari perumpamaan tentang pohon ara: Apabila ranting-rantingnya melembut dan mulai bertunas, kamu tahu, bahwa musim panas sudah dekat.\n33 Demikian juga, jika kamu melihat semuanya ini, ketahuilah, bahwa waktunya sudah dekat, sudah di ambang pintu.\n34 Aku berkata kepadamu: Sesungguhnya angkatan ini tidak akan berlalu, sebelum semuanya ini terjadi.\n35 Langit dan bumi akan berlalu, tetapi perkataan-Ku tidak akan berlalu.\"\n36 \"Tetapi tentang hari dan saat itu tidak seorang pun yang tahu, malaikat-malaikat di sorga tidak, dan Anak pun tidak, hanya Bapa sendiri.\"\n37 \"Sebab sebagaimana halnya pada zaman Nuh, demikian pula halnya kelak pada kedatangan Anak Manusia.\n38 Sebab sebagaimana mereka pada zaman sebelum air bah itu makan dan minum, kawin dan mengawinkan, sampai kepada hari Nuh masuk ke dalam bahtera,\n39 dan mereka tidak tahu akan sesuatu, sebelum air bah itu datang dan melenyapkan mereka semua, demikian pulalah halnya kelak pada kedatangan Anak Manusia.\n40 Pada waktu itu kalau ada dua orang di ladang, yang seorang akan dibawa dan yang lain akan ditinggalkan;\n41 kalau ada dua orang perempuan sedang memutar batu kilangan, yang seorang akan dibawa dan yang lain akan ditinggalkan.\n42 Karena itu berjaga-jagalah, sebab kamu tidak tahu pada hari mana Tuhanmu datang.\n43 Tetapi ketahuilah ini: Jika tuan rumah tahu pada waktu mana pada malam hari pencuri akan datang, sudahlah pasti ia berjaga-jaga, dan tidak akan membiarkan rumahnya dibongkar.\n44 Sebab itu, hendaklah kamu juga siap sedia, karena Anak Manusia datang pada saat yang tidak kamu duga.\n45 \"Siapakah hamba yang setia dan bijaksana, yang diangkat oleh tuannya atas orang-orangnya untuk memberikan mereka makanan pada waktunya?\n46 Berbahagialah hamba, yang didapati tuannya melakukan tugasnya itu, ketika tuannya itu datang.\n47 Aku berkata kepadamu: Sesungguhnya tuannya itu akan mengangkat dia menjadi pengawas segala miliknya.\n48 Akan tetapi apabila hamba itu jahat dan berkata di dalam hatinya: Tuanku tidak datang-datang,\n49 lalu ia mulai memukul hamba-hamba lain, dan makan minum bersama-sama pemabuk-pemabuk,\n50 maka tuan hamba itu akan datang pada hari yang tidak disangkakannya, dan pada saat yang tidak diketahuinya,\n51 dan akan membunuh dia dan membuat dia senasib dengan orang-orang munafik. Di sanalah akan terdapat ratapan dan kertakan gigi.\""
   },
+  "Matthew 24:1": {
+    ref: "Matthew 24:1",
+    refTB2: "Matius 24:1",
+    version: "NKJV",
+    text: "Then Jesus went out and departed from the temple, and His disciples came up to show Him the buildings of the temple.",
+    tb2: "Sesudah itu Yesus keluar dari Bait Allah, lalu pergi. Maka datanglah murid-murid-Nya dan menunjuk kepada bangunan-bangunan Bait Allah."
+  },
   "Matthew 24:3": {
     ref: "Matthew 24:3",
     refTB2: "Matius 24:3",
@@ -9649,12 +10111,26 @@ window.BIBLE_VERSES_NKJV = {
     text: "Now as He sat on the Mount of Olives, the disciples came to Him privately, saying, “Tell us, when will these things be? And what will be the sign of Your coming, and of the end of the age?”",
     tb2: "Ketika Yesus duduk di atas Bukit Zaitun, datanglah murid-murid-Nya kepada-Nya untuk bercakap-cakap sendirian dengan Dia. Kata mereka: “Katakanlah kepada kami, bilamanakah itu akan terjadi dan apakah tanda kedatangan-Mu dan tanda kesudahan dunia?”"
   },
+  "Matthew 24:7-8": {
+    ref: "Matthew 24:7–8",
+    refTB2: "Matius 24:7–8",
+    version: "NKJV",
+    text: "7 For nation will rise against nation, and kingdom against kingdom. And there will be famines, pestilences, and earthquakes in various places.\n8 All these are the beginning of sorrows.",
+    tb2: "7 Sebab bangsa akan bangkit melawan bangsa, dan kerajaan melawan kerajaan. Akan ada kelaparan dan gempa bumi di berbagai tempat.\n8 Akan tetapi semuanya itu barulah permulaan penderitaan menjelang zaman baru."
+  },
   "Matthew 24:21": {
     ref: "Matthew 24:21",
     refTB2: "Matius 24:21",
     version: "NKJV",
     text: "For then there will be great tribulation, such as has not been since the beginning of the world until this time, no, nor ever shall be.",
     tb2: "Sebab pada masa itu akan terjadi siksaan yang dahsyat seperti yang belum pernah terjadi sejak awal dunia sampai sekarang dan yang tidak akan terjadi lagi."
+  },
+  "Matthew 24:23": {
+    ref: "Matthew 24:23",
+    refTB2: "Matius 24:23",
+    version: "NKJV",
+    text: "\"Then if anyone says to you, 'Look, here is the Christ!' or 'There!' do not believe it.",
+    tb2: "Pada waktu itu jika orang berkata kepada kamu: Lihat, Mesias ada di sini, atau Mesias ada di sana, jangan kamu percaya."
   },
   "Matthew 24:30": {
     ref: "Matthew 24:30",
@@ -9670,6 +10146,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "\"Now learn this parable from the fig tree: When its branch has already become tender and puts forth leaves, you know that summer is near.",
     tb2: "\"Tariklah pelajaran dari perumpamaan tentang pohon ara: Apabila ranting-rantingnya melembut dan mulai bertunas, kamu tahu, bahwa musim panas sudah dekat."
   },
+  "Matthew 24:36": {
+    ref: "Matthew 24:36",
+    refTB2: "Matius 24:36",
+    version: "NKJV",
+    text: "\"But of that day and hour no one knows, not even the angels of heaven, but My Father only.",
+    tb2: "\"Tetapi tentang hari dan saat itu tidak seorang pun yang tahu, malaikat-malaikat di sorga tidak, dan Anak pun tidak, hanya Bapa sendiri.\""
+  },
   "Matthew 24:40-44": {
     ref: "Matthew 24:40–44",
     refTB2: "Matius 24:40–44",
@@ -9683,6 +10166,13 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "42 Watch therefore, for you do not know what hour your Lord is coming.\n43 But know this, that if the master of the house had known what hour the thief would come, he would have watched and not allowed his house to be broken into.",
     tb2: "42 Karena itu berjaga-jagalah, sebab kamu tidak tahu pada hari mana Tuhanmu datang.\n43 Tetapi ketahuilah ini: Jika tuan rumah tahu pada waktu mana pada malam hari pencuri akan datang, sudahlah pasti ia berjaga-jaga, dan tidak akan membiarkan rumahnya dibongkar."
+  },
+  "Matthew 24:43": {
+    ref: "Matthew 24:43",
+    refTB2: "Matius 24:43",
+    version: "NKJV",
+    text: "But know this, that if the master of the house had known what hour the thief would come, he would have watched and not allowed his house to be broken into.",
+    tb2: "Tetapi ketahuilah ini: Jika tuan rumah tahu pada waktu mana pada malam hari pencuri akan datang, sudahlah pasti ia berjaga-jaga, dan tidak akan membiarkan rumahnya dibongkar."
   },
   "Matthew 24:46-51": {
     ref: "Matthew 24:46–51",
@@ -9866,6 +10356,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "And about the ninth hour Jesus cried out with a loud voice, saying, \"Eli, Eli, lama sabachthani?\" that is, \"My God, My God, why have You forsaken Me?\"",
     tb2: "Kira-kira jam tiga berserulah Yesus dengan suara nyaring: \"Eli, Eli, lama sabakhtani?\" Artinya: Allah-Ku, Allah-Ku, mengapa Engkau meninggalkan Aku?"
   },
+  "Matthew 28:3": {
+    ref: "Matthew 28:3",
+    refTB2: "Matius 28:3",
+    version: "NKJV",
+    text: "His countenance was like lightning, and his clothing as white as snow.",
+    tb2: "Wajahnya bagaikan kilat dan pakaiannya putih bagaikan salju."
+  },
   "Matthew 28:19": {
     ref: "Matthew 28:19",
     refTB2: "Matius 28:19",
@@ -9951,6 +10448,20 @@ window.BIBLE_VERSES_NKJV = {
     text: "When they come from the marketplace, they do not eat unless they wash. And there are many other things which they have received and hold, like the washing of cups, pitchers, copper vessels, and couches.",
     tb2: "dan kalau pulang dari pasar mereka juga tidak makan kalau tidak lebih dahulu membersihkan dirinya. Banyak warisan lain lagi yang mereka pegang, umpamanya hal mencuci cawan, kendi dan perkakas-perkakas tembaga."
   },
+  "Mark 8:15": {
+    ref: "Mark 8:15",
+    refTB2: "Markus 8:15",
+    version: "NKJV",
+    text: "Then He charged them, saying, \"Take heed, beware of the leaven of the Pharisees and the leaven of Herod.\"",
+    tb2: "Lalu Yesus memperingatkan mereka, kata-Nya: \"Berjaga-jagalah dan awasilah terhadap ragi orang Farisi dan ragi Herodes.\""
+  },
+  "Mark 9:3": {
+    ref: "Mark 9:3",
+    refTB2: "Markus 9:3",
+    version: "NKJV",
+    text: "His clothes became shining, exceedingly white, like snow, such as no launderer on earth can whiten them.",
+    tb2: "dan pakaian-Nya sangat putih berkilat-kilat. Tidak ada seorang pun di dunia ini yang dapat mengelantang pakaian seperti itu."
+  },
   "Mark 9:48": {
     ref: "Mark 9:48",
     refTB2: "Markus 9:48",
@@ -10021,6 +10532,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "And at the ninth hour Jesus cried out with a loud voice, saying, \"Eloi, Eloi, lama sabachthani?\" which is translated, \"My God, My God, why have You forsaken Me?\"",
     tb2: "Dan pada jam tiga berserulah Yesus dengan suara nyaring: \"Eloi, Eloi, lama sabakhtani?\", yang berarti: Allahku, Allahku, mengapa Engkau meninggalkan Aku?"
   },
+  "Mark 16:5": {
+    ref: "Mark 16:5",
+    refTB2: "Markus 16:5",
+    version: "NKJV",
+    text: "And entering the tomb, they saw a young man clothed in a long white robe sitting on the right side; and they were alarmed.",
+    tb2: "Lalu mereka masuk ke dalam kubur dan mereka melihat seorang muda yang memakai jubah putih duduk di sebelah kanan. Merekapun sangat terkejut,"
+  },
   "Mark 16:17": {
     ref: "Mark 16:17",
     refTB2: "Markus 16:17",
@@ -10078,6 +10596,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "And it had been revealed to him by the Holy Spirit that he would not see death before he had seen the Lord's Christ.",
     tb2: "dan kepadanya telah dinyatakan oleh Roh Kudus, bahwa ia tidak akan mati sebelum ia melihat Mesias, yaitu Dia yang diurapi Tuhan."
   },
+  "Luke 2:34-35": {
+    ref: "Luke 2:34–35",
+    refTB2: "Lukas 2:34–35",
+    version: "NKJV",
+    text: "34 Then Simeon blessed them, and said to Mary His mother, \"Behold, this Child is destined for the fall and rising of many in Israel, and for a sign which will be spoken against\n35 (yes, a sword will pierce through your own soul also), that the thoughts of many hearts may be revealed.\"",
+    tb2: "34 Lalu Simeon memberkati mereka dan berkata kepada Maria, ibu Anak itu: \"Sesungguhnya Anak ini ditentukan untuk menjatuhkan atau membangkitkan banyak orang di Israel dan untuk menjadi suatu tanda yang menimbulkan perbantahan --\n35 dan suatu pedang akan menembus jiwamu sendiri --, supaya menjadi nyata pikiran hati banyak orang.\""
+  },
   "Luke 3:23-38": {
     ref: "Luke 3:23–38",
     refTB2: "Lukas 3:23–38",
@@ -10112,6 +10637,20 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "And He said to them, \"Can you make the friends of the bridegroom fast while the bridegroom is with them?",
     tb2: "Jawab Yesus kepada mereka: \"Dapatkah sahabat mempelai laki-laki disuruh berpuasa, sedang mempelai itu bersama mereka?"
+  },
+  "Luke 6:22": {
+    ref: "Luke 6:22",
+    refTB2: "Lukas 6:22",
+    version: "NKJV",
+    text: "Blessed are you when men hate you, And when they exclude you, And revile you, and cast out your name as evil, For the Son of Man's sake.",
+    tb2: "Berbahagialah kamu, jika karena Anak Manusia orang membenci kamu, dan jika mereka mengucilkan kamu, dan mencela kamu serta menolak namamu sebagai sesuatu yang jahat."
+  },
+  "Luke 6:24": {
+    ref: "Luke 6:24",
+    refTB2: "Lukas 6:24",
+    version: "NKJV",
+    text: "\"But woe to you who are rich, For you have received your consolation.",
+    tb2: "Tetapi celakalah kamu, hai kamu yang kaya, karena dalam kekayaanmu kamu telah memperoleh penghiburanmu."
   },
   "Luke 7:50": {
     ref: "Luke 7:50",
@@ -10337,6 +10876,20 @@ window.BIBLE_VERSES_NKJV = {
     text: "4 “And I say to you, My friends, do not be afraid of those who kill the body, and after that have no more that they can do.\n5 But I will show you whom you should fear: Fear Him who, after He has killed, has power to cast into hell; yes, I say to you, fear Him!",
     tb2: "4 Aku berkata kepadamu, hai sahabat-sahabat-Ku, janganlah kamu takut terhadap mereka yang dapat membunuh tubuh dan kemudian tidak dapat berbuat apa-apa lagi.\n5 Aku akan menunjukkan kepada kamu siapakah yang harus kamu takuti. Takutilah Dia, yang setelah membunuh, mempunyai kuasa untuk melemparkan orang ke dalam neraka. Sesungguhnya Aku berkata kepadamu, takutilah Dia!"
   },
+  "Luke 12:21": {
+    ref: "Luke 12:21",
+    refTB2: "Lukas 12:21",
+    version: "NKJV",
+    text: "So is he who lays up treasure for himself, and is not rich toward God.",
+    tb2: "Demikianlah jadinya dengan orang yang mengumpulkan harta bagi dirinya sendiri, jikalau ia tidak kaya di hadapan Allah."
+  },
+  "Luke 12:33": {
+    ref: "Luke 12:33",
+    refTB2: "Lukas 12:33",
+    version: "NKJV",
+    text: "Sell what you have and give alms; provide yourselves money bags which do not grow old, a treasure in the heavens that does not fail, where no thief approaches nor moth destroys.",
+    tb2: "Juallah segala milikmu dan berikanlah sedekah! Buatlah bagimu pundi-pundi yang tidak dapat menjadi tua, suatu harta di sorga yang tidak akan habis, yang tidak dapat didekati pencuri dan yang tidak dirusakkan ngengat."
+  },
   "Luke 12:35-36": {
     ref: "Luke 12:35–36",
     refTB2: "Lukas 12:35–36",
@@ -10364,6 +10917,13 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "45 But if that servant says in his heart, 'My master is delaying his coming,' and begins to beat the male and female servants, and to eat and drink and be drunk,\n46 the master of that servant will come on a day when he is not looking for him, and at an hour when he is not aware, and will cut him in two and appoint him his portion with the unbelievers.\n47 And that servant who knew his master's will, and did not prepare himself or do according to his will, shall be beaten with many stripes.\n48 But he who did not know, yet committed things deserving of stripes, shall be beaten with few. For everyone to whom much is given, from him much will be required; and to whom much has been committed, of him they will ask the more.",
     tb2: "45 Akan tetapi, jikalau hamba itu jahat dan berkata di dalam hatinya: Tuanku tidak datang-datang, lalu ia mulai memukul hamba-hamba laki-laki dan hamba-hamba perempuan, dan makan minum dan mabuk,\n46 maka tuan hamba itu akan datang pada hari yang tidak disangkakannya, dan pada saat yang tidak diketahuinya, dan akan membunuh dia dan membuat dia senasib dengan orang-orang yang tidak setia.\n47 Adapun hamba yang tahu akan kehendak tuannya, tetapi yang tidak mengadakan persiapan atau tidak melakukan apa yang dikehendaki tuannya, ia akan menerima banyak pukulan.\n48 Tetapi barangsiapa tidak tahu akan kehendak tuannya dan melakukan apa yang harus mendatangkan pukulan, ia akan menerima sedikit pukulan. Setiap orang yang kepadanya banyak diberi, daripadanya akan banyak dituntut, dan kepada siapa yang banyak dipercayakan, daripadanya akan lebih banyak lagi dituntut."
+  },
+  "Luke 12:46": {
+    ref: "Luke 12:46",
+    refTB2: "Lukas 12:46",
+    version: "NKJV",
+    text: "the master of that servant will come on a day when he is not looking for him, and at an hour when he is not aware, and will cut him in two and appoint him his portion with the unbelievers.",
+    tb2: "maka tuan hamba itu akan datang pada hari yang tidak disangkakannya, dan pada saat yang tidak diketahuinya, dan akan membunuh dia dan membuat dia senasib dengan orang-orang yang tidak setia."
   },
   "Luke 12:47": {
     ref: "Luke 12:47",
@@ -10455,6 +11015,13 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "20 “And he arose and came to his father. But when he was still a great way off, his father saw him and had compassion, and ran and fell on his neck and kissed him.\n21 And the son said to him, ‘Father, I have sinned against heaven and in your sight, and am no longer worthy to be called your son.’\n22 But the father said to his servants, 'Bring out the best robe and put it on him, and put a ring on his hand and sandals on his feet.'\n23 And bring the fatted calf here and kill it, and let us eat and be merry;\n24 for this my son was dead and is alive again; he was lost and is found.’ And they began to be merry.",
     tb2: "20 Maka bangkitlah ia dan pergi kepada bapanya. Ketika ia masih jauh, ayahnya telah melihatnya, lalu tergeraklah hatinya oleh belas kasihan. Ayahnya itu berlari mendapatkan dia lalu merangkul dan mencium dia.\n21 Kata anak itu kepadanya: Bapa, aku telah berdosa terhadap sorga dan terhadap bapa, aku tidak layak lagi disebutkan anak bapa.\n22 Tetapi ayah itu berkata kepada hamba-hambanya, \"Lekaslah bawa ke mari jubah yang terbaik, pakaikanlah kepadanya, kenakanlah cincin pada jarinya dan sepatu pada kakinya.\n23 Dan ambillah anak lembu tambun itu, sembelihlah dia dan marilah kita makan dan bersukacita.\n24 Sebab anakku ini telah mati dan menjadi hidup kembali, ia telah hilang dan didapat kembali. Maka mulailah mereka bersukaria."
+  },
+  "Luke 15:25": {
+    ref: "Luke 15:25",
+    refTB2: "Lukas 15:25",
+    version: "NKJV",
+    text: "“Now his older son was in the field. And as he came and drew near to the house, he heard music and dancing.",
+    tb2: "Tetapi anaknya yang sulung berada di ladang dan ketika ia pulang dan dekat ke rumah, ia mendengar bunyi seruling dan nyanyian tari-tarian."
   },
   "Luke 15:29": {
     ref: "Luke 15:29",
@@ -10561,6 +11128,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "I tell you that He will avenge them speedily. Nevertheless, when the Son of Man comes, will He really find faith on the earth?\"",
     tb2: "Aku berkata kepadamu: Ia akan segera membenarkan mereka. Akan tetapi, jika Anak Manusia itu datang, adakah Ia mendapati iman di bumi?\""
   },
+  "Luke 18:11": {
+    ref: "Luke 18:11",
+    refTB2: "Lukas 18:11",
+    version: "NKJV",
+    text: "The Pharisee stood and prayed thus with himself, 'God, I thank You that I am not like other men—extortioners, unjust, adulterers, or even as this tax collector.",
+    tb2: "Orang Farisi itu berdiri dan berdoa dalam hatinya begini: Ya Allah, aku mengucap syukur kepada-Mu, karena aku tidak sama seperti semua orang lain, bukan perampok, bukan orang lalim, bukan pezinah dan bukan juga seperti pemungut cukai ini;"
+  },
   "Luke 18:12": {
     ref: "Luke 18:12",
     refTB2: "Lukas 18:12",
@@ -10623,6 +11197,13 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "22 And he said to him, ‘Out of your own mouth I will judge you, you wicked servant. You knew that I was an austere man, collecting what I did not deposit and reaping what I did not sow.\n23 Why then did you not put my money in the bank, that at my coming I might have collected it with interest?’\n24 “And he said to those who stood by, ‘Take the mina from him, and give it to him who has ten minas.’\n25 (But they said to him, ‘Master, he has ten minas.’)\n26 ‘For I say to you, that to everyone who has will be given; and from him who does not have, even what he has will be taken away from him.\n27 But bring here those enemies of mine, who did not want me to reign over them, and slay them before me.’ ”",
     tb2: "22 Katanya kepada orang itu: Hai hamba yang jahat, aku akan menghakimi engkau menurut perkataanmu sendiri. Engkau sudah tahu bahwa aku adalah orang yang keras, yang mengambil apa yang tidak pernah aku taruh dan menuai apa yang tidak aku tabur.\n23 Jika demikian, mengapa uangku itu tidak kauberikan kepada orang yang menjalankan uang? Maka sekembaliku aku dapat mengambilnya serta dengan bunganya.\n24 Lalu katanya kepada orang-orang yang berdiri di situ: Ambillah mina yang satu itu dari padanya dan berikanlah kepada orang yang mempunyai sepuluh mina itu.\n25 Kata mereka kepadanya: Tuan, ia sudah mempunyai sepuluh mina.\n26 Jawabnya: Aku berkata kepadamu: Setiap orang yang mempunyai, kepadanya akan diberi, tetapi siapa yang tidak mempunyai, dari padanya akan diambil, juga apa yang ada padanya.\n27 Akan tetapi semua seteruku ini, yang tidak suka aku menjadi rajanya, bawalah mereka ke mari dan bunuhlah mereka di depan mataku.”"
+  },
+  "Luke 20:35": {
+    ref: "Luke 20:35",
+    refTB2: "Lukas 20:35",
+    version: "NKJV",
+    text: "But those who are counted worthy to attain that age, and the resurrection from the dead, neither marry nor are given in marriage;",
+    tb2: "tetapi mereka yang dianggap layak untuk mendapat bagian dalam dunia yang lain itu dan dalam kebangkitan dari antara orang mati, tidak kawin dan tidak dikawinkan."
   },
   "Luke 21:24": {
     ref: "Luke 21:24",
@@ -11220,6 +11801,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "In the beginning was the Word, and the Word was with God, and the Word was God.",
     tb2: "Pada mulanya adalah Firman; Firman itu bersama-sama dengan Allah dan Firman itu adalah Allah."
   },
+  "John 1:1-3": {
+    ref: "John 1:1–3",
+    refTB2: "Yohanes 1:1–3",
+    version: "NKJV",
+    text: "1 In the beginning was the Word, and the Word was with God, and the Word was God.\n2 He was in the beginning with God.\n3 All things were made through Him, and without Him nothing was made that was made.",
+    tb2: "1 Pada mulanya adalah Firman; Firman itu bersama-sama dengan Allah dan Firman itu adalah Allah.\n2 Ia pada mulanya bersama-sama dengan Allah.\n3 Segala sesuatu dijadikan oleh Dia dan tanpa Dia tidak ada suatu pun yang telah jadi dari segala yang telah dijadikan."
+  },
   "John 1:3": {
     ref: "John 1:3",
     refTB2: "Yohanes 1:3",
@@ -11444,6 +12032,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "28 Do not marvel at this; for the hour is coming in which all who are in the graves will hear His voice\n29 and come forth—those who have done good, to the resurrection of life, and those who have done evil, to the resurrection of condemnation.",
     tb2: "28 Janganlah kamu heran akan hal itu, sebab saatnya akan tiba, bahwa semua orang yang di dalam kuburan akan mendengar suara-Nya,\n29 dan mereka yang telah berbuat baik akan keluar dan bangkit untuk hidup yang kekal, tetapi mereka yang telah berbuat jahat akan bangkit untuk dihukum."
   },
+  "John 5:29": {
+    ref: "John 5:29",
+    refTB2: "Yohanes 5:29",
+    version: "NKJV",
+    text: "and come forth—those who have done good, to the resurrection of life, and those who have done evil, to the resurrection of condemnation.",
+    tb2: "dan mereka yang telah berbuat baik akan keluar dan bangkit untuk hidup yang kekal, tetapi mereka yang telah berbuat jahat akan bangkit untuk dihukum."
+  },
   "John 5:39": {
     ref: "John 5:39",
     refTB2: "Yohanes 5:39",
@@ -11584,6 +12179,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "But when His brothers had gone up, then He also went up to the feast, not openly, but as it were in secret.",
     tb2: "Tetapi sesudah saudara-saudara Yesus berangkat ke pesta itu, Ia pun pergi juga ke situ, tidak terang-terangan tetapi diam-diam."
   },
+  "John 7:17": {
+    ref: "John 7:17",
+    refTB2: "Yohanes 7:17",
+    version: "NKJV",
+    text: "If anyone wills to do His will, he shall know concerning the doctrine, whether it is from God or whether I speak on My own authority.",
+    tb2: "Barangsiapa mau melakukan kehendak-Nya, ia akan tahu entah ajaran-Ku ini berasal dari Allah, entah Aku berkata-kata dari diri-Ku sendiri."
+  },
   "John 7:37-38": {
     ref: "John 7:37–38",
     refTB2: "Yohanes 7:37–38",
@@ -11668,6 +12270,20 @@ window.BIBLE_VERSES_NKJV = {
     text: "When He had said these things, He spat on the ground and made clay with the saliva; and He anointed the eyes of the blind man with the clay.",
     tb2: "Setelah Ia mengatakan semuanya itu, Ia meludah ke tanah, dan mengaduk ludah-Nya itu dengan tanah, lalu mengoleskannya pada mata orang buta tadi"
   },
+  "John 9:41": {
+    ref: "John 9:41",
+    refTB2: "Yohanes 9:41",
+    version: "NKJV",
+    text: "Jesus said to them, \"If you were blind, you would have no sin; but now you say, 'We see.' Therefore your sin remains.",
+    tb2: "Jawab Yesus kepada mereka: \"Sekiranya kamu buta, kamu tidak berdosa, tetapi karena kamu berkata: Kami melihat, maka tetaplah dosamu.\""
+  },
+  "John 10:3": {
+    ref: "John 10:3",
+    refTB2: "Yohanes 10:3",
+    version: "NKJV",
+    text: "To him the doorkeeper opens, and the sheep hear his voice; and he calls his own sheep by name and leads them out.",
+    tb2: "Untuk dia penjaga membuka pintu dan domba-domba mendengarkan suaranya dan ia memanggil domba-dombanya masing-masing menurut namanya dan menuntunnya ke luar."
+  },
   "John 10:4": {
     ref: "John 10:4",
     refTB2: "Yohanes 10:4",
@@ -11695,6 +12311,13 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "I and My Father are one.",
     tb2: "Aku dan Bapa adalah satu."
+  },
+  "John 10:35": {
+    ref: "John 10:35",
+    refTB2: "Yohanes 10:35",
+    version: "NKJV",
+    text: "If He called them gods, to whom the word of God came (and the Scripture cannot be broken),",
+    tb2: "Jikalau mereka, kepada siapa firman itu disampaikan, disebut allah--sedang Kitab Suci tidak dapat dibatalkan--,"
   },
   "John 10:36": {
     ref: "John 10:36",
@@ -11773,6 +12396,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "He who loves his life will lose it, and he who hates his life in this world will keep it for eternal life.",
     tb2: "Barangsiapa mencintai nyawanya, ia akan kehilangan nyawanya, tetapi barangsiapa tidak mencintai nyawanya di dunia ini, ia akan memeliharanya untuk hidup yang kekal."
   },
+  "John 12:27": {
+    ref: "John 12:27",
+    refTB2: "Yohanes 12:27",
+    version: "NKJV",
+    text: "Now My soul is troubled, and what shall I say? 'Father, save Me from this hour'? But for this purpose I came to this hour.",
+    tb2: "Sekarang jiwa-Ku terharu dan apakah yang akan Kukatakan? Bapa, selamatkanlah Aku dari saat ini? Tidak, sebab untuk itulah Aku datang ke dalam saat ini."
+  },
   "John 12:32": {
     ref: "John 12:32",
     refTB2: "Yohanes 12:32",
@@ -11821,6 +12451,27 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "1 \"Let not your heart be troubled; you believe in God, believe also in Me.\n2 In My Father's house are many mansions; if it were not so, I would have told you. I go to prepare a place for you.\n3 And if I go and prepare a place for you, I will come again and receive you to Myself; that where I am, there you may be also.\n4 And where I go you know, and the way you know.\"\n5 Thomas said to Him, \"Lord, we do not know where You are going, and how can we know the way?\"\n6 Jesus said to him, \"I am the way, the truth, and the life. No one comes to the Father except through Me.\"\n7 \"If you had known Me, you would have known My Father also; and from now on you know Him and have seen Him.\"\n8 Philip said to Him, \"Lord, show us the Father, and it is sufficient for us.\"\n9 Jesus said to him, \"Have I been with you so long, and yet you have not known Me, Philip? He who has seen Me has seen the Father; so how can you say, 'Show us the Father'?\"\n10 Do you not believe that I am in the Father, and the Father in Me? The words that I speak to you I do not speak on My own authority; but the Father who dwells in Me does the works.\n11 Believe Me that I am in the Father and the Father in Me, or else believe Me for the sake of the works themselves.\n12 \"Most assuredly, I say to you, he who believes in Me, the works that I do he will do also; and greater works than these he will do, because I go to My Father.\n13 And whatever you ask in My name, that I will do, that the Father may be glorified in the Son.\n14 If you ask anything in My name, I will do it.\n15 \"If you love Me, keep My commandments.\n16 And I will pray the Father, and He will give you another Helper, that He may abide with you forever—\n17 the Spirit of truth, whom the world cannot receive, because it neither sees Him nor knows Him; but you know Him, for He dwells with you and will be in you.\n18 I will not leave you orphans; I will come to you.\n19 \"A little while longer and the world will see Me no more, but you will see Me. Because I live, you will live also.\n20 At that day you will know that I am in My Father, and you in Me, and I in you.\n21 He who has My commandments and keeps them, it is he who loves Me. And he who loves Me will be loved by My Father, and I will love him and manifest Myself to him.\"\n22 Judas (not Iscariot) said to Him, \"Lord, how is it that You will manifest Yourself to us, and not to the world?\"\n23 Jesus answered and said to him, \"If anyone loves Me, he will keep My word; and My Father will love him, and We will come to him and make Our home with him.\n24 He who does not love Me does not keep My words; and the word which you hear is not Mine but the Father's who sent Me.\n25 \"These things I have spoken to you while being present with you.\n26 But the Helper, the Holy Spirit, whom the Father will send in My name, He will teach you all things, and bring to your remembrance all things that I said to you.\n27 Peace I leave with you, My peace I give to you; not as the world gives do I give to you. Let not your heart be troubled, neither let it be afraid.\n28 You have heard Me say to you, 'I am going away and coming back to you.' If you loved Me, you would rejoice because I said, 'I am going to the Father,' for My Father is greater than I.\n29 \"And now I have told you before it comes, that when it does come to pass, you may believe.\n30 I will no longer talk much with you, for the ruler of this world is coming, and he has nothing in Me.\n31 But that the world may know that I love the Father, and as the Father gave Me commandment, so I do. Arise, let us go from here.",
     tb2: "1 \"Janganlah gelisah hatimu; percayalah kepada Allah, percayalah juga kepada-Ku.\n2 Di rumah Bapa-Ku banyak tempat tinggal. Jika tidak demikian, tentu Aku mengatakannya kepadamu. Sebab Aku pergi ke situ untuk menyediakan tempat bagimu.\n3 Dan apabila Aku telah pergi ke situ dan telah menyediakan tempat bagimu, Aku akan datang kembali dan membawa kamu ke tempat-Ku, supaya di tempat di mana Aku berada, kamu pun berada.\n4 Dan ke mana Aku pergi, kamu tahu jalan ke situ.\"\n5 Kata Tomas kepada-Nya: \"Tuhan, kami tidak tahu ke mana Engkau pergi; jadi bagaimana kami tahu jalan ke situ?\"\n6 Kata Yesus kepadanya: \"Akulah jalan dan kebenaran dan hidup. Tidak ada seorang pun yang datang kepada Bapa, kalau tidak melalui Aku.\"\n7 Sekiranya kamu mengenal Aku, pasti kamu juga mengenal Bapa-Ku. Sekarang ini kamu mengenal Dia dan kamu telah melihat Dia.\"\n8 Kata Filipus kepada-Nya: \"Tuhan, tunjukkanlah Bapa itu kepada kami, itu sudah cukup bagi kami.\"\n9 Kata Yesus kepadanya: \"Telah sekian lama Aku bersama-sama kamu, Filipus, namun engkau tidak mengenal Aku? Barangsiapa telah melihat Aku, ia telah melihat Bapa; bagaimana engkau berkata: Tunjukkanlah Bapa itu kepada kami.\"\n10 Tidak percayakah engkau, bahwa Aku di dalam Bapa dan Bapa di dalam Aku? Apa yang Aku katakan kepadamu, tidak Aku katakan dari diri-Ku sendiri, tetapi Bapa, yang diam di dalam Aku, Dialah yang melakukan pekerjaan-Nya.\n11 Percayalah kepada-Ku, bahwa Aku di dalam Bapa dan Bapa di dalam Aku; atau setidak-tidaknya, percayalah karena pekerjaan-pekerjaan itu sendiri.\n12 Aku berkata kepadamu: Sesungguhnya barangsiapa percaya kepada-Ku, ia akan melakukan juga pekerjaan-pekerjaan yang Aku lakukan, bahkan pekerjaan-pekerjaan yang lebih besar dari pada itu. Sebab Aku pergi kepada Bapa;\n13 dan apa juga yang kamu minta dalam nama-Ku, Aku akan melakukannya, supaya Bapa dipermuliakan di dalam Anak.\n14 Jika kamu meminta sesuatu kepada-Ku dalam nama-Ku, Aku akan melakukannya.\"\n15 \"Jikalau kamu mengasihi Aku, kamu akan menuruti segala perintah-Ku.\n16 Aku akan minta kepada Bapa, dan Ia akan memberikan kepadamu seorang Penolong yang lain, supaya Ia menyertai kamu selama-lamanya,\n17 yaitu Roh Kebenaran. Dunia tidak dapat menerima Dia, sebab dunia tidak melihat Dia dan tidak mengenal Dia. Tetapi kamu mengenal Dia, sebab Ia menyertai kamu dan akan diam di dalam kamu.\n18 Aku tidak akan meninggalkan kamu sebagai yatim piatu. Aku datang kembali kepadamu.\n19 Tinggal sesaat lagi dan dunia tidak akan melihat Aku lagi, tetapi kamu melihat Aku, sebab Aku hidup dan kamu pun akan hidup.\n20 Pada waktu itulah kamu akan tahu, bahwa Aku di dalam Bapa-Ku dan kamu di dalam Aku dan Aku di dalam kamu.\n21 Barangsiapa memegang perintah-Ku dan melakukannya, dialah yang mengasihi Aku. Dan barangsiapa mengasihi Aku, ia akan dikasihi oleh Bapa-Ku dan Aku pun akan mengasihi dia dan akan menyatakan diri-Ku kepadanya.\"\n22 Yudas, yang bukan Iskariot, berkata kepada-Nya: \"Tuhan, apakah sebabnya maka Engkau hendak menyatakan diri-Mu kepada kami, dan bukan kepada dunia?\"\n23 Jawab Yesus: \"Jika seorang mengasihi Aku, ia akan menuruti firman-Ku dan Bapa-Ku akan mengasihi dia dan Kami akan datang kepadanya dan diam bersama-sama dengan dia.\n24 Barangsiapa tidak mengasihi Aku, ia tidak menuruti firman-Ku; dan firman yang kamu dengar itu bukanlah dari pada-Ku, melainkan dari Bapa yang mengutus Aku.\n25 Semuanya itu Kukatakan kepadamu, selagi Aku berada bersama-sama dengan kamu;\n26 tetapi Penolong, yaitu Roh Kudus, yang akan diutus oleh Bapa dalam nama-Ku, Dialah yang akan mengajarkan segala sesuatu kepadamu dan akan mengingatkan kamu akan semua yang telah Kukatakan kepadamu.\n27 Damai sejahtera Kutinggalkan bagimu. Damai sejahtera-Ku Kuberikan kepadamu, dan apa yang Kuberikan tidak seperti yang diberikan oleh dunia kepadamu. Janganlah gelisah dan gentar hatimu.\n28 Kamu telah mendengar, bahwa Aku telah berkata kepadamu: Aku pergi, tetapi Aku datang kembali kepadamu. Sekiranya kamu mengasihi Aku, kamu tentu akan bersukacita karena Aku pergi kepada Bapa-Ku, sebab Bapa lebih besar dari pada Aku.\n29 Dan sekarang juga Aku mengatakannya kepadamu sebelum hal itu terjadi, supaya kamu percaya, apabila hal itu terjadi.\n30 Tidak banyak lagi Aku berkata-kata dengan kamu, sebab penguasa dunia ini datang dan ia tidak berkuasa sedikit pun atas diri-Ku.\n31 Tetapi supaya dunia tahu, bahwa Aku mengasihi Bapa dan bahwa Aku melakukan segala sesuatu seperti yang diperintahkan Bapa kepada-Ku, bangunlah, marilah kita pergi dari sini.\""
+  },
+  "John 14:1": {
+    ref: "John 14:1",
+    refTB2: "Yohanes 14:1",
+    version: "NKJV",
+    text: "\"Let not your heart be troubled; you believe in God, believe also in Me.",
+    tb2: "\"Janganlah gelisah hatimu; percayalah kepada Allah, percayalah juga kepada-Ku."
+  },
+  "John 14:2-3": {
+    ref: "John 14:2–3",
+    refTB2: "Yohanes 14:2–3",
+    version: "NKJV",
+    text: "2 In My Father's house are many mansions; if it were not so, I would have told you. I go to prepare a place for you.\n3 And if I go and prepare a place for you, I will come again and receive you to Myself; that where I am, there you may be also.",
+    tb2: "2 Di rumah Bapa-Ku banyak tempat tinggal. Jika tidak demikian, tentu Aku mengatakannya kepadamu. Sebab Aku pergi ke situ untuk menyediakan tempat bagimu.\n3 Dan apabila Aku telah pergi ke situ dan telah menyediakan tempat bagimu, Aku akan datang kembali dan membawa kamu ke tempat-Ku, supaya di tempat di mana Aku berada, kamu pun berada."
+  },
+  "John 14:3": {
+    ref: "John 14:3",
+    refTB2: "Yohanes 14:3",
+    version: "NKJV",
+    text: "And if I go and prepare a place for you, I will come again and receive you to Myself; that where I am, there you may be also.",
+    tb2: "Dan apabila Aku telah pergi ke situ dan telah menyediakan tempat bagimu, Aku akan datang kembali dan membawa kamu ke tempat-Ku, supaya di tempat di mana Aku berada, kamu pun berada."
   },
   "John 14:8": {
     ref: "John 14:8",
@@ -11948,6 +12599,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "1 “These things I have spoken to you, that you should not be made to stumble.\n2 They will put you out of the synagogues; yes, the time is coming that whoever kills you will think that he offers God service.\n3 And these things they will do to you because they have not known the Father nor Me.\n4 But these things I have told you, that when the time comes, you may remember that I told you of them. And these things I did not say to you at the beginning, because I was with you.\n5 “But now I go away to Him who sent Me, and none of you asks Me, ‘Where are You going?’\n6 But because I have said these things to you, sorrow has filled your heart.\n7 Nevertheless I tell you the truth. It is to your advantage that I go away; for if I do not go away, the Helper will not come to you; but if I depart, I will send Him to you.\n8 And when He has come, He will convict the world of sin, and of righteousness, and of judgment:\n9 of sin, because they do not believe in Me;\n10 of righteousness, because I go to My Father and you see Me no more;\n11 of judgment, because the ruler of this world is judged.\n12 “I still have many things to say to you, but you cannot bear them now.\n13 However, when He, the Spirit of truth, has come, He will guide you into all truth; for He will not speak on His own authority, but whatever He hears He will speak; and He will tell you things to come.\n14 He will glorify Me, for He will take of what is Mine and declare it to you.\n15 All things that the Father has are Mine. Therefore I said that He will take of Mine and declare it to you.\n16 “A little while, and you will not see Me; and again a little while, and you will see Me, because I go to the Father.”\n17 Then some of His disciples said among themselves, “What is this that He says to us, ‘A little while, and you will not see Me; and again a little while, and you will see Me’; and, ‘because I go to the Father’?”\n18 They said therefore, “What is this that He says, ‘A little while’? We do not know what He is saying.”\n19 Now Jesus knew that they desired to ask Him, and He said to them, “Are you inquiring among yourselves about what I said, ‘A little while, and you will not see Me; and again a little while, and you will see Me’?\n20 Most assuredly, I say to you that you will weep and lament, but the world will rejoice; and you will be sorrowful, but your sorrow will be turned into joy.\n21 A woman, when she is in labor, has sorrow because her hour has come; but as soon as she has given birth to the child, she no longer remembers the anguish, for joy that a human being has been born into the world.\n22 Therefore you now have sorrow; but I will see you again and your heart will rejoice, and your joy no one will take from you.\n23 “And in that day you will ask Me nothing. Most assuredly, I say to you, whatever you ask the Father in My name He will give you.\n24 Until now you have asked nothing in My name. Ask, and you will receive, that your joy may be full.\n25 “These things I have spoken to you in figurative language; but the time is coming when I will no longer speak to you in figurative language, but I will tell you plainly about the Father.\n26 In that day you will ask in My name, and I do not say to you that I shall pray the Father for you;\n27 for the Father Himself loves you, because you have loved Me, and have believed that I came forth from God.\n28 I came forth from the Father and have come into the world. Again, I leave the world and go to the Father.”\n29 His disciples said to Him, “See, now You are speaking plainly, and using no figure of speech!\n30 Now we are sure that You know all things, and have no need that anyone should question You. By this we believe that You came forth from God.”\n31 Jesus answered them, “Do you now believe?\n32 Indeed the hour is coming, yes, has now come, that you will be scattered, each to his own, and will leave Me alone. And yet I am not alone, because the Father is with Me.\n33 These things I have spoken to you, that in Me you may have peace. In the world you will have tribulation; but be of good cheer, I have overcome the world.”",
     tb2: "1 “Semuanya ini Kukatakan kepadamu, supaya kamu jangan kecewa dan menolak Aku.\n2 Kamu akan dikucilkan, bahkan akan datang saatnya bahwa setiap orang yang membunuh kamu akan menyangka bahwa ia berbuat bakti bagi Allah.\n3 Mereka akan berbuat demikian, karena mereka tidak mengenal baik Bapa maupun Aku.\n4 Tetapi semuanya ini Kukatakan kepadamu, supaya apabila datang saatnya kamu ingat, bahwa Aku telah mengatakannya kepadamu.” “Hal ini tidak Kukatakan kepadamu dari semula, karena selama ini Aku masih bersama-sama dengan kamu,\n5 tetapi sekarang Aku pergi kepada Dia yang telah mengutus Aku, dan tiada seorang pun di antara kamu yang bertanya kepada-Ku: Ke mana Engkau pergi?\n6 Tetapi karena Aku mengatakan hal itu kepadamu, sebab itu hatimu berdukacita.\n7 Namun benar yang Kukatakan ini kepadamu: Adalah lebih berguna bagi kamu, jika Aku pergi. Sebab jikalau Aku tidak pergi, Penghibur itu tidak akan datang kepadamu, tetapi jikalau Aku pergi, Aku akan mengutus Dia kepadamu.\n8 Dan kalau Ia datang, Ia akan menginsafkan dunia akan dosa, kebenaran dan penghakiman;\n9 akan dosa, karena mereka tetap tidak percaya kepada-Ku;\n10 akan kebenaran, karena Aku pergi kepada Bapa dan kamu tidak melihat Aku lagi;\n11 akan penghakiman, karena penguasa dunia ini telah dihukum.\n12 Masih banyak hal yang harus Kukatakan kepadamu, tetapi sekarang kamu belum dapat menanggungnya.\n13 Tetapi apabila Ia datang, yaitu Roh Kebenaran, Ia akan memimpin kamu ke dalam seluruh kebenaran; sebab Ia tidak akan berkata-kata dari diri-Nya sendiri, tetapi segala sesuatu yang didengar-Nya itulah yang akan dikatakan-Nya dan Ia akan memberitakan kepadamu hal-hal yang akan datang.\n14 Ia akan memuliakan Aku, sebab Ia akan memberitakan kepadamu apa yang diterima-Nya dari pada-Ku.\n15 Segala sesuatu yang Bapa punya, adalah Aku punya; sebab itu Aku berkata: Ia akan memberitakan kepadamu apa yang diterima-Nya dari pada-Ku.”\n16 “Tinggal sesaat saja dan kamu tidak melihat Aku lagi dan tinggal sesaat saja pula dan kamu akan melihat Aku.”\n17 Mendengar itu beberapa dari murid-Nya berkata seorang kepada yang lain: “Apakah artinya Ia berkata kepada kita: Tinggal sesaat saja dan kamu tidak melihat Aku dan tinggal sesaat saja pula dan kamu akan melihat Aku? Dan: Aku pergi kepada Bapa?”\n18 Maka kata mereka: “Apakah artinya Ia berkata: Tinggal sesaat saja? Kita tidak tahu apa maksud-Nya.”\n19 Yesus tahu, bahwa mereka hendak menanyakan sesuatu kepada-Nya, lalu Ia berkata kepada mereka: “Adakah kamu membicarakan seorang dengan yang lain apa yang Kukatakan tadi, yaitu: Tinggal sesaat saja dan kamu tidak melihat Aku dan tinggal sesaat saja pula dan kamu akan melihat Aku?\n20 Aku berkata kepadamu: Sesungguhnya kamu akan menangis dan meratap, tetapi dunia akan bergembira; kamu akan berdukacita, tetapi dukacitamu akan berubah menjadi sukacita.\n21 Seorang perempuan berdukacita pada saat ia melahirkan, tetapi sesudah ia melahirkan anaknya, ia tidak ingat lagi akan penderitaannya, karena kegembiraan bahwa seorang manusia telah dilahirkan ke dunia.\n22 Demikian juga kamu sekarang diliputi dukacita, tetapi Aku akan melihat kamu lagi dan hatimu akan bergembira dan tidak ada seorang pun yang dapat merampas kegembiraanmu itu dari padamu.\n23 Dan pada hari itu kamu tidak akan menanyakan apa-apa kepada-Ku. Aku berkata kepadamu: Sesungguhnya segala sesuatu yang kamu minta kepada Bapa, akan diberikan-Nya kepadamu dalam nama-Ku.\n24 Sampai sekarang kamu belum meminta sesuatu pun dalam nama-Ku. Mintalah maka kamu akan menerima, supaya penuhlah sukacitamu.\n25 Semuanya ini Kukatakan kepadamu dengan kiasan. Akan tiba saatnya Aku tidak lagi berkata-kata kepadamu dengan kiasan, tetapi terus terang memberitakan Bapa kepadamu.\n26 Pada hari itu kamu akan berdoa dalam nama-Ku. Dan tidak Aku katakan kepadamu, bahwa Aku meminta bagimu kepada Bapa,\n27 sebab Bapa sendiri mengasihi kamu, karena kamu telah mengasihi Aku dan percaya, bahwa Aku datang dari Allah.\n28 Aku datang dari Bapa dan Aku datang ke dalam dunia; Aku meninggalkan dunia pula dan pergi kepada Bapa.”\n29 Kata murid-murid-Nya: “Lihat, sekarang Engkau terus terang berkata-kata dan Engkau tidak memakai kiasan.\n30 Sekarang kami tahu, bahwa Engkau mengetahui segala sesuatu dan tidak perlu orang bertanya kepada-Mu. Karena itu kami percaya, bahwa Engkau datang dari Allah.”\n31 Jawab Yesus kepada mereka: “Percayakah kamu sekarang?\n32 Lihat, saatnya datang, bahkan sudah datang, bahwa kamu dicerai-beraikan masing-masing ke tempatnya sendiri dan kamu meninggalkan Aku seorang diri. Namun Aku tidak seorang diri, sebab Bapa menyertai Aku.\n33 Semuanya itu Kukatakan kepadamu, supaya kamu beroleh damai sejahtera dalam Aku. Dalam dunia kamu menderita penganiayaan, tetapi kuatkanlah hatimu, Aku telah mengalahkan dunia.”"
   },
+  "John 16:2": {
+    ref: "John 16:2",
+    refTB2: "Yohanes 16:2",
+    version: "NKJV",
+    text: "They will put you out of the synagogues; yes, the time is coming that whoever kills you will think that he offers God service.",
+    tb2: "Kamu akan dikucilkan, bahkan akan datang saatnya bahwa setiap orang yang membunuh kamu akan menyangka bahwa ia berbuat bakti bagi Allah."
+  },
   "John 16:6": {
     ref: "John 16:6",
     refTB2: "Yohanes 16:6",
@@ -11996,6 +12654,13 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "Therefore you now have sorrow; but I will see you again and your heart will rejoice, and your joy no one will take from you.",
     tb2: "Demikian juga kamu sekarang diliputi dukacita, tetapi Aku akan melihat kamu lagi dan hatimu akan bergembira dan tidak ada seorang pun yang dapat merampas kegembiraanmu itu dari padamu."
+  },
+  "John 16:32": {
+    ref: "John 16:32",
+    refTB2: "Yohanes 16:32",
+    version: "NKJV",
+    text: "Indeed the hour is coming, yes, has now come, that you will be scattered, each to his own, and will leave Me alone. And yet I am not alone, because the Father is with Me.",
+    tb2: "Lihat, saatnya datang, bahkan sudah datang, bahwa kamu dicerai-beraikan masing-masing ke tempatnya sendiri dan kamu meninggalkan Aku seorang diri. Namun Aku tidak seorang diri, sebab Bapa menyertai Aku."
   },
   "John 16:33": {
     ref: "John 16:33",
@@ -12116,6 +12781,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "Now on the first day of the week Mary Magdalene went to the tomb early, while it was still dark, and saw that the stone had been taken away from the tomb.",
     tb2: "Pada hari pertama minggu itu, pagi-pagi benar ketika hari masih gelap, pergilah Maria Magdalena ke kubur itu dan ia melihat bahwa batu telah diambil dari kubur."
   },
+  "John 20:12": {
+    ref: "John 20:12",
+    refTB2: "Yohanes 20:12",
+    version: "NKJV",
+    text: "And she saw two angels in white sitting, one at the head and the other at the feet, where the body of Jesus had lain.",
+    tb2: "dan tampaklah olehnya dua orang malaikat berpakaian putih, yang seorang duduk di sebelah kepala dan yang lain di sebelah kaki di tempat mayat Yesus terbaring."
+  },
   "John 20:19": {
     ref: "John 20:19",
     refTB2: "Yohanes 20:19",
@@ -12136,6 +12808,13 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "but these are written that you may believe that Jesus is the Christ, the Son of God, and that believing you may have life in His name.",
     tb2: "tetapi semua yang tercantum di sini telah dicatat, supaya kamu percaya, bahwa Yesuslah Mesias, Anak Allah, dan supaya kamu oleh imanmu memperoleh hidup dalam nama-Nya."
+  },
+  "John 21:18": {
+    ref: "John 21:18",
+    refTB2: "Yohanes 21:18",
+    version: "NKJV",
+    text: "Most assuredly, I say to you, when you were younger, you girded yourself and walked where you wished; but when you are old, you will stretch out your hands, and another will gird you and carry you where you do not wish.”",
+    tb2: "Aku berkata kepadamu: Sesungguhnya ketika engkau masih muda engkau mengikat pinggangmu sendiri dan engkau berjalan ke mana saja kaukehendaki, tetapi jika engkau sudah menjadi tua, engkau akan mengulurkan tanganmu dan orang lain akan mengikat engkau dan membawa engkau ke tempat yang tidak kaukehendaki.”"
   },
   "John 21:18-19": {
     ref: "John 21:18–19",
@@ -12159,6 +12838,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "9 Now when He had spoken these things, while they watched, He was taken up, and a cloud received Him out of their sight.\n10 And while they looked steadfastly toward heaven as He went up, behold, two men stood by them in white apparel,\n11 who also said, “Men of Galilee, why do you stand gazing up into heaven? This same Jesus, who was taken up from you into heaven, will so come in like manner as you saw Him go into heaven.”",
     tb2: "9 Sesudah Ia mengatakan demikian, terangkatlah Ia disaksikan oleh mereka, dan awan menutup-Nya dari pandangan mereka.\n10 Ketika mereka sedang menatap ke langit waktu Ia naik itu, tiba-tiba berdirilah dua orang yang berpakaian putih dekat mereka,\n11 dan berkata kepada mereka: “Hai orang-orang Galilea, mengapakah kamu berdiri melihat ke langit? Yesus ini, yang terangkat ke sorga meninggalkan kamu, akan datang kembali dengan cara yang sama seperti kamu melihat Dia naik ke sorga.”"
   },
+  "Acts 1:10": {
+    ref: "Acts 1:10",
+    refTB2: "Kisah Para Rasul 1:10",
+    version: "NKJV",
+    text: "And while they looked steadfastly toward heaven as He went up, behold, two men stood by them in white apparel,",
+    tb2: "Ketika mereka sedang menatap ke langit waktu Ia naik itu, tiba-tiba berdirilah dua orang yang berpakaian putih dekat mereka,"
+  },
   "Acts 1:11": {
     ref: "Acts 1:11",
     refTB2: "Kisah Para Rasul 1:11",
@@ -12172,6 +12858,13 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "for he was numbered with us and obtained a part in this ministry.",
     tb2: "karena ia termasuk bilangan kami dan mengambil bagian di dalam pelayanan ini."
+  },
+  "Acts 1:24-25": {
+    ref: "Acts 1:24–25",
+    refTB2: "Kisah Para Rasul 1:24–25",
+    version: "NKJV",
+    text: "24 And they prayed and said, \"You, O Lord, who know the hearts of all, show which of these two You have chosen\n25 to take part in this ministry and apostleship from which Judas by transgression fell, that he might go to his own place.”",
+    tb2: "24 Mereka semua berdoa dan berkata: \"Ya Tuhan, Engkaulah yang mengenal hati semua orang, tunjukkanlah kiranya siapa yang Engkau pilih dari kedua orang ini,\n25 untuk menerima jabatan pelayanan, yaitu kerasulan yang ditinggalkan Yudas yang telah jatuh ke tempat yang wajar baginya.”"
   },
   "Acts 2:21": {
     ref: "Acts 2:21",
@@ -12411,6 +13104,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "But Peter said, \"Ananias, why has Satan filled your heart to lie to the Holy Spirit and keep back part of the price of the land for yourself?",
     tb2: "Tetapi Petrus berkata: \"Ananias, mengapa hatimu dikuasai Iblis, sehingga engkau mendustai Roh Kudus dan menahan sebagian dari hasil penjualan tanah itu?"
   },
+  "Acts 5:11": {
+    ref: "Acts 5:11",
+    refTB2: "Kisah Para Rasul 5:11",
+    version: "NKJV",
+    text: "So great fear came upon all the church and upon all who heard these things.",
+    tb2: "Maka sangat ketakutanlah seluruh jemaat dan semua orang yang mendengar hal itu."
+  },
   "Acts 6:15": {
     ref: "Acts 6:15",
     refTB2: "Kisah Para Rasul 6:15",
@@ -12473,6 +13173,20 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "And here he has authority from the chief priests to bind all who call on Your name.\"",
     tb2: "Dan ia datang ke mari dengan kuasa penuh dari imam-imam kepala untuk menangkap semua orang yang memanggil nama-Mu.\""
+  },
+  "Acts 9:16": {
+    ref: "Acts 9:16",
+    refTB2: "Kisah Para Rasul 9:16",
+    version: "NKJV",
+    text: "For I will show him how many things he must suffer for My name's sake.\"",
+    tb2: "Aku sendiri akan menunjukkan kepadanya, betapa banyak penderitaan yang harus ia tanggung oleh karena nama-Ku.\""
+  },
+  "Acts 9:17": {
+    ref: "Acts 9:17",
+    refTB2: "Kisah Para Rasul 9:17",
+    version: "NKJV",
+    text: "And Ananias went his way and entered the house; and laying his hands on him he said, \"Brother Saul, the Lord Jesus, who appeared to you on the road as you came, has sent me that you may receive your sight and be filled with the Holy Spirit.\"",
+    tb2: "Lalu pergilah Ananias ke situ dan masuk ke rumah itu. Ia menumpangkan tangannya ke atas Saulus, katanya: \"Saulus, saudaraku, Tuhan Yesus, yang telah menampakkan diri kepadamu di jalan yang engkau lalui, telah menyuruh aku kepadamu, supaya engkau dapat melihat lagi dan penuh dengan Roh Kudus.\""
   },
   "Acts 9:26-27": {
     ref: "Acts 9:26–27",
@@ -12620,6 +13334,20 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "And we declare to you glad tidings—that promise which was made to the fathers.",
     tb2: "Dan kami sekarang memberitakan kabar kesukaan kepada kamu, yaitu bahwa janji yang diberikan kepada nenek moyang kita,"
+  },
+  "Acts 13:32-37": {
+    ref: "Acts 13:32–37",
+    refTB2: "Kisah Para Rasul 13:32–37",
+    version: "NKJV",
+    text: "32 And we declare to you glad tidings—that promise which was made to the fathers.\n33 God has fulfilled this for us their children, in that He has raised up Jesus. As it is also written in the second Psalm: 'You are My Son, Today I have begotten You.'\n34 And that He raised Him from the dead, no more to return to corruption, He has spoken thus: 'I will give you the sure mercies of David.'\n35 Therefore He also says in another Psalm: 'You will not allow Your Holy One to see corruption.'\n36 For David, after he had served his own generation by the will of God, fell asleep, was buried with his fathers, and saw corruption;\n37 but He whom God raised up saw no corruption.",
+    tb2: "32 Dan kami sekarang memberitakan kabar kesukaan kepada kamu, yaitu bahwa janji yang diberikan kepada nenek moyang kita,\n33 telah digenapi Allah kepada kita, keturunan mereka, dengan membangkitkan Yesus, seperti yang tertulis dalam mazmur kedua: Engkaulah Anak-Ku! Aku telah menjadi Bapa-Mu pada hari ini.\n34 Allah telah membangkitkan Dia dari antara orang mati, dan Ia tidak akan kembali lagi kepada kebinasaan. Hal itu dinyatakan oleh-Nya dalam firman ini: Aku akan menggenapi kepadamu janji-janji yang kudus yang dapat dipercayai, yang telah Kuberikan kepada Daud.\n35 Sebab itu Ia mengatakan dalam mazmur yang lain: Engkau tidak akan membiarkan Orang Kudus-Mu melihat kebinasaan.\n36 Sebab Daud melakukan kehendak Allah pada zamannya, lalu ia mangkat dan dibaringkan di samping nenek moyangnya, dan ia memang diserahkan kepada kebinasaan.\n37 Tetapi Yesus, yang dibangkitkan Allah, tidak demikian."
+  },
+  "Acts 13:34": {
+    ref: "Acts 13:34",
+    refTB2: "Kisah Para Rasul 13:34",
+    version: "NKJV",
+    text: "And that He raised Him from the dead, no more to return to corruption, He has spoken thus: 'I will give you the sure mercies of David.'",
+    tb2: "Allah telah membangkitkan Dia dari antara orang mati, dan Ia tidak akan kembali lagi kepada kebinasaan. Hal itu dinyatakan oleh-Nya dalam firman ini: Aku akan menggenapi kepadamu janji-janji yang kudus yang dapat dipercayai, yang telah Kuberikan kepada Daud."
   },
   "Acts 13:46": {
     ref: "Acts 13:46",
@@ -12816,6 +13544,13 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "Take them and be purified with them, and pay their expenses so that they may shave their heads, and that all may know that those things of which they were informed concerning you are nothing, but that you yourself also walk orderly and keep the law.",
     tb2: "Bawalah mereka bersama-sama dengan engkau, lakukanlah pentahiran dirimu bersama-sama dengan mereka dan tanggunglah biaya mereka, sehingga mereka dapat mencukurkan rambutnya; maka semua orang akan tahu, bahwa segala kabar yang mereka dengar tentang engkau sama sekali tidak benar, melainkan bahwa engkau tetap memelihara hukum Taurat."
+  },
+  "Acts 22:10": {
+    ref: "Acts 22:10",
+    refTB2: "Kisah Para Rasul 22:10",
+    version: "NKJV",
+    text: "So I said, 'What shall I do, Lord?' And the Lord said to me, 'Arise and go into Damascus, and there you will be told all things which are appointed for you to do.'",
+    tb2: "Maka kataku: Tuhan, apakah yang harus kuperbuat? Kata Tuhan kepadaku: Bangkitlah dan pergilah ke Damsyik. Di sana akan diberitahukan kepadamu segala sesuatu yang ditugaskan kepadamu."
   },
   "Acts 23:6": {
     ref: "Acts 23:6",
@@ -14386,12 +15121,26 @@ window.BIBLE_VERSES_NKJV = {
     text: "But in accordance with your hardness and your impenitent heart you are treasuring up for yourself wrath in the day of wrath and revelation of the righteous judgment of God,",
     tb2: "Tetapi oleh kekerasan hatimu yang tidak mau bertobat, engkau menimbun murka atas dirimu sendiri pada hari waktu mana murka dan hukuman Allah yang adil akan dinyatakan."
   },
+  "Romans 2:6": {
+    ref: "Romans 2:6",
+    refTB2: "Roma 2:6",
+    version: "NKJV",
+    text: "who \"will render to each one according to his deeds\":",
+    tb2: "Ia akan membalas setiap orang menurut perbuatannya,"
+  },
   "Romans 2:7": {
     ref: "Romans 2:7",
     refTB2: "Roma 2:7",
     version: "NKJV",
     text: "eternal life to those who by patient continuance in doing good seek for glory, honor, and immortality;",
     tb2: "yaitu hidup kekal kepada mereka yang dengan tekun berbuat baik, mencari kemuliaan, kehormatan dan ketidakbinasaan,"
+  },
+  "Romans 2:9": {
+    ref: "Romans 2:9",
+    refTB2: "Roma 2:9",
+    version: "NKJV",
+    text: "tribulation and anguish, on every soul of man who does evil, of the Jew first and also of the Greek;",
+    tb2: "Penderitaan dan kesesakan akan menimpa setiap orang yang hidup yang berbuat jahat, pertama-tama orang Yahudi dan juga orang Yunani,"
   },
   "Romans 2:12": {
     ref: "Romans 2:12",
@@ -16151,12 +16900,26 @@ window.BIBLE_VERSES_NKJV = {
     text: "To the church of God which is at Corinth, to those who are sanctified in Christ Jesus, called to be saints, with all who in every place call on the name of Jesus Christ our Lord, both theirs and ours:",
     tb2: "kepada jemaat Allah di Korintus, yaitu mereka yang dikuduskan dalam Kristus Yesus dan yang dipanggil menjadi orang-orang kudus, dengan semua orang di segala tempat, yang berseru kepada nama Tuhan kita Yesus Kristus, yaitu Tuhan mereka dan Tuhan kita."
   },
+  "1 Corinthians 1:8-9": {
+    ref: "1 Corinthians 1:8–9",
+    refTB2: "1 Korintus 1:8–9",
+    version: "NKJV",
+    text: "8 who will also confirm you to the end, that you may be blameless in the day of our Lord Jesus Christ.\n9 God is faithful, by whom you were called into the fellowship of His Son, Jesus Christ our Lord.",
+    tb2: "8 Ia juga akan meneguhkan kamu sampai kepada kesudahannya, sehingga kamu tak bercacat pada hari Tuhan kita Yesus Kristus.\n9 Allah, yang memanggil kamu kepada persekutuan dengan Anak-Nya Yesus Kristus, Tuhan kita, adalah setia."
+  },
   "1 Corinthians 1:11-12": {
     ref: "1 Corinthians 1:11–12",
     refTB2: "1 Korintus 1:11–12",
     version: "NKJV",
     text: "11 For it has been declared to me concerning you, my brethren, by those of Chloe’s household, that there are contentions among you.\n12 Now I say this, that each of you says, “I am of Paul,” or “I am of Apollos,” or “I am of Cephas,” or “I am of Christ.”",
     tb2: "11 Sebab, saudara-saudaraku, aku telah diberitahukan oleh orang-orang dari keluarga Kloe tentang kamu, bahwa ada perselisihan di antara kamu.\n12 Yang aku maksudkan ialah, bahwa kamu masing-masing berkata: Aku dari golongan Paulus. Atau aku dari golongan Apolos. Atau aku dari golongan Kefas. Atau aku dari golongan Kristus."
+  },
+  "1 Corinthians 1:12": {
+    ref: "1 Corinthians 1:12",
+    refTB2: "1 Korintus 1:12",
+    version: "NKJV",
+    text: "Now I say this, that each of you says, “I am of Paul,” or “I am of Apollos,” or “I am of Cephas,” or “I am of Christ.”",
+    tb2: "Yang aku maksudkan ialah, bahwa kamu masing-masing berkata: Aku dari golongan Paulus. Atau aku dari golongan Apolos. Atau aku dari golongan Kefas. Atau aku dari golongan Kristus."
   },
   "1 Corinthians 1:24": {
     ref: "1 Corinthians 1:24",
@@ -16571,6 +17334,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "Therefore judge nothing before the time, until the Lord comes, who will both bring to light the hidden things of darkness and reveal the counsels of the hearts. Then each one's praise will come from God.",
     tb2: "Karena itu, janganlah menghakimi sebelum waktunya, yaitu sebelum Tuhan datang. Ia akan menerangi, juga apa yang tersembunyi dalam kegelapan, dan Ia akan memperlihatkan apa yang direncanakan di dalam hati. Maka tiap-tiap orang akan menerima pujian dari Allah."
   },
+  "1 Corinthians 4:8-14": {
+    ref: "1 Corinthians 4:8–14",
+    refTB2: "1 Korintus 4:8–14",
+    version: "NKJV",
+    text: "8 You are already full! You are already rich! You have reigned as kings without us—and indeed I could wish you did reign, that we also might reign with you!\n9 For I think that God has displayed us, the apostles, last, as men condemned to death; for we have been made a spectacle to the world, both to angels and to men.\n10 We are fools for Christ's sake, but you are wise in Christ! We are weak, but you are strong! You are distinguished, but we are dishonored!\n11 To the present hour we both hunger and thirst, and we are poorly clothed, and beaten, and homeless.\n12 And we labor, working with our own hands. Being reviled, we bless; being persecuted, we endure;\n13 being defamed, we entreat. We have been made as the filth of the world, the offscouring of all things until now.\n14 I do not write these things to shame you, but as my beloved children I warn you.",
+    tb2: "8 Kamu telah kenyang, kamu telah menjadi kaya, tanpa kami kamu telah menjadi raja. Ah, alangkah baiknya kalau benar demikian, sehingga kamipun turut menjadi raja dengan kamu.\n9 Sebab, menurut pendapatku, Allah memberikan kepada kami, para rasul, tempat yang paling rendah, sama seperti orang-orang yang telah dijatuhi hukuman mati, sebab kami telah menjadi tontonan bagi dunia, bagi malaikat-malaikat dan bagi manusia.\n10 Kami bodoh oleh karena Kristus, tetapi kamu arif dalam Kristus. Kami lemah, tetapi kamu kuat. Kamu mulia, tetapi kami hina.\n11 Sampai pada saat ini kami lapar, haus, telanjang, dipukul dan hidup mengembara,\n12 kami melakukan pekerjaan tangan yang berat. Kalau kami dimaki, kami memberkati; kalau kami dianiaya, kami sabar;\n13 kalau kami difitnah, kami tetap menjawab dengan ramah; kami telah menjadi sama dengan sampah dunia, sama dengan kotoran dari segala sesuatu, sampai pada saat ini.\n14 Hal ini kutuliskan bukan untuk memalukan kamu, tetapi untuk menegor kamu sebagai anak-anakku yang kukasihi."
+  },
   "1 Corinthians 4:13": {
     ref: "1 Corinthians 4:13",
     refTB2: "1 Korintus 4:13",
@@ -16627,6 +17397,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "deliver such a one to Satan for the destruction of the flesh, that his spirit may be saved in the day of the Lord Jesus.",
     tb2: "orang itu harus kita serahkan dalam nama Tuhan Yesus kepada Iblis, sehingga binasa tubuhnya, agar rohnya diselamatkan pada hari Tuhan."
   },
+  "1 Corinthians 5:6": {
+    ref: "1 Corinthians 5:6",
+    refTB2: "1 Korintus 5:6",
+    version: "NKJV",
+    text: "Your glorying is not good. Do you not know that a little leaven leavens the whole lump?",
+    tb2: "Kemegahanmu tidak baik. Tidak tahukah kamu, bahwa sedikit ragi mengkhamiri seluruh adonan?"
+  },
   "1 Corinthians 5:7-8": {
     ref: "1 Corinthians 5:7–8",
     refTB2: "1 Korintus 5:7–8",
@@ -16661,6 +17438,13 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "1 Dare any of you, having a matter against another, go to law before the unrighteous, and not before the saints?\n2 Do you not know that the saints will judge the world? And if the world will be judged by you, are you unworthy to judge the smallest matters?\n3 Do you not know that we shall judge angels? How much more, things that pertain to this life?\n4 If then you have judgments concerning things pertaining to this life, do you appoint those who are least esteemed by the church to judge?\n5 I say this to your shame. Is it so, that there is not a wise man among you, not even one, who will be able to judge between his brethren?\n6 But brother goes to law against brother, and that before unbelievers!\n7 Now therefore, it is already an utter failure for you that you go to law against one another. Why do you not rather accept wrong? Why do you not rather let yourselves be cheated?\n8 No, you yourselves do wrong and cheat, and you do these things to your brethren!\n9 Do you not know that the unrighteous will not inherit the kingdom of God? Do not be deceived. Neither fornicators, nor idolaters, nor adulterers, nor homosexuals, nor sodomites,\n10 nor thieves, nor covetous, nor drunkards, nor revilers, nor extortioners will inherit the kingdom of God.\n11 And such were some of you. But you were washed, but you were sanctified, but you were justified in the name of the Lord Jesus and by the Spirit of our God.\n12 All things are lawful for me, but all things are not helpful. All things are lawful for me, but I will not be brought under the power of any.\n13 Foods for the stomach and the stomach for foods, but God will destroy both it and them. Now the body is not for sexual immorality but for the Lord, and the Lord for the body.\n14 And God both raised up the Lord and will also raise us up by His power.\n15 Do you not know that your bodies are members of Christ? Shall I then take the members of Christ and make them members of a harlot? Certainly not!\n16 Or do you not know that he who is joined to a harlot is one body with her? For “the two,” He says, “shall become one flesh.”\n17 But he who is joined to the Lord is one spirit with Him.\n18 Flee sexual immorality. Every sin that a man does is outside the body, but he who commits sexual immorality sins against his own body.\n19 Or do you not know that your body is the temple of the Holy Spirit who is in you, whom you have from God, and you are not your own?\n20 For you were bought at a price; therefore glorify God in your body and in your spirit, which are God’s.",
     tb2: "1 Apakah ada seorang di antara kamu, yang jika berselisih dengan orang lain, berani mencari keadilan pada orang-orang yang tidak benar, dan bukan pada orang-orang kudus?\n2 Atau tidak tahukah kamu, bahwa orang-orang kudus akan menghakimi dunia? Dan jika penghakiman dunia berada dalam tangan kamu, tidakkah kamu sanggup untuk mengurus perkara-perkara yang tidak berarti?\n3 Tidak tahukah kamu, bahwa kita akan menghakimi malaikat-malaikat? Jadi apalagi perkara-perkara biasa dalam hidup kita sehari-hari.\n4 Sekalipun demikian, jika kamu harus mengurus perkara-perkara biasa, mengapa kamu menyerahkan urusan itu kepada mereka yang tidak berarti dalam jemaat?\n5 Hal ini kukatakan untuk memalukan kamu. Tidak adakah seorang di antara kamu yang berhikmat, yang dapat mengurus perkara-perkara dari saudara-saudaranya?\n6 Adakah saudara yang mencari keadilan terhadap saudaranya, dan justru pada orang-orang yang tidak percaya?\n7 Adanya saja perkara di antara kamu yang seorang terhadap yang lain telah merupakan kekalahan bagi kamu. Mengapa kamu tidak lebih suka menderita ketidakadilan? Mengapakah kamu tidak lebih suka dirugikan?\n8 Tetapi kamu sendiri melakukan ketidakadilan dan kamu sendiri mendatangkan kerugian, dan hal itu kamu buat terhadap saudara-saudaramu.\n9 Atau tidak tahukah kamu, bahwa orang-orang yang tidak adil tidak akan mendapat bagian dalam Kerajaan Allah? Janganlah sesat! Orang cabul, penyembah berhala, orang berzinah, banci, orang pemburit,\n10 pencuri, orang kikir, pemabuk, pemfitnah dan penipu tidak akan mendapat bagian dalam Kerajaan Allah.\n11 Dan beberapa orang di antara kamu demikianlah dahulu. Tetapi kamu telah memberi dirimu disucikan, kamu telah dikuduskan, kamu telah dibenarkan dalam nama Tuhan Yesus Kristus dan dalam Roh Allah kita.\n12 Segala sesuatu halal bagiku, tetapi bukan semuanya berguna. Segala sesuatu halal bagiku, tetapi aku tidak membiarkan diriku diperhamba oleh suatu apapun.\n13 Makanan adalah untuk perut dan perut untuk makanan: tetapi kedua-duanya akan dibinasakan Allah. Tetapi tubuh bukanlah untuk percabulan, melainkan untuk Tuhan, dan Tuhan untuk tubuh.\n14 Allah, yang membangkitkan Tuhan, akan membangkitkan kita juga oleh kuasa-Nya.\n15 Tidak tahukah kamu, bahwa tubuhmu adalah anggota Kristus? Akan kuambilkah anggota Kristus untuk menyerahkannya kepada percabulan? Sekali-kali tidak!\n16 Atau tidak tahukah kamu, bahwa siapa yang mengikatkan dirinya pada perempuan cabul, menjadi satu tubuh dengan dia? Sebab, demikianlah kata nas: \"Keduanya akan menjadi satu daging.\"\n17 Tetapi siapa yang mengikatkan dirinya pada Tuhan, menjadi satu roh dengan Dia.\n18 Jauhkanlah dirimu dari percabulan! Setiap dosa lain yang dilakukan manusia, terjadi di luar dirinya. Tetapi orang yang melakukan percabulan berdosa terhadap dirinya sendiri.\n19 Atau tidak tahukah kamu, bahwa tubuhmu adalah bait Roh Kudus yang diam di dalam kamu, Roh Kudus yang kamu peroleh dari Allah, --dan bahwa kamu bukan milik kamu sendiri?\n20 Sebab kamu telah dibeli dan harganya telah lunas dibayar: Karena itu muliakanlah Allah dengan tubuhmu!"
+  },
+  "1 Corinthians 6:2-3": {
+    ref: "1 Corinthians 6:2–3",
+    refTB2: "1 Korintus 6:2–3",
+    version: "NKJV",
+    text: "2 Do you not know that the saints will judge the world? And if the world will be judged by you, are you unworthy to judge the smallest matters?\n3 Do you not know that we shall judge angels? How much more, things that pertain to this life?",
+    tb2: "2 Atau tidak tahukah kamu, bahwa orang-orang kudus akan menghakimi dunia? Dan jika penghakiman dunia berada dalam tangan kamu, tidakkah kamu sanggup untuk mengurus perkara-perkara yang tidak berarti?\n3 Tidak tahukah kamu, bahwa kita akan menghakimi malaikat-malaikat? Jadi apalagi perkara-perkara biasa dalam hidup kita sehari-hari."
   },
   "1 Corinthians 6:7-8": {
     ref: "1 Corinthians 6:7–8",
@@ -16823,6 +17607,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "No temptation has overtaken you except such as is common to man; but God is faithful, who will not allow you to be tempted beyond what you are able, but with the temptation will also make the way of escape, that you may be able to bear it.",
     tb2: "Pencobaan-pencobaan yang kamu alami ialah pencobaan-pencobaan biasa, yang tidak melebihi kekuatan manusia. Sebab Allah setia dan karena itu Ia tidak akan membiarkan kamu dicobai melampaui kekuatanmu. Pada waktu kamu dicobai Ia akan memberikan kepadamu jalan ke luar, sehingga kamu dapat menanggungnya."
   },
+  "1 Corinthians 10:20": {
+    ref: "1 Corinthians 10:20",
+    refTB2: "1 Korintus 10:20",
+    version: "NKJV",
+    text: "Rather, that the things which the Gentiles sacrifice they sacrifice to demons and not to God, and I do not want you to have fellowship with demons.",
+    tb2: "Bukan! Apa yang kumaksudkan ialah, bahwa persembahan mereka adalah persembahan kepada roh-roh jahat, bukan kepada Allah. Dan aku tidak mau, bahwa kamu bersekutu dengan roh-roh jahat."
+  },
   "1 Corinthians 10:20-21": {
     ref: "1 Corinthians 10:20–21",
     refTB2: "1 Korintus 10:20–21",
@@ -16830,12 +17621,26 @@ window.BIBLE_VERSES_NKJV = {
     text: "20 Rather, that the things which the Gentiles sacrifice they sacrifice to demons and not to God, and I do not want you to have fellowship with demons.\n21 You cannot drink the cup of the Lord and the cup of demons; you cannot partake of the Lord's table and of the table of demons.",
     tb2: "20 Bukan! Apa yang kumaksudkan ialah, bahwa persembahan mereka adalah persembahan kepada roh-roh jahat, bukan kepada Allah. Dan aku tidak mau, bahwa kamu bersekutu dengan roh-roh jahat.\n21 Kamu tidak dapat minum dari cawan Tuhan dan juga dari cawan roh-roh jahat. Kamu tidak dapat mendapat bagian dalam perjamuan Tuhan dan juga dalam perjamuan roh-roh jahat."
   },
+  "1 Corinthians 11:10": {
+    ref: "1 Corinthians 11:10",
+    refTB2: "1 Korintus 11:10",
+    version: "NKJV",
+    text: "For this reason the woman ought to have a symbol of authority on her head, because of the angels.",
+    tb2: "Sebab itu, perempuan harus memakai tanda wibawa di kepalanya oleh karena para malaikat."
+  },
   "1 Corinthians 12": {
     ref: "1 Corinthians 12",
     refTB2: "1 Korintus 12",
     version: "NKJV",
     text: "1 Now concerning spiritual gifts, brethren, I do not want you to be ignorant:\n2 You know that you were Gentiles, carried away to these dumb idols, however you were led.\n3 Therefore I make known to you that no one speaking by the Spirit of God calls Jesus accursed, and no one can say that Jesus is Lord except by the Holy Spirit.\n4 There are diversities of gifts, but the same Spirit.\n5 There are differences of ministries, but the same Lord.\n6 And there are diversities of activities, but it is the same God who works all in all.\n7 But the manifestation of the Spirit is given to each one for the profit of all:\n8 for to one is given the word of wisdom through the Spirit, to another the word of knowledge through the same Spirit,\n9 to another faith by the same Spirit, to another gifts of healings by the same Spirit,\n10 to another the working of miracles, to another prophecy, to another discerning of spirits, to another different kinds of tongues, to another the interpretation of tongues.\n11 But one and the same Spirit works all these things, distributing to each one individually as He wills.\n12 For as the body is one and has many members, but all the members of that one body, being many, are one body, so also is Christ.\n13 For by one Spirit we were all baptized into one body— whether Jews or Greeks, whether slaves or free—and have all been made to drink into one Spirit.\n14 For in fact the body is not one member but many.\n15 If the foot should say, “Because I am not a hand, I am not of the body,” is it therefore not of the body?\n16 And if the ear should say, “Because I am not an eye, I am not of the body,” is it therefore not of the body?\n17 If the whole body were an eye, where would be the hearing? If the whole were hearing, where would be the smelling?\n18 But now God has set the members, each one of them, in the body just as He pleased.\n19 And if they were all one member, where would the body be?\n20 But now indeed there are many members, yet one body.\n21 And the eye cannot say to the hand, “I have no need of you”; nor again the head to the feet, “I have no need of you.”\n22 No, much rather, those members of the body which seem to be weaker are necessary.\n23 And those members of the body which we think to be less honorable, on these we bestow greater honor; and our unpresentable parts have greater modesty,\n24 but our presentable parts have no need. But God composed the body, having given greater honor to that part which lacks it,\n25 that there should be no schism in the body, but that the members should have the same care for one another.\n26 And if one member suffers, all the members suffer with it; or if one member is honored, all the members rejoice with it.\n27 Now you are the body of Christ, and members individually.\n28 And God has appointed these in the church: first apostles, second prophets, third teachers, after that miracles, then gifts of healings, helps, administrations, varieties of tongues.\n29 Are all apostles? Are all prophets? Are all teachers? Are all workers of miracles?\n30 Do all have gifts of healings? Do all speak with tongues? Do all interpret?\n31 But earnestly desire the best gifts. And yet I show you a more excellent way.",
     tb2: "1 Sekarang tentang karunia-karunia Roh. Aku mau, saudara-saudara, supaya kamu mengetahui kebenarannya.\n2 Kamu tahu, bahwa pada waktu kamu masih belum mengenal Allah, kamu tanpa berpikir ditarik kepada berhala-berhala yang bisu.\n3 Karena itu aku mau meyakinkan kamu, bahwa tidak ada seorang pun yang berkata-kata oleh Roh Allah, dapat berkata: “Terkutuklah Yesus!” dan tidak ada seorang pun, yang dapat mengaku: “Yesus adalah Tuhan”, selain oleh Roh Kudus.\n4 Ada rupa-rupa karunia, tetapi satu Roh.\n5 Dan ada rupa-rupa pelayanan, tetapi satu Tuhan.\n6 Dan ada berbagai-bagai perbuatan ajaib, tetapi Allah adalah satu yang mengerjakan semuanya dalam semua orang.\n7 Tetapi kepada tiap-tiap orang dikaruniakan penyataan Roh untuk kepentingan bersama.\n8 Sebab kepada yang seorang Roh memberikan karunia untuk berkata-kata dengan hikmat, dan kepada yang lain Roh yang sama memberikan karunia berkata-kata dengan pengetahuan.\n9 Kepada yang seorang Roh yang sama memberikan iman, dan kepada yang lain Ia memberikan karunia untuk menyembuhkan.\n10 Kepada yang seorang Roh memberikan kuasa untuk mengadakan mujizat, dan kepada yang lain Ia memberikan karunia untuk bernubuat, dan kepada yang lain lagi Ia memberikan karunia untuk membedakan bermacam-macam roh. Kepada yang seorang Ia memberikan karunia untuk berkata-kata dengan bahasa roh, dan kepada yang lain Ia memberikan karunia untuk menafsirkan bahasa roh itu.\n11 Tetapi semuanya ini dikerjakan oleh Roh yang satu dan yang sama, yang memberikan karunia kepada tiap-tiap orang secara khusus, seperti yang dikehendaki-Nya.\n12 Karena sama seperti tubuh itu satu dan anggota-anggotanya banyak, dan segala anggota itu, sekalipun banyak, merupakan satu tubuh, demikian pula Kristus.\n13 Sebab dalam satu Roh kita semua, baik orang Yahudi, maupun orang Yunani, baik budak, maupun orang merdeka, telah dibaptis menjadi satu tubuh dan kita semua diberi minum dari satu Roh.\n14 Karena tubuh juga tidak terdiri dari satu anggota, tetapi atas banyak anggota.\n15 Andaikata kaki berkata: “Karena aku bukan tangan, aku tidak termasuk tubuh”, jadi benarkah ia tidak termasuk tubuh?\n16 Dan andaikata telinga berkata: “Karena aku bukan mata, aku tidak termasuk tubuh”, jadi benarkah ia tidak termasuk tubuh?\n17 Andaikata tubuh seluruhnya adalah mata, di manakah pendengaran? Andaikata seluruhnya adalah telinga, di manakah penciuman?\n18 Tetapi Allah telah memberikan kepada anggota, masing-masing secara khusus, suatu tempat pada tubuh, seperti yang dikehendaki-Nya.\n19 Andaikata semuanya adalah satu anggota, di manakah tubuh?\n20 Memang ada banyak anggota, tetapi hanya satu tubuh.\n21 Jadi mata tidak dapat berkata kepada tangan: “Aku tidak membutuhkan engkau.” Dan kepala tidak dapat berkata kepada kaki: “Aku tidak membutuhkan engkau.”\n22 Malahan justru anggota-anggota tubuh yang nampaknya paling lemah, yang paling dibutuhkan.\n23 Dan kepada anggota-anggota tubuh yang menurut pemandangan kita kurang terhormat, kita berikan penghormatan khusus. Dan terhadap anggota-anggota kita yang tidak elok, kita berikan perhatian khusus.\n24 Hal itu tidak dibutuhkan oleh anggota-anggota kita yang elok. Allah telah menyusun tubuh kita begitu rupa, sehingga kepada anggota-anggota yang tidak mulia diberikan penghormatan khusus,\n25 supaya jangan terjadi perpecahan dalam tubuh, tetapi supaya anggota-anggota yang berbeda itu saling memperhatikan.\n26 Karena itu jika satu anggota menderita, semua anggota turut menderita; jika satu anggota dihormati, semua anggota turut bersukacita.\n27 Kamu semua adalah tubuh Kristus dan kamu masing-masing adalah anggotanya.\n28 Dan Allah telah menetapkan beberapa orang dalam Jemaat: pertama sebagai rasul, kedua sebagai nabi, ketiga sebagai pengajar. Selanjutnya mereka yang mendapat karunia untuk mengadakan mujizat, untuk menyembuhkan, untuk melayani, untuk memimpin, dan untuk berkata-kata dalam bahasa roh.\n29 Adakah mereka semua rasul, atau nabi, atau pengajar? Adakah mereka semua mendapat karunia untuk mengadakan mujizat,\n30 atau untuk menyembuhkan, atau untuk berkata-kata dalam bahasa roh, atau untuk menafsirkan bahasa roh?\n31 Jadi berusahalah untuk memperoleh karunia-karunia yang paling utama. Dan aku menunjukkan kepadamu jalan yang lebih utama lagi."
+  },
+  "1 Corinthians 12:5": {
+    ref: "1 Corinthians 12:5",
+    refTB2: "1 Korintus 12:5",
+    version: "NKJV",
+    text: "There are differences of ministries, but the same Lord.",
+    tb2: "Dan ada rupa-rupa pelayanan, tetapi satu Tuhan."
   },
   "1 Corinthians 12:7": {
     ref: "1 Corinthians 12:7",
@@ -16864,6 +17669,13 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "And if the ear should say, “Because I am not an eye, I am not of the body,” is it therefore not of the body?",
     tb2: "Dan andaikata telinga berkata: “Karena aku bukan mata, aku tidak termasuk tubuh”, jadi benarkah ia tidak termasuk tubuh?"
+  },
+  "1 Corinthians 12:25": {
+    ref: "1 Corinthians 12:25",
+    refTB2: "1 Korintus 12:25",
+    version: "NKJV",
+    text: "that there should be no schism in the body, but that the members should have the same care for one another.",
+    tb2: "supaya jangan terjadi perpecahan dalam tubuh, tetapi supaya anggota-anggota yang berbeda itu saling memperhatikan."
   },
   "1 Corinthians 12:26": {
     ref: "1 Corinthians 12:26",
@@ -16949,6 +17761,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "What is the conclusion then? I will pray with the spirit, and I will also pray with the understanding. I will sing with the spirit, and I will also sing with the understanding.",
     tb2: "Jadi, apakah yang harus kubuat? Aku akan berdoa dengan rohku, tetapi aku akan berdoa juga dengan akal budiku; aku akan menyanyi dan memuji dengan rohku, tetapi aku akan menyanyi dan memuji juga dengan akal budiku."
   },
+  "1 Corinthians 14:22": {
+    ref: "1 Corinthians 14:22",
+    refTB2: "1 Korintus 14:22",
+    version: "NKJV",
+    text: "Therefore tongues are for a sign, not to those who believe but to unbelievers; but prophesying is not for unbelievers but for those who believe.",
+    tb2: "Karena itu karunia bahasa roh adalah tanda, bukan untuk orang yang beriman, tetapi untuk orang yang tidak beriman; sedangkan karunia untuk bernubuat adalah tanda, bukan untuk orang yang tidak beriman, tetapi untuk orang yang beriman."
+  },
   "1 Corinthians 14:24": {
     ref: "1 Corinthians 14:24",
     refTB2: "1 Korintus 14:24",
@@ -16962,6 +17781,13 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "How is it then, brethren? Whenever you come together, each of you has a psalm, has a teaching, has a tongue, has a revelation, has an interpretation. Let all things be done for edification.",
     tb2: "Jadi bagaimana sekarang, saudara-saudara? Bilamana kamu berkumpul, hendaklah tiap-tiap orang mempersembahkan sesuatu: yang seorang mazmur, yang lain pengajaran, atau penyataan Allah, atau karunia bahasa roh, atau karunia untuk menafsirkan bahasa roh, tetapi semuanya itu harus dipergunakan untuk membangun."
+  },
+  "1 Corinthians 14:29": {
+    ref: "1 Corinthians 14:29",
+    refTB2: "1 Korintus 14:29",
+    version: "NKJV",
+    text: "Let two or three prophets speak, and let the others judge.",
+    tb2: "Tentang nabi-nabi—baiklah dua atau tiga orang di antaranya berkata-kata dan yang lain menanggapi apa yang mereka katakan."
   },
   "1 Corinthians 14:32": {
     ref: "1 Corinthians 14:32",
@@ -17040,6 +17866,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "And why do we stand in jeopardy every hour?",
     tb2: "Dan kami juga--mengapakah kami setiap saat berada dalam bahaya?"
   },
+  "1 Corinthians 15:32": {
+    ref: "1 Corinthians 15:32",
+    refTB2: "1 Korintus 15:32",
+    version: "NKJV",
+    text: "If, in the manner of men, I have fought with beasts at Ephesus, what advantage is it to me? If the dead do not rise, \"Let us eat and drink, for tomorrow we die!\"",
+    tb2: "Kalau hanya berdasarkan pertimbangan-pertimbangan manusiawi saja aku telah berjuang melawan binatang buas di Efesus, apakah gunanya hal itu bagiku? Jika orang mati tidak dibangkitkan, maka \"marilah kita makan dan minum, sebab besok kita mati\"."
+  },
   "1 Corinthians 15:36": {
     ref: "1 Corinthians 15:36",
     refTB2: "1 Korintus 15:36",
@@ -17110,6 +17943,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "1 Now concerning the collection for the saints, as I have given orders to the churches of Galatia, so you must do also:\n2 On the first day of the week let each one of you lay something aside, storing up as he may prosper, that there be no collections when I come.\n3 And when I come, whomever you approve by your letters I will send to bear your gift to Jerusalem.\n4 But if it is fitting that I go also, they will go with me.\n5 Now I will come to you when I pass through Macedonia (for I am passing through Macedonia).\n6 And it may be that I will remain, or even spend the winter with you, that you may send me on my journey, wherever I go.\n7 For I do not wish to see you now on the way; but I hope to stay a while with you, if the Lord permits.\n8 But I will tarry in Ephesus until Pentecost.\n9 For a great and effective door has opened to me, and there are many adversaries.\n10 And if Timothy comes, see that he may be with you without fear; for he does the work of the Lord, as I also do.\n11 Therefore let no one despise him. But send him on his journey in peace, that he may come to me; for I am waiting for him with the brethren.\n12 Now concerning our brother Apollos, I strongly urged him to come to you with the brethren, but he was quite unwilling to come at this time; however, he will come when he has a convenient time.\n13 Watch, stand fast in the faith, be brave, be strong.\n14 Let all that you do be done with love.\n15 I urge you, brethren—you know the household of Stephanas, that it is the firstfruits of Achaia, and that they have devoted themselves to the ministry of the saints—\n16 that you also submit to such, and to everyone who works and labors with us.\n17 I am glad about the coming of Stephanas, Fortunatus, and Achaicus, for what was lacking on your part they supplied.\n18 For they refreshed my spirit and yours. Therefore acknowledge such men.\n19 The churches of Asia greet you. Aquila and Priscilla greet you heartily in the Lord, with the church that is in their house.\n20 All the brethren greet you. Greet one another with a holy kiss.\n21 The salutation with my own hand—Paul’s.\n22 If anyone does not love the Lord Jesus Christ, let him be accursed. O Lord, come!\n23 The grace of our Lord Jesus Christ be with you.\n24 My love be with you all in Christ Jesus. Amen.",
     tb2: "1 Tentang pengumpulan uang bagi orang-orang kudus, hendaklah kamu berbuat sesuai dengan petunjuk-petunjuk yang kuberikan kepada Jemaat-jemaat di Galatia.\n2 Pada hari pertama dari tiap-tiap minggu hendaklah kamu masing-masing -- sesuai dengan apa yang kamu peroleh -- menyisihkan sesuatu dan menyimpannya di rumah, supaya jangan pengumpulan itu baru diadakan, kalau aku datang.\n3 Sesudah aku tiba, aku akan mengutus orang-orang, yang kamu anggap layak, dengan surat ke Yerusalem untuk menyampaikan pemberianmu.\n4 Kalau ternyata penting, bahwa aku juga pergi, maka mereka akan pergi bersama-sama dengan aku.\n5 Aku akan datang kepadamu, sesudah aku melintasi Makedonia, sebab aku akan melintasi Makedonia.\n6 Dan di Korintus mungkin aku akan tinggal beberapa lamanya dengan kamu atau mungkin aku akan tinggal selama musim dingin, sehingga kamu dapat menolong aku untuk melanjutkan perjalananku.\n7 Sebab sekarang aku tidak mau melihat kamu hanya sepintas lalu saja. Aku harap dapat tinggal agak lama dengan kamu, jika diperkenankan Tuhan.\n8 Tetapi aku akan tinggal di Efesus sampai hari raya Pentakosta,\n9 sebab di sini banyak kesempatan bagiku untuk mengerjakan pekerjaan yang besar dan penting, sekalipun ada banyak penentang.\n10 Jika Timotius datang kepadamu, usahakanlah supaya ia berada di tengah-tengah kamu tanpa takut, sebab ia mengerjakan pekerjaan Tuhan, sama seperti aku.\n11 Jadi, janganlah ada orang yang menganggapnya rendah! Tetapi tolonglah dia, supaya ia melanjutkan perjalanannya dengan selamat, agar ia datang kembali kepadaku, sebab aku di sini menunggu kedatangannya bersama-sama dengan saudara-saudara yang lain.\n12 Tentang saudara Apolos: telah berulang-ulang aku mendesaknya untuk bersama-sama dengan saudara-saudara lain mengunjungi kamu, tetapi ia sama sekali tidak mau datang sekarang. Kalau ada kesempatan baik nanti, ia akan datang.\n13 Berjaga-jagalah! Berdirilah dengan teguh dalam iman! Bersikaplah sebagai laki-laki! Dan tetap kuat!\n14 Lakukanlah segala pekerjaanmu dalam kasih!\n15 Ada suatu permintaan lagi kepadamu, saudara-saudara. Kamu tahu, bahwa Stefanus dan keluarganya adalah orang-orang yang pertama-tama bertobat di Akhaya, dan bahwa mereka telah mengabdikan diri kepada pelayanan orang-orang kudus.\n16 Karena itu taatilah orang-orang yang demikian dan setiap orang yang turut bekerja dan berjerih payah.\n17 Aku bergembira atas kedatangan Stefanus, Fortunatus dan Akhaikus, karena mereka melengkapi apa yang masih kurang padamu;\n18 karena mereka menyegarkan rohku dan roh kamu. Hargailah orang-orang yang demikian!\n19 Salam kepadamu dari Jemaat-jemaat di Asia Kecil. Akwila, Priskila dan Jemaat di rumah mereka menyampaikan berlimpah-limpah salam kepadamu.\n20 Salam kepadamu dari saudara-saudara semuanya. Sampaikanlah salam seorang kepada yang lain dengan cium kudus.\n21 Dengan tanganku sendiri aku menulis ini: Salam dari Paulus.\n22 Siapa yang tidak mengasihi Tuhan, terkutuklah ia. Maranata!\n23 Kasih karunia Tuhan Yesus menyertai kamu.\n24 Kasihku menyertai kamu sekalian dalam Kristus Yesus."
   },
+  "1 Corinthians 16:9": {
+    ref: "1 Corinthians 16:9",
+    refTB2: "1 Korintus 16:9",
+    version: "NKJV",
+    text: "For a great and effective door has opened to me, and there are many adversaries.",
+    tb2: "sebab di sini banyak kesempatan bagiku untuk mengerjakan pekerjaan yang besar dan penting, sekalipun ada banyak penentang."
+  },
   "1 Corinthians 16:19": {
     ref: "1 Corinthians 16:19",
     refTB2: "1 Korintus 16:19",
@@ -17124,6 +17964,13 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "1 Paul, an apostle of Jesus Christ by the will of God, and Timothy our brother, To the church of God which is at Corinth, with all the saints who are in all Achaia:\n2 Grace to you and peace from God our Father and the Lord Jesus Christ.\n3 Blessed be the God and Father of our Lord Jesus Christ, the Father of mercies and God of all comfort,\n4 who comforts us in all our tribulation, that we may be able to comfort those who are in any trouble, with the comfort with which we ourselves are comforted by God.\n5 For as the sufferings of Christ abound in us, so our consolation also abounds through Christ.\n6 Now if we are afflicted, it is for your consolation and salvation, which is effective for enduring the same sufferings which we also suffer. Or if we are comforted, it is for your consolation and salvation.\n7 And our hope for you is steadfast, because we know that as you are partakers of the sufferings, so also you will partake of the consolation.\n8 For we do not want you to be ignorant, brethren, of our trouble which came to us in Asia: that we were burdened beyond measure, above strength, so that we despaired even of life.\n9 Yes, we had the sentence of death in ourselves, that we should not trust in ourselves but in God who raises the dead,\n10 who delivered us from so great a death, and does deliver us; in whom we trust that He will still deliver us,\n11 you also helping together in prayer for us, that thanks may be given by many persons on our behalf for the gift granted to us through many.\n12 For our boasting is this: the testimony of our conscience that we conducted ourselves in the world in simplicity and godly sincerity, not with fleshly wisdom but by the grace of God, and more abundantly toward you.\n13 For we are not writing any other things to you than what you read or understand. Now I trust you will understand, even to the end\n14 (as also you have understood us in part), that we are your boast as you also are ours, in the day of the Lord Jesus.\n15 And in this confidence I intended to come to you before, that you might have a second benefit—\n16 to pass by way of you to Macedonia, to come again from Macedonia to you, and be helped by you on my way to Judea.\n17 Therefore, when I was planning this, did I do it lightly? Or the things I plan, do I plan according to the flesh, that with me there should be Yes, Yes, and No, No?\n18 But as God is faithful, our word to you was not Yes and No.\n19 For the Son of God, Jesus Christ, who was preached among you by us—by me, Silvanus, and Timothy—was not Yes and No, but in Him was Yes.\n20 For all the promises of God in Him are Yes, and in Him Amen, to the glory of God through us.\n21 Now He who establishes us with you in Christ and has anointed us is God,\n22 who also has sealed us and given us the Spirit in our hearts as a guarantee.\n23 Moreover I call God as witness against my soul, that to spare you I came no more to Corinth.\n24 Not that we have dominion over your faith, but are fellow workers for your joy; for by faith you stand.",
     tb2: "1 Dari Paulus, yang oleh kehendak Allah menjadi rasul Kristus Yesus, dan dari Timotius saudara kita, kepada jemaat Allah di Korintus dengan semua orang kudus di seluruh Akhaya.\n2 Kasih karunia dan damai sejahtera dari Allah, Bapa kita, dan dari Tuhan Yesus Kristus menyertai kamu.\n3 Terpujilah Allah, Bapa Tuhan kita Yesus Kristus, Bapa yang penuh belas kasihan dan Allah sumber segala penghiburan,\n4 yang menghibur kami dalam segala penderitaan kami, sehingga kami sanggup menghibur mereka, yang berada dalam bermacam-macam penderitaan dengan penghiburan yang kami terima sendiri dari Allah.\n5 Sebab sama seperti kami mendapat bagian berlimpah-limpah dalam kesengsaraan Kristus, demikian pula oleh Kristus kami menerima penghiburan berlimpah-limpah.\n6 Jika kami menderita, hal itu menjadi penghiburan dan keselamatan kamu; jika kami dihibur, maka hal itu adalah untuk penghiburan kamu, sehingga kamu beroleh kekuatan untuk dengan sabar menderita kesengsaraan yang sama seperti yang kami derita juga.\n7 Dan pengharapan kami akan kamu adalah teguh, karena kami tahu, bahwa sama seperti kamu turut mengambil bagian dalam kesengsaraan kami, kamu juga turut mengambil bagian dalam penghiburan kami.\n8 Sebab kami mau, saudara-saudara, supaya kamu tahu akan penderitaan yang kami alami di Asia Kecil. Beban yang ditanggungkan atas kami adalah begitu besar dan begitu berat, sehingga kami telah putus asa juga akan hidup kami.\n9 Bahkan kami merasa, seolah-olah kami telah dijatuhi hukuman mati. Tetapi hal itu terjadi, supaya kami jangan menaruh kepercayaan pada diri kami sendiri, tetapi hanya kepada Allah yang membangkitkan orang-orang mati.\n10 Dari kematian yang begitu ngeri Ia telah dan akan menyelamatkan kami: kepada-Nya kami menaruh pengharapan kami, bahwa Ia akan menyelamatkan kami lagi,\n11 karena kamu juga turut membantu mendoakan kami, supaya banyak orang mengucap syukur atas karunia yang kami peroleh berkat banyaknya doa mereka untuk kami.\n12 Inilah yang kami megahkan, yaitu bahwa suara hati kami memberi kesaksian kepada kami, bahwa hidup kami di dunia ini, khususnya dalam hubungan kami dengan kamu, dikuasai oleh ketulusan dan kemurnian dari Allah bukan oleh hikmat duniawi, tetapi oleh kekuatan kasih karunia Allah.\n13 Sebab kami hanya menuliskan kepada kamu apa yang dapat kamu baca dan pahami. Dan aku harap, mudah-mudahan kamu akan memahaminya sepenuhnya,\n14 seperti yang sebagian telah kamu pahami dari kami, yaitu bahwa pada hari Tuhan kita Yesus Kristus kamu akan bermegah atas kami seperti kami juga atas kamu.\n15 Dalam keyakinan inilah aku pertama-tama bermaksud mengunjungi kamu, supaya kamu boleh beroleh kasih karunia untuk kedua kalinya.\n16 Sesudah mengunjungi kamu aku bermaksud meneruskan perjalanan ke Makedonia, dan dari Makedonia kembali lagi kepada kamu, supaya kamu menolong aku dalam perjalananku ke Yudea.\n17 Jadi, apakah aku bertindak dengan tidak tetap dalam merencanakan hal ini? Atau adakah aku membuat rencanaku menurut keinginan sendiri, sehingga padaku serentak terdapat “ya” dan “tidak”?\n18 Demi Allah yang setia, janji kami kepada kamu bukanlah serentak “ya” dan “tidak”.\n19 Karena Yesus Kristus, Anak Allah, yang telah kami beritakan di tengah-tengah kamu, yaitu olehku dan oleh Silwanus dan Timotius, bukanlah “ya” dan “tidak”, tetapi sebaliknya di dalam Dia hanya ada “ya”.\n20 Sebab Kristus adalah “ya” bagi semua janji Allah. Itulah sebabnya oleh Dia kita mengatakan “Amin” untuk memuliakan Allah.\n21 Sebab Allah, yang telah meneguhkan kami bersama-sama dengan kamu di dalam Kristus, adalah Allah yang telah mengurapi kita,\n22 memeteraikan tanda milik-Nya atas kita dan yang memberikan Roh Kudus di dalam hati kita sebagai jaminan dari semua yang telah disediakan untuk kita.\n23 Tetapi aku memanggil Allah sebagai saksi -- Ia mengenal aku --, bahwa sebabnya aku tidak datang ke Korintus ialah untuk menyayangkan kamu.\n24 Bukan karena kami mau memerintahkan apa yang harus kamu percayai, karena kamu berdiri teguh dalam iman kamu. Sebaliknya, kami mau turut bekerja untuk sukacitamu."
+  },
+  "2 Corinthians 1:19-20": {
+    ref: "2 Corinthians 1:19–20",
+    refTB2: "2 Korintus 1:19–20",
+    version: "NKJV",
+    text: "19 For the Son of God, Jesus Christ, who was preached among you by us—by me, Silvanus, and Timothy—was not Yes and No, but in Him was Yes.\n20 For all the promises of God in Him are Yes, and in Him Amen, to the glory of God through us.",
+    tb2: "19 Karena Yesus Kristus, Anak Allah, yang telah kami beritakan di tengah-tengah kamu, yaitu olehku dan oleh Silwanus dan Timotius, bukanlah “ya” dan “tidak”, tetapi sebaliknya di dalam Dia hanya ada “ya”.\n20 Sebab Kristus adalah “ya” bagi semua janji Allah. Itulah sebabnya oleh Dia kita mengatakan “Amin” untuk memuliakan Allah."
   },
   "2 Corinthians 2": {
     ref: "2 Corinthians 2",
@@ -17146,12 +17993,26 @@ window.BIBLE_VERSES_NKJV = {
     text: "lest Satan should take advantage of us; for we are not ignorant of his devices.",
     tb2: "supaya Iblis jangan beroleh keuntungan atas kita, sebab kita tahu apa maksudnya."
   },
+  "2 Corinthians 2:12": {
+    ref: "2 Corinthians 2:12",
+    refTB2: "2 Korintus 2:12",
+    version: "NKJV",
+    text: "Furthermore, when I came to Troas to preach Christ's gospel, and a door was opened to me by the Lord,",
+    tb2: "Ketika aku tiba di Troas untuk memberitakan Injil Kristus, aku mendapati, bahwa Tuhan telah membukakan pintu untuk pelayananku."
+  },
   "2 Corinthians 3": {
     ref: "2 Corinthians 3",
     refTB2: "2 Korintus 3",
     version: "NKJV",
     text: "1 Do we begin again to commend ourselves? Or do we need, as some others, epistles of commendation to you or letters of commendation from you?\n2 You are our epistle written in our hearts, known and read by all men;\n3 clearly you are an epistle of Christ, ministered by us, written not with ink but by the Spirit of the living God, not on tablets of stone but on tablets of flesh, that is, of the heart.\n4 And we have such trust through Christ toward God.\n5 Not that we are sufficient of ourselves to think of anything as being from ourselves, but our sufficiency is from God,\n6 who also made us sufficient as ministers of the new covenant, not of the letter but of the Spirit; for the letter kills, but the Spirit gives life.\n7 But if the ministry of death, written and engraved on stones, was glorious, so that the children of Israel could not look steadily at the face of Moses because of the glory of his countenance, which glory was passing away,\n8 how will the ministry of the Spirit not be more glorious?\n9 For if the ministry of condemnation had glory, the ministry of righteousness exceeds much more in glory.\n10 For even what was made glorious had no glory in this respect, because of the glory that excels.\n11 For if what is passing away was glorious, what remains is much more glorious.\n12 Therefore, since we have such hope, we use great boldness of speech—\n13 unlike Moses, who put a veil over his face so that the children of Israel could not look steadily at the end of what was passing away.\n14 But their minds were blinded. For until this day the same veil remains unlifted in the reading of the Old Testament, because the veil is taken away in Christ.\n15 But even to this day, when Moses is read, a veil lies on their heart.\n16 Nevertheless when one turns to the Lord, the veil is taken away.\n17 Now the Lord is the Spirit; and where the Spirit of the Lord is, there is liberty.\n18 But we all, with unveiled face, beholding as in a mirror the glory of the Lord, are being transformed into the same image from glory to glory, just as by the Spirit of the Lord.",
     tb2: "1 Adakah kami mulai lagi memujikan diri kami? Atau perlukah kami seperti orang-orang lain menunjukkan surat pujian kepada kamu atau dari kamu?\n2 Kamu adalah surat pujian kami yang tertulis dalam hati kami dan yang dikenal dan yang dapat dibaca oleh semua orang.\n3 Karena telah ternyata, bahwa kamu adalah surat Kristus, yang ditulis oleh pelayanan kami, ditulis bukan dengan tinta, tetapi dengan Roh dari Allah yang hidup, bukan pada loh-loh batu, melainkan pada loh-loh daging, yaitu di dalam hati manusia.\n4 Demikianlah besarnya keyakinan kami kepada Allah oleh Kristus.\n5 Dengan diri kami sendiri kami tidak sanggup untuk memperhitungkan sesuatu seolah-olah pekerjaan kami sendiri; tidak, kesanggupan kami adalah pekerjaan Allah.\n6 Ialah yang membuat kami juga sanggup menjadi pelayan-pelayan dari suatu perjanjian baru, yang tidak terdiri dari hukum yang tertulis, tetapi dari Roh, sebab hukum yang tertulis mematikan, tetapi Roh menghidupkan.\n7 Pelayanan yang memimpin kepada kematian terukir dengan huruf pada loh-loh batu. Namun, sewaktu diberikan, kemuliaan Allah menyertainya. Sebab sekalipun pudar juga, cahaya muka Musa begitu cemerlang, sehingga mata orang-orang Israel tidak tahan menatapnya. Jika pelayanan itu datang dengan kemuliaan yang demikian\n8 betapa lebih besarnya lagi kemuliaan yang menyertai pelayanan Roh!\n9 Sebab, jika pelayanan yang memimpin kepada penghukuman itu mulia, betapa lebih mulianya lagi pelayanan yang memimpin kepada pembenaran.\n10 Sebenarnya apa yang dahulu dianggap mulia, jika dibandingkan dengan kemuliaan yang mengatasi segala sesuatu ini, sama sekali tidak mempunyai arti.\n11 Sebab, jika yang lenyap itu disertai kemuliaan, betapa lebih lagi yang tidak lenyap itu disertai kemuliaan.\n12 Karena kami mempunyai pengharapan yang demikian, maka kami bertindak dengan penuh keberanian,\n13 tidak seperti Musa, yang menyelubungi mukanya, supaya mata orang-orang Israel jangan melihat hilangnya cahaya yang sementara itu.\n14 Tetapi pikiran mereka telah menjadi tumpul, sebab sampai pada hari ini selubung itu masih tetap menyelubungi mereka, jika mereka membaca perjanjian lama itu tanpa disingkapkan, karena hanya Kristus saja yang dapat menyingkapkannya.\n15 Bahkan sampai pada hari ini, setiap kali mereka membaca kitab Musa, ada selubung yang menutupi hati mereka.\n16 Tetapi apabila hati seorang berbalik kepada Tuhan, maka selubung itu diambil dari padanya.\n17 Sebab Tuhan adalah Roh; dan di mana ada Roh Allah, di situ ada kemerdekaan.\n18 Kita semua mencerminkan kemuliaan Tuhan dengan muka yang tidak berselubung. Karena kemuliaan itu datangnya dari Tuhan yang adalah Roh, maka kita diubah menjadi serupa dengan gambar-Nya, dalam kemuliaan yang semakin besar."
+  },
+  "2 Corinthians 3:3": {
+    ref: "2 Corinthians 3:3",
+    refTB2: "2 Korintus 3:3",
+    version: "NKJV",
+    text: "clearly you are an epistle of Christ, ministered by us, written not with ink but by the Spirit of the living God, not on tablets of stone but on tablets of flesh, that is, of the heart.",
+    tb2: "Karena telah ternyata, bahwa kamu adalah surat Kristus, yang ditulis oleh pelayanan kami, ditulis bukan dengan tinta, tetapi dengan Roh dari Allah yang hidup, bukan pada loh-loh batu, melainkan pada loh-loh daging, yaitu di dalam hati manusia."
   },
   "2 Corinthians 3:6": {
     ref: "2 Corinthians 3:6",
@@ -17384,6 +18245,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "1 We then, as workers together with Him also plead with you not to receive the grace of God in vain.\n2 For He says: “In an acceptable time I have heard you, And in the day of salvation I have helped you.” Behold, now is the accepted time; behold, now is the day of salvation.\n3 We give no offense in anything, that our ministry may not be blamed.\n4 But in all things we commend ourselves as ministers of God: in much patience, in tribulations, in needs, in distresses,\n5 in stripes, in imprisonments, in tumults, in labors, in sleeplessness, in fastings;\n6 by purity, by knowledge, by longsuffering, by kindness, by the Holy Spirit, by sincere love,\n7 by the word of truth, by the power of God, by the armor of righteousness on the right hand and on the left,\n8 by honor and dishonor, by evil report and good report; as deceivers, and yet true;\n9 as unknown, and yet well known; as dying, and behold we live; as chastened, and yet not killed;\n10 as sorrowful, yet always rejoicing; as poor, yet making many rich; as having nothing, and yet possessing all things.\n11 O Corinthians! We have spoken openly to you, our heart is wide open.\n12 You are not restricted by us, but you are restricted by your own affections.\n13 Now in return for the same (I speak as to children), you also be open.\n14 Do not be unequally yoked together with unbelievers. For what fellowship has righteousness with lawlessness? And what communion has light with darkness?\n15 And what accord has Christ with Belial? Or what part has a believer with an unbeliever?\n16 And what agreement has the temple of God with idols? For you are the temple of the living God. As God has said: “I will dwell in them And walk among them. I will be their God, And they shall be My people.”\n17 Therefore “Come out from among them And be separate, says the Lord. Do not touch what is unclean, And I will receive you.”\n18 “I will be a Father to you, And you shall be My sons and daughters, Says the LORD Almighty.”",
     tb2: "1 Sebagai teman-teman sekerja, kami menasihatkan kamu, supaya kamu jangan membuat menjadi sia-sia kasih karunia Allah, yang telah kamu terima.\n2 Sebab Allah berfirman: “Pada waktu Aku berkenan, Aku akan mendengarkan engkau, dan pada hari Aku menyelamatkan, Aku akan menolong engkau.” Sesungguhnya, waktu ini adalah waktu perkenanan itu; sesungguhnya, hari ini adalah hari penyelamatan itu.\n3 Dalam hal apa pun kami tidak memberi sebab orang tersandung, supaya pelayanan kami jangan sampai dicela.\n4 Sebaliknya, dalam segala hal kami menunjukkan, bahwa kami adalah pelayan Allah, yaitu: dalam menahan dengan penuh kesabaran dalam penderitaan, kesesakan dan kesukaran,\n5 dalam menanggung dera, dalam penjara dan kerusuhan, dalam berjerih payah, dalam berjaga-jaga dan berpuasa;\n6 dalam kemurnian hati, pengetahuan, kesabaran dan kemurahan hati; dalam Roh Kudus dan kasih yang tidak munafik;\n7 dalam pemberitaan kebenaran dan kekuasaan Allah; dengan menggunakan senjata-senjata keadilan untuk menyerang ataupun untuk membela,\n8 ketika dihormati dan ketika dihina; ketika diumpat atau ketika dipuji; ketika dianggap sebagai penipu, namun dipercayai,\n9 sebagai orang yang tidak dikenal, namun terkenal; sebagai orang yang nyaris mati, dan sungguh kami hidup; sebagai orang yang dihajar, namun tidak mati;\n10 sebagai orang berdukacita, namun senantiasa bersukacita; sebagai orang miskin, namun memperkaya banyak orang; sebagai orang tak bermilik, sekalipun kami memiliki segala sesuatu.\n11 Hai orang Korintus! Kami telah berbicara terus terang kepada kamu, hati kami terbuka lebar-lebar bagi kamu.\n12 Dan bagi kamu ada tempat yang luas dalam hati kami, tetapi bagi kami hanya tersedia tempat yang sempit dalam hati kamu.\n13 Maka sekarang, supaya adil -- aku berbicara seperti kepada anak-anakku --: Bukalah hati kamu selebar-lebarnya!\n14 Janganlah kamu merupakan pasangan yang tidak seimbang dengan orang-orang yang tak percaya. Sebab persamaan apakah terdapat antara kebenaran dan kedurhakaan? Atau bagaimanakah terang dapat bersatu dengan gelap?\n15 Persamaan apakah yang terdapat antara Kristus dan Belial? Apakah bagian bersama orang-orang percaya dengan orang-orang tak percaya?\n16 Apakah hubungan bait Allah dengan berhala? Karena kita adalah bait dari Allah yang hidup menurut firman Allah ini: “Aku akan diam bersama-sama dengan mereka dan hidup di tengah-tengah mereka, dan Aku akan menjadi Allah mereka, dan mereka akan menjadi umat-Ku.\n17 Sebab itu: Keluarlah kamu dari antara mereka, dan pisahkanlah dirimu dari mereka, firman Tuhan, dan janganlah menjamah apa yang najis, maka Aku akan menerima kamu.\n18 Dan Aku akan menjadi Bapamu, dan kamu akan menjadi anak-anak-Ku laki-laki dan anak-anak-Ku perempuan demikianlah firman Tuhan, Yang Mahakuasa.”"
   },
+  "2 Corinthians 6:8": {
+    ref: "2 Corinthians 6:8",
+    refTB2: "2 Korintus 6:8",
+    version: "NKJV",
+    text: "by honor and dishonor, by evil report and good report; as deceivers, and yet true;",
+    tb2: "ketika dihormati dan ketika dihina; ketika diumpat atau ketika dipuji; ketika dianggap sebagai penipu, namun dipercayai,"
+  },
   "2 Corinthians 6:17": {
     ref: "2 Corinthians 6:17",
     refTB2: "2 Korintus 6:17",
@@ -17397,6 +18265,13 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "Therefore, having these promises, beloved, let us cleanse ourselves from all filthiness of the flesh and spirit, perfecting holiness in the fear of God.",
     tb2: "Saudara-saudaraku yang kekasih, karena kita sekarang memiliki janji-janji itu, marilah kita menyucikan diri kita dari semua pencemaran jasmani dan rohani, dan dengan demikian menyempurnakan kekudusan kita dalam takut akan Allah."
+  },
+  "2 Corinthians 8:9": {
+    ref: "2 Corinthians 8:9",
+    refTB2: "2 Korintus 8:9",
+    version: "NKJV",
+    text: "For you know the grace of our Lord Jesus Christ, that though He was rich, yet for your sakes He became poor, that you through His poverty might become rich.",
+    tb2: "Karena kamu telah mengenal kasih karunia Tuhan kita Yesus Kristus, bahwa Ia, yang oleh karena kamu menjadi miskin, sekalipun Ia kaya, supaya kamu menjadi kaya oleh karena kemiskinan-Nya."
   },
   "2 Corinthians 8:14-15": {
     ref: "2 Corinthians 8:14–15",
@@ -17509,6 +18384,13 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "1 It is doubtless not profitable for me to boast. I will come to visions and revelations of the Lord:\n2 I know a man in Christ who fourteen years ago—whether in the body I do not know, or whether out of the body I do not know, God knows—such a one was caught up to the third heaven.\n3 And I know such a man—whether in the body or out of the body I do not know, God knows—\n4 how he was caught up into Paradise and heard inexpressible words, which it is not lawful for a man to utter.\n5 Of such a one I will boast; yet of myself I will not boast, except in my infirmities.\n6 For though I might desire to boast, I will not be a fool; for I will speak the truth. But I refrain, lest anyone should think of me above what he sees me to be or hears from me.\n7 And lest I should be exalted above measure by the abundance of the revelations, a thorn in the flesh was given to me, a messenger of Satan to buffet me, lest I be exalted above measure.\n8 Concerning this thing I pleaded with the Lord three times that it might depart from me.\n9 And He said to me, \"My grace is sufficient for you, for My strength is made perfect in weakness.\" Therefore most gladly I will rather boast in my infirmities, that the power of Christ may rest upon me.\n10 Therefore I take pleasure in infirmities, in reproaches, in needs, in persecutions, in distresses, for Christ’s sake. For when I am weak, then I am strong.\n11 I have become a fool in boasting; you have compelled me. For I ought to have been commended by you; for in nothing was I behind the most eminent apostles, though I am nothing.\n12 Truly the signs of an apostle were accomplished among you with all perseverance, in signs and wonders and mighty deeds.\n13 For what is it in which you were inferior to other churches, except that I myself was not burdensome to you? Forgive me this wrong!\n14 Now for the third time I am ready to come to you. And I will not be burdensome to you; for I do not seek yours, but you. For the children ought not to lay up for the parents, but the parents for the children.\n15 And I will very gladly spend and be spent for your souls; though the more abundantly I love you, the less I am loved.\n16 But be that as it may, I did not burden you. Nevertheless, being crafty, I caught you by cunning!\n17 Did I take advantage of you by any of those whom I sent to you?\n18 I urged Titus, and sent our brother with him. Did Titus take advantage of you? Did we not walk in the same spirit? Did we not walk in the same steps?\n19 Again, do you think that we excuse ourselves to you? We speak before God in Christ. But we do all things, beloved, for your edification.\n20 For I fear lest, when I come, I shall not find you such as I wish, and that I shall be found by you such as you do not wish; lest there be contentions, jealousies, outbursts of wrath, selfish ambitions, backbitings, whisperings, conceits, tumults;\n21 lest, when I come again, my God will humble me among you, and I shall mourn for many who have sinned before and have not repented of the uncleanness, fornication, and lewdness which they have practiced.",
     tb2: "1 Aku harus bermegah, sekalipun memang hal itu tidak ada faedahnya, namun demikian aku hendak memberitakan penglihatan-penglihatan dan penyataan-penyataan yang kuterima dari Tuhan.\n2 Aku tahu tentang seorang Kristen; empat belas tahun yang lampau--entah di dalam tubuh, aku tidak tahu, entah di luar tubuh, aku tidak tahu, Allah yang mengetahuinya--orang itu tiba-tiba diangkat ke tingkat yang ketiga dari sorga.\n3 Aku juga tahu tentang orang itu, --entah di dalam tubuh entah di luar tubuh, aku tidak tahu, Allah yang mengetahuinya--\n4 ia tiba-tiba diangkat ke Firdaus dan ia mendengar kata-kata yang tak terkatakan, yang tidak boleh diucapkan manusia.\n5 Atas orang itu aku hendak bermegah, tetapi atas diriku sendiri aku tidak akan bermegah, selain atas kelemahan-kelemahanku.\n6 Sebab sekiranya aku hendak bermegah juga, aku bukan orang bodoh lagi, karena aku mengatakan kebenaran. Tetapi aku menahan diriku, supaya jangan ada orang yang menghitungkan kepadaku lebih dari pada yang mereka lihat padaku atau yang mereka dengar dari padaku.\n7 Dan supaya aku jangan meninggikan diri karena penyataan-penyataan yang luar biasa itu, maka aku diberi suatu duri di dalam dagingku, yaitu seorang utusan Iblis untuk menggocoh aku, supaya aku jangan meninggikan diri.\n8 Tentang hal itu aku sudah tiga kali berseru kepada Tuhan, supaya utusan Iblis itu mundur dari padaku.\n9 Tetapi jawab Tuhan kepadaku, \"Cukuplah kasih karunia-Ku bagimu, sebab justru dalam kelemahanlah kuasa-Ku menjadi sempurna.\" Sebab itu terlebih suka aku bermegah atas kelemahanku, supaya kuasa Kristus turun menaungi aku.\n10 Karena itu aku senang dan rela di dalam kelemahan, di dalam siksaan, di dalam kesukaran, di dalam penganiayaan dan kesesakan oleh karena Kristus. Sebab jika aku lemah, maka aku kuat.\n11 Sungguh aku telah menjadi bodoh; tetapi kamu yang memaksa aku. Sebenarnya aku harus kamu puji. Karena meskipun aku tidak berarti sedikitpun, namun aku tidak kalah terhadap rasul-rasul yang luar biasa itu.\n12 Segala sesuatu yang membuktikan, bahwa aku adalah seorang rasul, telah dilakukan di tengah-tengah kamu dengan segala kesabaran oleh tanda-tanda, mujizat-mujizat dan kuasa-kuasa.\n13 Sebab dalam hal apakah kamu dikebelakangkan dengan jemaat-jemaat lain, selain dari pada dalam hal ini, yaitu bahwa aku sendiri tidak menjadi suatu beban bagi kamu? Maafkanlah ketidakadilan ini!\n14 Sesungguhnya sekarang sudah untuk ketiga kalinya aku siap untuk mengunjungi kamu dan aku tidak akan merupakan suatu beban bagi kamu. Sebab bukan hartamu yang kucari, melainkan kamu sendiri. Karena bukan anak-anak yang harus mengumpulkan harta untuk orang tuanya, melainkan orang tualah untuk anak-anaknya.\n15 Karena itu aku suka mengorbankan milikku, bahkan mengorbankan diriku untuk kamu. Jadi jika aku sangat mengasihi kamu, masakan aku semakin kurang dikasihi?\n16 Baiklah, aku sendiri tidak merupakan suatu beban bagi kamu, tetapi--kamu katakan--dalam kelicikanku aku telah menjerat kamu dengan tipu daya.\n17 Apakah aku mencari untung dari pada kamu dengan perantaraan salah seorang yang kuutus kepada kamu?\n18 Aku telah meminta Titus untuk pergi kepada kamu dan bersama-sama dengan dia aku mengutus saudara kita itu. Adakah Titus mencari untung dari pada kamu? Bukankah kami hidup dalam roh yang sama dan bukankah kami mengikuti jejak yang sama?\n19 Sudah lama kamu menyangka, bahwa kami hanya hendak membela diri kami di hadapan kamu. Tetapi, saudara-saudaraku yang kekasih, kami berkata-kata di hadapan Allah dalam Kristus, dan semua itu kami lakukan untuk membangun kamu.\n20 Sebab aku kuatir, bahwa apabila aku datang aku mendapati kamu tidak seperti yang kukehendaki, dan kamu mendapati aku tidak seperti yang kamu kehendaki. Aku kuatir akan adanya perselisihan, iri hati, amarah, kepentingan diri sendiri, fitnah, bisik-bisikan, keangkuhan, dan kerusuhan.\n21 Aku kuatir, bahwa apabila aku datang lagi, Allahku akan merendahkan aku di hadapan kamu, dan bahwa aku akan berdukacita terhadap banyak orang yang di masa yang lampau berbuat dosa dan belum lagi bertobat dari kecemaran, percabulan dan ketidaksopanan yang mereka lakukan."
+  },
+  "2 Corinthians 12:2": {
+    ref: "2 Corinthians 12:2",
+    refTB2: "2 Korintus 12:2",
+    version: "NKJV",
+    text: "I know a man in Christ who fourteen years ago—whether in the body I do not know, or whether out of the body I do not know, God knows—such a one was caught up to the third heaven.",
+    tb2: "Aku tahu tentang seorang Kristen; empat belas tahun yang lampau--entah di dalam tubuh, aku tidak tahu, entah di luar tubuh, aku tidak tahu, Allah yang mengetahuinya--orang itu tiba-tiba diangkat ke tingkat yang ketiga dari sorga."
   },
   "2 Corinthians 12:7": {
     ref: "2 Corinthians 12:7",
@@ -17931,6 +18813,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "1 Stand fast therefore in the liberty by which Christ has made us free, and do not be entangled again with a yoke of bondage.\n2 Indeed I, Paul, say to you that if you become circumcised, Christ will profit you nothing.\n3 And I testify again to every man who becomes circumcised that he is a debtor to keep the whole law.\n4 You have become estranged from Christ, you who attempt to be justified by law; you have fallen from grace.",
     tb2: "1 Supaya kita sungguh-sungguh merdeka, Kristus telah memerdekakan kita. Karena itu berdirilah teguh dan jangan mau lagi dikenakan kuk perhambaan.\n2 Sesungguhnya, aku, Paulus, berkata kepadamu: jikalau kamu menyunatkan dirimu, Kristus sama sekali tidak akan berguna bagimu.\n3 Sekali lagi aku katakan kepada setiap orang yang menyunatkan dirinya, bahwa ia wajib melakukan seluruh hukum Taurat.\n4 Kamu lepas dari Kristus, jikalau kamu mengharapkan kebenaran oleh hukum Taurat; kamu hidup di luar kasih karunia."
   },
+  "Galatians 5:10": {
+    ref: "Galatians 5:10",
+    refTB2: "Galatia 5:10",
+    version: "NKJV",
+    text: "I have confidence in you, in the Lord, that you will have no other mind; but he who troubles you shall bear his judgment, whoever he is.",
+    tb2: "Dalam Tuhan aku yakin tentang kamu, bahwa kamu tidak mempunyai pendirian lain dari pada pendirian ini. Tetapi barangsiapa yang mengacaukan kamu, ia akan menanggung hukumannya, siapa pun juga dia."
+  },
   "Galatians 5:16-17": {
     ref: "Galatians 5:16–17",
     refTB2: "Galatia 5:16–17",
@@ -17958,6 +18847,13 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "Brethren, if a man is overtaken in any trespass, you who are spiritual restore such a one in a spirit of gentleness, considering yourself lest you also be tempted.",
     tb2: "Saudara-saudara, kalaupun seorang kedapatan melakukan suatu pelanggaran, maka kamu yang rohani, harus memimpin orang itu ke jalan yang benar dalam roh lemah lembut, sambil menjaga dirimu sendiri, supaya kamu juga jangan kena pencobaan."
+  },
+  "Galatians 6:7-8": {
+    ref: "Galatians 6:7–8",
+    refTB2: "Galatia 6:7–8",
+    version: "NKJV",
+    text: "7 Do not be deceived, God is not mocked; for whatever a man sows, that he will also reap.\n8 For he who sows to his flesh will of the flesh reap corruption, but he who sows to the Spirit will of the Spirit reap everlasting life.",
+    tb2: "7 Jangan sesat! Allah tidak membiarkan diri-Nya dipermainkan. Karena apa yang ditabur orang, itu juga yang akan dituainya.\n8 Sebab barangsiapa menabur dalam dagingnya, ia akan menuai kebinasaan dari dagingnya, tetapi barangsiapa menabur dalam Roh, ia akan menuai hidup yang kekal dari Roh itu."
   },
   "Galatians 6:9": {
     ref: "Galatians 6:9",
@@ -18177,6 +19073,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "Therefore I also, after I heard of your faith in the Lord Jesus and your love for all the saints,",
     tb2: "Karena itu, setelah aku mendengar tentang imanmu dalam Tuhan Yesus dan tentang kasihmu terhadap semua orang kudus,"
   },
+  "Ephesians 1:17": {
+    ref: "Ephesians 1:17",
+    refTB2: "Efesus 1:17",
+    version: "NKJV",
+    text: "that the God of our Lord Jesus Christ, the Father of glory, may give to you the spirit of wisdom and revelation in the knowledge of Him,",
+    tb2: "dan meminta kepada Allah Tuhan kita Yesus Kristus, yaitu Bapa yang mulia itu, supaya Ia memberikan kepadamu Roh hikmat dan wahyu untuk mengenal Dia dengan benar."
+  },
   "Ephesians 1:18": {
     ref: "Ephesians 1:18",
     refTB2: "Efesus 1:18",
@@ -18338,6 +19241,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "to Him be glory in the church by Christ Jesus to all generations, forever and ever. Amen.",
     tb2: "bagi Dialah kemuliaan di dalam jemaat dan di dalam Kristus Yesus turun-temurun sampai selama-lamanya. Amin."
   },
+  "Ephesians 4": {
+    ref: "Ephesians 4",
+    refTB2: "Efesus 4",
+    version: "NKJV",
+    text: "1 I, therefore, the prisoner of the Lord, beseech you to walk worthy of the calling with which you were called,\n2 with all lowliness and gentleness, with longsuffering, bearing with one another in love,\n3 endeavoring to keep the unity of the Spirit in the bond of peace.\n4 There is one body and one Spirit, just as you were called in one hope of your calling;\n5 one Lord, one faith, one baptism;\n6 one God and Father of all, who is above all, and through all, and in you all.\n7 But to each one of us grace was given according to the measure of Christ's gift.\n8 Therefore He says: \"When He ascended on high, He led captivity captive, And gave gifts to men.\"\n9 (Now this, \"He ascended\"—what does it mean but that He also first descended into the lower parts of the earth?\n10 He who descended is also the One who ascended far above all the heavens, that He might fill all things.\n11 And He Himself gave some to be apostles, some prophets, some evangelists, and some pastors and teachers,\n12 for the equipping of the saints for the work of ministry, for the edifying of the body of Christ,\n13 till we all come to the unity of the faith and of the knowledge of the Son of God, to a perfect man, to the measure of the stature of the fullness of Christ;\n14 that we should no longer be children, tossed to and fro and carried about with every wind of doctrine, by the trickery of men, in the cunning craftiness of deceitful plotting,\n15 but, speaking the truth in love, may grow up in all things into Him who is the head—Christ—\n16 from whom the whole body, joined and knit together by what every joint supplies, according to the effective working by which every part does its share, causes growth of the body for the edifying of itself in love.\n17 This I say, therefore, and testify in the Lord, that you should no longer walk as the rest of the Gentiles walk, in the futility of their mind,\n18 having their understanding darkened, being alienated from the life of God, because of the ignorance that is in them, because of the blindness of their heart;\n19 who, being past feeling, have given themselves over to lewdness, to work all uncleanness with greediness.\n20 But you have not so learned Christ,\n21 if indeed you have heard Him and have been taught by Him, as the truth is in Jesus:\n22 that you put off, concerning your former conduct, the old man which grows corrupt according to the deceitful lusts,\n23 and be renewed in the spirit of your mind,\n24 and that you put on the new man which was created according to God, in true righteousness and holiness.\n25 Therefore, putting away lying, \"Let each one of you speak truth with his neighbor,\" for we are members of one another.\n26 \"Be angry, and do not sin\": do not let the sun go down on your wrath,\n27 nor give place to the devil.\n28 Let him who stole steal no longer, but rather let him labor, working with his hands what is good, that he may have something to give him who has need.\n29 Let no corrupt word proceed out of your mouth, but what is good for necessary edification, that it may impart grace to the hearers.\n30 And do not grieve the Holy Spirit of God, by whom you were sealed for the day of redemption.\n31 Let all bitterness, wrath, anger, clamor, and evil speaking be put away from you, with all malice.\n32 And be kind to one another, tenderhearted, forgiving one another, even as God in Christ forgave you.",
+    tb2: "1 Sebab itu aku menasihatkan kamu, aku, orang yang dipenjarakan karena Tuhan, supaya hidupmu sebagai orang-orang yang telah dipanggil berpadanan dengan panggilan itu.\n2 Hendaklah kamu selalu rendah hati, lemah lembut, dan sabar. Tunjukkanlah kasihmu dalam hal saling membantu.\n3 Dan berusahalah memelihara kesatuan Roh oleh ikatan damai sejahtera:\n4 satu tubuh, dan satu Roh, sebagaimana kamu telah dipanggil kepada satu pengharapan yang terkandung dalam panggilanmu,\n5 satu Tuhan, satu iman, satu baptisan,\n6 satu Allah dan Bapa dari semua, Allah yang di atas semua dan oleh semua dan di dalam semua.\n7 Tetapi kepada kita masing-masing telah dianugerahkan kasih karunia menurut ukuran pemberian Kristus.\n8 Itulah sebabnya kata nas: \"Tatkala Ia naik ke tempat tinggi, Ia membawa tawanan-tawanan; Ia memberikan pemberian-pemberian kepada manusia.\"\n9 Bukankah \"Ia telah naik\" berarti, bahwa Ia juga telah turun ke bagian bumi yang paling bawah?\n10 Ia yang telah turun, Ia juga yang telah naik jauh lebih tinggi dari pada semua langit, untuk memenuhkan segala sesuatu.\n11 Dan Ialah yang memberikan baik rasul-rasul maupun nabi-nabi, baik pemberita-pemberita Injil maupun gembala-gembala dan pengajar-pengajar,\n12 untuk memperlengkapi orang-orang kudus bagi pekerjaan pelayanan, bagi pembangunan tubuh Kristus,\n13 sampai kita semua telah mencapai kesatuan iman dan pengetahuan yang benar tentang Anak Allah, kedewasaan penuh, dan tingkat pertumbuhan yang sesuai dengan kepenuhan Kristus,\n14 sehingga kita bukan lagi anak-anak, yang diombang-ambingkan oleh rupa-rupa angin pengajaran, oleh permainan palsu manusia dalam kelicikan mereka yang menyesatkan,\n15 Sebaliknya, dengan teguh berpegang kepada kebenaran di dalam kasih, kita bertumbuh di dalam segala hal ke arah Dia, Kristus, yang adalah Kepala.\n16 Dari pada-Nyalah seluruh tubuh, --yang rapi tersusun dan diikat menjadi satu oleh pelayanan semua bagiannya, sesuai dengan kadar pekerjaan tiap-tiap anggota--menerima pertumbuhannya dan membangun dirinya dalam kasih.\n17 Sebab itu kukatakan dan kutegaskan ini kepadamu di dalam Tuhan: Jangan hidup lagi sama seperti orang-orang yang tidak mengenal Allah dengan pikirannya yang sia-sia\n18 dan pengertiannya yang gelap, jauh dari hidup persekutuan dengan Allah, karena kebodohan yang ada di dalam mereka dan karena kedegilan hati mereka.\n19 Perasaan mereka telah tumpul, sehingga mereka menyerahkan diri kepada hawa nafsu dan mengerjakan dengan serakah segala macam kecemaran.\n20 Tetapi kamu bukan demikian. Kamu telah belajar mengenal Kristus.\n21 Karena kamu telah mendengar tentang Dia dan menerima pengajaran di dalam Dia menurut kebenaran yang nyata dalam Yesus,\n22 yaitu bahwa kamu, berhubung dengan kehidupan kamu yang dahulu, harus menanggalkan manusia lama, yang menemui kebinasaannya oleh nafsunya yang menyesatkan,\n23 supaya kamu dibaharui di dalam roh dan pikiranmu,\n24 dan mengenakan manusia baru, yang telah diciptakan menurut kehendak Allah di dalam kebenaran dan kekudusan yang sesungguhnya.\n25 Karena itu buanglah dusta dan berkatalah benar seorang kepada yang lain, karena kita adalah sesama anggota.\n26 Apabila kamu menjadi marah, janganlah kamu berbuat dosa: janganlah matahari terbenam, sebelum padam amarahmu\n27 dan janganlah beri kesempatan kepada Iblis.\n28 Orang yang mencuri, janganlah ia mencuri lagi, tetapi baiklah ia bekerja keras dan melakukan pekerjaan yang baik dengan tangannya sendiri, supaya ia dapat membagikan sesuatu kepada orang yang berkekurangan.\n29 Janganlah ada perkataan kotor keluar dari mulutmu, tetapi pakailah perkataan yang baik untuk membangun, di mana perlu, supaya mereka yang mendengarnya, beroleh kasih karunia.\n30 Dan janganlah kamu mendukakan Roh Kudus Allah, yang telah memeteraikan kamu menjelang hari penyelamatan.\n31 Segala kepahitan, kegeraman, kemarahan, pertikaian dan fitnah hendaklah dibuang dari antara kamu, demikian pula segala kejahatan.\n32 Tetapi hendaklah kamu ramah seorang terhadap yang lain, penuh kasih mesra dan saling mengampuni, sebagaimana Allah di dalam Kristus telah mengampuni kamu."
+  },
   "Ephesians 4:4": {
     ref: "Ephesians 4:4",
     refTB2: "Efesus 4:4",
@@ -18450,6 +19360,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "that He might sanctify and cleanse her with the washing of water by the word,",
     tb2: "untuk menguduskannya, sesudah Ia menyucikannya dengan memandikannya dengan air dan firman,"
   },
+  "Ephesians 5:29": {
+    ref: "Ephesians 5:29",
+    refTB2: "Efesus 5:29",
+    version: "NKJV",
+    text: "For no one ever hated his own flesh, but nourishes and cherishes it, just as the Lord does the church.",
+    tb2: "Sebab tidak pernah orang membenci tubuhnya sendiri, tetapi ia mengasuhnya dan merawatinya, sama seperti Kristus terhadap jemaat,"
+  },
   "Ephesians 5:31": {
     ref: "Ephesians 5:31",
     refTB2: "Efesus 5:31",
@@ -18556,6 +19473,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "1 Therefore if there is any consolation in Christ, if any comfort of love, if any fellowship of the Spirit, if any affection and mercy,\n2 fulfill my joy by being like-minded, having the same love, being of one accord, of one mind.\n3 Let nothing be done through selfish ambition or conceit, but in lowliness of mind let each esteem others better than himself.\n4 Let each of you look out not only for his own interests, but also for the interests of others.\n5 Let this mind be in you which was also in Christ Jesus,\n6 who, being in the form of God, did not consider it robbery to be equal with God,\n7 but made Himself of no reputation, taking the form of a bondservant, and coming in the likeness of men.\n8 And being found in appearance as a man, He humbled Himself and became obedient to the point of death, even the death of the cross.\n9 Therefore God also has highly exalted Him and given Him the name which is above every name,\n10 that at the name of Jesus every knee should bow, of those in heaven, and of those on earth, and of those under the earth,\n11 and that every tongue should confess that Jesus Christ is Lord, to the glory of God the Father.\n12 Therefore, my beloved, as you have always obeyed, not as in my presence only, but now much more in my absence, work out your own salvation with fear and trembling;\n13 for it is God who works in you both to will and to do for His good pleasure.\n14 Do all things without complaining and disputing,\n15 that you may become blameless and harmless, children of God without fault in the midst of a crooked and perverse generation, among whom you shine as lights in the world,\n16 holding fast the word of life, so that I may rejoice in the day of Christ that I have not run in vain or labored in vain.\n17 Yes, and if I am being poured out as a drink offering on the sacrifice and service of your faith, I am glad and rejoice with you all.\n18 For the same reason you also be glad and rejoice with me.\n19 But I trust in the Lord Jesus to send Timothy to you shortly, that I also may be encouraged when I know your state.\n20 For I have no one like-minded, who will sincerely care for your state.\n21 For all seek their own, not the things which are of Christ Jesus.\n22 But you know his proven character, that as a son with his father he served with me in the gospel.\n23 Therefore I hope to send him at once, as soon as I see how it goes with me.\n24 But I trust in the Lord that I myself shall also come shortly.\n25 Yet I considered it necessary to send to you Epaphroditus, my brother, fellow worker, and fellow soldier, but your messenger and the one who ministered to my need;\n26 since he was longing for you all, and was distressed because you had heard that he was sick.\n27 For indeed he was sick almost unto death; but God had mercy on him, and not only on him but on me also, lest I should have sorrow upon sorrow.\n28 Therefore I sent him the more eagerly, that when you see him again you may rejoice, and I may be less sorrowful.\n29 Receive him therefore in the Lord with all gladness, and hold such men in esteem;\n30 because for the work of Christ he came close to death, not regarding his life, to supply what was lacking in your service toward me.",
     tb2: "1 Jadi karena dalam Kristus ada nasihat, ada penghiburan kasih, ada persekutuan Roh, ada kasih mesra dan belas kasihan,\n2 karena itu sempurnakanlah sukacitaku dengan ini: hendaklah kamu sehati sepikir, dalam satu kasih, satu jiwa, satu tujuan,\n3 dengan tidak mencari kepentingan sendiri atau puji-pujian yang sia-sia. Sebaliknya hendaklah dengan rendah hati yang seorang menganggap yang lain lebih utama dari pada dirinya sendiri;\n4 dan janganlah tiap-tiap orang hanya memperhatikan kepentingannya sendiri, tetapi kepentingan orang lain juga.\n5 Hendaklah kamu dalam hidupmu bersama, menaruh pikiran dan perasaan yang terdapat juga dalam Kristus Yesus,\n6 yang walaupun dalam rupa Allah, tidak menganggap kesetaraan dengan Allah itu sebagai milik yang harus dipertahankan,\n7 melainkan telah mengosongkan diri-Nya sendiri, dan mengambil rupa seorang hamba, dan menjadi sama dengan manusia.\n8 Dalam keadaan sebagai manusia, Ia telah merendahkan diri-Nya dan taat sampai mati, bahkan sampai mati di kayu salib.\n9 Itulah sebabnya Allah sangat meninggikan Dia dan mengaruniakan kepada-Nya nama di atas segala nama,\n10 supaya dalam nama Yesus bertekuk lutut segala yang ada di langit dan yang ada di atas bumi dan yang ada di bawah bumi,\n11 dan segala lidah mengaku: “Yesus Kristus adalah Tuhan,” bagi kemuliaan Allah, Bapa!\n12 Hai saudara-saudaraku yang kekasih, kamu senantiasa taat; karena itu tetaplah kerjakan keselamatanmu dengan takut dan gentar, bukan saja seperti waktu aku masih hadir, tetapi terlebih pula sekarang waktu aku tidak hadir,\n13 karena Allahlah yang mengerjakan di dalam kamu baik kemauan maupun pekerjaan menurut kerelaan-Nya.\n14 Lakukanlah segala sesuatu dengan tidak bersungut-sungut dan berbantah-bantahan,\n15 supaya kamu tiada beraib dan tiada bernoda, sebagai anak-anak Allah yang tidak bercela di tengah-tengah angkatan yang bengkok hatinya dan yang sesat ini, sehingga kamu bercahaya di antara mereka seperti bintang-bintang di dunia,\n16 sambil berpegang pada firman kehidupan, agar aku dapat bermegah pada hari Kristus, bahwa aku tidak percuma berlomba dan tidak percuma bersusah-susah.\n17 Tetapi sekalipun darahku dicurahkan pada korban dan ibadah imanmu, aku bersukacita dan aku bersukacita dengan kamu sekalian.\n18 Dan kamu juga harus bersukacita demikian dan bersukacitalah dengan aku.\n19 Tetapi dalam Tuhan Yesus kuharap segera mengirimkan Timotius kepadamu, supaya tenang juga hatiku oleh kabar tentang hal ihwalmu.\n20 Karena tak ada seorang padaku, yang sehati dan sepikir dengan dia dan yang begitu bersungguh-sungguh memperhatikan kepentinganmu;\n21 sebab semuanya mencari kepentingannya sendiri, bukan kepentingan Kristus Yesus.\n22 Kamu tahu bahwa kesetiaannya telah teruji dan bahwa ia telah menolong aku dalam pelayanan Injil sama seperti seorang anak menolong bapanya.\n23 Dialah yang kuharap untuk kukirimkan dengan segera, sesudah jelas bagiku bagaimana jadinya dengan aku.\n24 Tetapi dalam Tuhan aku percaya, bahwa aku sendiri pun akan segera datang.\n25 Sementara itu kuanggap perlu mengirimkan Epafroditus kepadamu, yaitu saudaraku dan teman sekerja serta teman seperjuanganku, yang kamu utus untuk melayani aku dalam keperluanku.\n26 Karena ia sangat rindu kepada kamu sekalian dan susah juga hatinya, sebab kamu mendengar bahwa ia sakit.\n27 Memang benar ia sakit dan hampir mati, tetapi Allah menaruh belas kasihan kepadanya, dan bukan hanya kepadanya saja, tetapi kepadaku juga, supaya dukacitaku jangan bertambah-tambah.\n28 Itulah sebabnya aku lebih cepat mengirimkan dia, supaya bila kamu melihat dia, kamu dapat bersukacita pula dan berkurang dukacitaku.\n29 Jadi sambutlah dia dalam Tuhan dengan segala sukacita dan hormatilah orang-orang seperti dia.\n30 Sebab oleh karena pekerjaan Kristus ia nyaris mati dan ia mempertaruhkan jiwanya untuk memenuhi apa yang masih kurang dalam pelayananmu kepadaku."
   },
+  "Philippians 2:5": {
+    ref: "Philippians 2:5",
+    refTB2: "Filipi 2:5",
+    version: "NKJV",
+    text: "Let this mind be in you which was also in Christ Jesus,",
+    tb2: "Hendaklah kamu dalam hidupmu bersama, menaruh pikiran dan perasaan yang terdapat juga dalam Kristus Yesus,"
+  },
   "Philippians 2:8": {
     ref: "Philippians 2:8",
     refTB2: "Filipi 2:8",
@@ -18569,6 +19493,13 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "9 Therefore God also has highly exalted Him and given Him the name which is above every name,\n10 that at the name of Jesus every knee should bow, of those in heaven, and of those on earth, and of those under the earth,",
     tb2: "9 Itulah sebabnya Allah sangat meninggikan Dia dan mengaruniakan kepada-Nya nama di atas segala nama,\n10 supaya dalam nama Yesus bertekuk lutut segala yang ada di langit dan yang ada di atas bumi dan yang ada di bawah bumi,"
+  },
+  "Philippians 2:10": {
+    ref: "Philippians 2:10",
+    refTB2: "Filipi 2:10",
+    version: "NKJV",
+    text: "that at the name of Jesus every knee should bow, of those in heaven, and of those on earth, and of those under the earth,",
+    tb2: "supaya dalam nama Yesus bertekuk lutut segala yang ada di langit dan yang ada di atas bumi dan yang ada di bawah bumi,"
   },
   "Philippians 2:13": {
     ref: "Philippians 2:13",
@@ -18766,6 +19697,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "Finally, brethren, whatever things are true, whatever things are noble, whatever things are just, whatever things are pure, whatever things are lovely, whatever things are of good report, if there is any virtue and if there is anything praiseworthy—meditate on these things.",
     tb2: "Jadi akhirnya, saudara-saudara, semua yang benar, semua yang mulia, semua yang adil, semua yang suci, semua yang manis, semua yang sedap didengar, semua yang disebut kebajikan dan patut dipuji, pikirkanlah semuanya itu."
   },
+  "Philippians 4:13": {
+    ref: "Philippians 4:13",
+    refTB2: "Filipi 4:13",
+    version: "NKJV",
+    text: "I can do all things through Christ who strengthens me.",
+    tb2: "Segala perkara dapat kutanggung di dalam Dia yang memberi kekuatan kepadaku."
+  },
   // --- Colossians ---
   "Colossians 1:5": {
     ref: "Colossians 1:5",
@@ -18801,6 +19739,13 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "For by Him all things were created that are in heaven and that are on earth, visible and invisible, whether thrones or dominions or principalities or powers. All things were created through Him and for Him. And He is before all things, and in Him all things consist.",
     tb2: "karena di dalam Dialah telah diciptakan segala sesuatu, yang ada di surga dan yang ada di bumi, yang kelihatan dan yang tidak kelihatan, baik singgasana, maupun kerajaan, baik pemerintah, maupun penguasa; segala sesuatu diciptakan oleh Dia dan untuk Dia. Ia ada terlebih dahulu dari segala sesuatu dan segala sesuatu menyatu di dalam Dia."
+  },
+  "Colossians 1:16-18": {
+    ref: "Colossians 1:16–18",
+    refTB2: "Kolose 1:16–18",
+    version: "NKJV",
+    text: "16 For by Him all things were created that are in heaven and that are on earth, visible and invisible, whether thrones or dominions or principalities or powers. All things were created through Him and for Him.\n17 And He is before all things, and in Him all things consist.\n18 And He is the head of the body, the church, who is the beginning, the firstborn from the dead, that in all things He may have the preeminence.",
+    tb2: "16 karena di dalam Dialah telah diciptakan segala sesuatu, yang ada di sorga dan yang ada di bumi, yang kelihatan dan yang tidak kelihatan, baik singgasana, maupun kerajaan, baik pemerintah, maupun penguasa; segala sesuatu diciptakan oleh Dia dan untuk Dia.\n17 Ia ada terlebih dahulu dari segala sesuatu dan segala sesuatu ada di dalam Dia.\n18 Ialah kepala tubuh, yaitu jemaat. Ialah yang sulung, yang pertama bangkit dari antara orang mati, sehingga Ia yang lebih utama dalam segala sesuatu."
   },
   "Colossians 1:18": {
     ref: "Colossians 1:18",
@@ -18857,6 +19802,13 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "As you therefore have received Christ Jesus the Lord, so walk in Him,",
     tb2: "Kamu telah menerima Kristus Yesus, Tuhan kita. Karena itu hendaklah hidupmu tetap di dalam Dia."
+  },
+  "Colossians 2:8": {
+    ref: "Colossians 2:8",
+    refTB2: "Kolose 2:8",
+    version: "NKJV",
+    text: "Beware lest anyone cheat you through philosophy and empty deceit, according to the tradition of men, according to the basic principles of the world, and not according to Christ.",
+    tb2: "Hati-hatilah, supaya jangan ada yang menawan kamu dengan filsafatnya yang kosong dan palsu menurut ajaran turun-temurun dan roh-roh dunia, tetapi tidak menurut Kristus."
   },
   "Colossians 2:9": {
     ref: "Colossians 2:9",
@@ -18977,6 +19929,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "Continue earnestly in prayer, being vigilant in it with thanksgiving;",
     tb2: "Bertekunlah dalam doa dan dalam pada itu berjaga-jagalah sambil mengucap syukur."
   },
+  "Colossians 4:3": {
+    ref: "Colossians 4:3",
+    refTB2: "Kolose 4:3",
+    version: "NKJV",
+    text: "meanwhile praying also for us, that God would open to us a door for the word, to speak the mystery of Christ, for which I am also in chains,",
+    tb2: "Berdoalah juga untuk kami, supaya Allah membuka pintu untuk pemberitaan kami, sehingga kami dapat berbicara tentang rahasia Kristus, yang karenanya aku dipenjarakan."
+  },
   "Colossians 4:6": {
     ref: "Colossians 4:6",
     refTB2: "Kolose 4:6",
@@ -18991,6 +19950,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "Epaphras, who is one of you, a bondservant of Christ, greets you, always laboring fervently for you in prayers, that you may stand perfect and complete in all the will of God.",
     tb2: "Salam dari Epafras kepada kamu; ia seorang dari antaramu, hamba Kristus Yesus, yang selalu bergumul dalam doanya untuk kamu, supaya kamu berdiri teguh, sebagai orang-orang yang dewasa dan yang berkeyakinan penuh dengan segala hal yang dikehendaki Allah."
   },
+  "Colossians 4:16": {
+    ref: "Colossians 4:16",
+    refTB2: "Kolose 4:16",
+    version: "NKJV",
+    text: "Now when this epistle is read among you, see that it is read also in the church of the Laodiceans, and that you likewise read the epistle from Laodicea.",
+    tb2: "Dan bilamana surat ini telah dibacakan di antara kamu, usahakanlah, supaya dibacakan juga di jemaat Laodikia dan supaya surat yang untuk Laodikia dibacakan juga kepadamu."
+  },
   // --- 1 Thessalonians ---
   "1 Thessalonians 1:3": {
     ref: "1 Thessalonians 1:3",
@@ -18998,6 +19964,13 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "remembering without ceasing your work of faith, labor of love, and patience of hope in our Lord Jesus Christ in the sight of our God and Father,",
     tb2: "Sebab kami selalu mengingat pekerjaan imanmu, usaha kasihmu dan ketekunan pengharapanmu kepada Tuhan kita Yesus Kristus di hadapan Allah dan Bapa kita."
+  },
+  "1 Thessalonians 1:10": {
+    ref: "1 Thessalonians 1:10",
+    refTB2: "1 Tesalonika 1:10",
+    version: "NKJV",
+    text: "and to wait for His Son from heaven, whom He raised from the dead, even Jesus who delivers us from the wrath to come.",
+    tb2: "dan untuk menantikan kedatangan Anak-Nya dari sorga, yang telah dibangkitkan-Nya dari antara orang mati, yaitu Yesus, yang menyelamatkan kita dari murka yang akan datang."
   },
   "1 Thessalonians 2:12": {
     ref: "1 Thessalonians 2:12",
@@ -19083,6 +20056,48 @@ window.BIBLE_VERSES_NKJV = {
     text: "Then we who are alive and remain shall be caught up together with them in the clouds to meet the Lord in the air. And thus we shall always be with the Lord.",
     tb2: "Sesudah itu, kita yang hidup, yang masih tinggal, akan diangkat bersama-sama dengan mereka dalam awan menyongsong Tuhan di angkasa. Demikianlah kita akan selama-lamanya bersama-sama dengan Tuhan."
   },
+  "1 Thessalonians 4:18": {
+    ref: "1 Thessalonians 4:18",
+    refTB2: "1 Tesalonika 4:18",
+    version: "NKJV",
+    text: "Therefore comfort one another with these words.",
+    tb2: "Karena itu hiburkanlah seorang akan yang lain dengan perkataan-perkataan ini."
+  },
+  "1 Thessalonians 5": {
+    ref: "1 Thessalonians 5",
+    refTB2: "1 Tesalonika 5",
+    version: "NKJV",
+    text: "1 But concerning the times and the seasons, brethren, you have no need that I should write to you.\n2 For you yourselves know perfectly that the day of the Lord so comes as a thief in the night.\n3 For when they say, \"Peace and safety!\" then sudden destruction comes upon them, as labor pains upon a pregnant woman. And they shall not escape.\n4 But you, brethren, are not in darkness, so that this Day should overtake you as a thief.\n5 You are all sons of light and sons of the day. We are not of the night nor of darkness.\n6 Therefore let us not sleep, as others do, but let us watch and be sober.\n7 For those who sleep, sleep at night, and those who get drunk are drunk at night.\n8 But let us who are of the day be sober, putting on the breastplate of faith and love, and as a helmet the hope of salvation.\n9 For God did not appoint us to wrath, but to obtain salvation through our Lord Jesus Christ,\n10 who died for us, that whether we wake or sleep, we should live together with Him.\n11 Therefore comfort each other and edify one another, just as you also are doing.\n12 And we urge you, brethren, to recognize those who labor among you, and are over you in the Lord and admonish you,\n13 and to esteem them very highly in love for their work's sake. Be at peace among yourselves.\n14 Now we exhort you, brethren, warn those who are unruly, comfort the fainthearted, uphold the weak, be patient with all.\n15 See that no one renders evil for evil to anyone, but always pursue what is good both for yourselves and for all.\n16 Rejoice always,\n17 pray without ceasing,\n18 in everything give thanks; for this is the will of God in Christ Jesus for you.\n19 Do not quench the Spirit.\n20 Do not despise prophecies.\n21 Test all things; hold fast what is good.\n22 Abstain from every form of evil.\n23 Now may the God of peace Himself sanctify you completely; and may your whole spirit, soul, and body be preserved blameless at the coming of our Lord Jesus Christ.\n24 He who calls you is faithful, who also will do it.\n25 Brethren, pray for us.\n26 Greet all the brethren with a holy kiss.\n27 I charge you by the Lord that this epistle be read to all the holy brethren.\n28 The grace of our Lord Jesus Christ be with you. Amen.",
+    tb2: "1 Tetapi tentang zaman dan masa, saudara-saudara, tidak perlu dituliskan kepadamu,\n2 karena kamu sendiri tahu benar-benar, bahwa hari Tuhan datang seperti pencuri pada malam.\n3 Apabila mereka mengatakan: Semuanya damai dan aman--maka tiba-tiba mereka ditimpa oleh kebinasaan, seperti seorang perempuan yang hamil ditimpa oleh sakit bersalin--mereka pasti tidak akan luput.\n4 Tetapi kamu, saudara-saudara, kamu tidak hidup di dalam kegelapan, sehingga hari itu tiba-tiba mendatangi kamu seperti pencuri,\n5 karena kamu semua adalah anak-anak terang dan anak-anak siang. Kita bukanlah orang-orang malam atau orang-orang kegelapan.\n6 Sebab itu baiklah jangan kita tidur seperti orang-orang lain, tetapi berjaga-jaga dan sadar.\n7 Sebab mereka yang tidur, tidur waktu malam dan mereka yang mabuk, mabuk waktu malam.\n8 Tetapi kita, yang adalah orang-orang siang, baiklah kita sadar, berbajuzirahkan iman dan kasih, dan berketopongkan pengharapan keselamatan.\n9 Karena Allah tidak menetapkan kita untuk ditimpa murka, tetapi untuk beroleh keselamatan oleh Yesus Kristus, Tuhan kita,\n10 yang sudah mati untuk kita, supaya entah kita berjaga-jaga, entah kita tidur, kita hidup bersama-sama dengan Dia.\n11 Karena itu nasihatilah seorang akan yang lain dan saling membangunlah kamu seperti yang memang kamu lakukan.\n12 Kami minta kepadamu, saudara-saudara, supaya kamu menghormati mereka yang bekerja keras di antara kamu, yang memimpin kamu dalam Tuhan dan yang menegor kamu;\n13 dan supaya kamu sungguh-sungguh menjunjung mereka dalam kasih karena pekerjaan mereka. Hiduplah selalu dalam damai seorang dengan yang lain.\n14 Kami juga menasihati kamu, saudara-saudara, tegorlah mereka yang hidup dengan tidak tertib, hiburlah mereka yang tawar hati, belalah mereka yang lemah, sabarlah terhadap semua orang.\n15 Perhatikanlah, supaya jangan ada orang yang membalas jahat dengan jahat, tetapi usahakanlah senantiasa yang baik, terhadap kamu masing-masing dan terhadap semua orang.\n16 Bersukacitalah senantiasa.\n17 Tetaplah berdoa.\n18 Mengucap syukurlah dalam segala hal, sebab itulah yang dikehendaki Allah di dalam Kristus Yesus bagi kamu.\n19 Janganlah padamkan Roh,\n20 dan janganlah anggap rendah nubuat-nubuat.\n21 Ujilah segala sesuatu dan peganglah yang baik.\n22 Jauhkanlah dirimu dari segala jenis kejahatan.\n23 Semoga Allah damai sejahtera menguduskan kamu seluruhnya dan semoga roh, jiwa dan tubuhmu terpelihara sempurna dengan tak bercacat pada kedatangan Yesus Kristus, Tuhan kita.\n24 Ia yang memanggil kamu adalah setia, Ia juga akan menggenapinya.\n25 Saudara-saudara, doakanlah kami.\n26 Sampaikanlah salam kami kepada semua saudara dengan cium yang kudus.\n27 Demi nama Tuhan aku minta dengan sangat kepadamu, supaya surat ini dibacakan kepada semua saudara.\n28 Kasih karunia Tuhan kita Yesus Kristus menyertai kamu!"
+  },
+  "1 Thessalonians 5:2": {
+    ref: "1 Thessalonians 5:2",
+    refTB2: "1 Tesalonika 5:2",
+    version: "NKJV",
+    text: "For you yourselves know perfectly that the day of the Lord so comes as a thief in the night.",
+    tb2: "karena kamu sendiri tahu benar-benar, bahwa hari Tuhan datang seperti pencuri pada malam."
+  },
+  "1 Thessalonians 5:2-3": {
+    ref: "1 Thessalonians 5:2–3",
+    refTB2: "1 Tesalonika 5:2–3",
+    version: "NKJV",
+    text: "2 For you yourselves know perfectly that the day of the Lord so comes as a thief in the night.\n3 For when they say, \"Peace and safety!\" then sudden destruction comes upon them, as labor pains upon a pregnant woman. And they shall not escape.",
+    tb2: "2 karena kamu sendiri tahu benar-benar, bahwa hari Tuhan datang seperti pencuri pada malam.\n3 Apabila mereka mengatakan: Semuanya damai dan aman--maka tiba-tiba mereka ditimpa oleh kebinasaan, seperti seorang perempuan yang hamil ditimpa oleh sakit bersalin--mereka pasti tidak akan luput."
+  },
+  "1 Thessalonians 5:3": {
+    ref: "1 Thessalonians 5:3",
+    refTB2: "1 Tesalonika 5:3",
+    version: "NKJV",
+    text: "For when they say, \"Peace and safety!\" then sudden destruction comes upon them, as labor pains upon a pregnant woman. And they shall not escape.",
+    tb2: "Apabila mereka mengatakan: Semuanya damai dan aman--maka tiba-tiba mereka ditimpa oleh kebinasaan, seperti seorang perempuan yang hamil ditimpa oleh sakit bersalin--mereka pasti tidak akan luput."
+  },
+  "1 Thessalonians 5:4": {
+    ref: "1 Thessalonians 5:4",
+    refTB2: "1 Tesalonika 5:4",
+    version: "NKJV",
+    text: "But you, brethren, are not in darkness, so that this Day should overtake you as a thief.",
+    tb2: "Tetapi kamu, saudara-saudara, kamu tidak hidup di dalam kegelapan, sehingga hari itu tiba-tiba mendatangi kamu seperti pencuri,"
+  },
   "1 Thessalonians 5:6": {
     ref: "1 Thessalonians 5:6",
     refTB2: "1 Tesalonika 5:6",
@@ -19140,12 +20155,33 @@ window.BIBLE_VERSES_NKJV = {
     text: "4 so that we ourselves boast of you among the churches of God for your patience and faith in all your persecutions and tribulations that you endure,\n5 which is manifest evidence of the righteous judgment of God, that you may be counted worthy of the kingdom of God, for which you also suffer;",
     tb2: "4 Sebab itu kami sendiri bermegah tentang kamu di antara jemaat-jemaat Allah karena ketabahanmu dan imanmu dalam segala penganiayaan dan penindasan yang kamu derita:\n5 suatu bukti tentang adilnya penghakiman Allah, yang menyatakan bahwa kamu layak menjadi warga Kerajaan Allah, di mana kamu sekarang menderita."
   },
+  "2 Thessalonians 1:5": {
+    ref: "2 Thessalonians 1:5",
+    refTB2: "2 Tesalonika 1:5",
+    version: "NKJV",
+    text: "which is manifest evidence of the righteous judgment of God, that you may be counted worthy of the kingdom of God, for which you also suffer;",
+    tb2: "suatu bukti tentang adilnya penghakiman Allah, yang menyatakan bahwa kamu layak menjadi warga Kerajaan Allah, di mana kamu sekarang menderita."
+  },
   "2 Thessalonians 1:10": {
     ref: "2 Thessalonians 1:10",
     refTB2: "2 Tesalonika 1:10",
     version: "NKJV",
     text: "when He comes, in that Day, to be glorified in His saints and to be admired among all those who believe, because our testimony among you was believed.",
     tb2: "apabila Ia datang pada hari itu untuk dimuliakan di antara orang-orang kudus-Nya dan untuk dikagumi oleh semua orang yang percaya, sebab kesaksian yang kami bawa kepadamu telah kamu percayai."
+  },
+  "2 Thessalonians 2:1": {
+    ref: "2 Thessalonians 2:1",
+    refTB2: "2 Tesalonika 2:1",
+    version: "NKJV",
+    text: "Now, brethren, concerning the coming of our Lord Jesus Christ and our gathering together to Him, we ask you,",
+    tb2: "Tentang kedatangan Tuhan kita Yesus Kristus dan terhimpunnya kita dengan Dia kami minta kepadamu, saudara-saudara,"
+  },
+  "2 Thessalonians 2:2": {
+    ref: "2 Thessalonians 2:2",
+    refTB2: "2 Tesalonika 2:2",
+    version: "NKJV",
+    text: "not to be soon shaken in mind or troubled, either by spirit or by word or by letter, as if from us, as though the day of Christ had come.",
+    tb2: "supaya kamu jangan lekas bingung dan gelisah, baik oleh ilham roh, maupun oleh pemberitaan atau surat yang dikatakan dari kami, seolah-olah hari Tuhan telah tiba."
   },
   "2 Thessalonians 2:3": {
     ref: "2 Thessalonians 2:3",
@@ -19160,6 +20196,20 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "For the mystery of lawlessness is already at work; only He who now restrains will do so until He is taken out of the way.",
     tb2: "Karena secara rahasia kedurhakaan telah mulai bekerja, tetapi sekarang masih ada yang menahan. Kalau yang menahannya itu telah disingkirkan,"
+  },
+  "2 Thessalonians 2:9": {
+    ref: "2 Thessalonians 2:9",
+    refTB2: "2 Tesalonika 2:9",
+    version: "NKJV",
+    text: "The coming of the lawless one is according to the working of Satan, with all power, signs, and lying wonders,",
+    tb2: "Kedatangan si pendurhaka itu adalah pekerjaan Iblis, dan akan disertai rupa-rupa perbuatan ajaib, tanda-tanda dan mujizat-mujizat palsu,"
+  },
+  "2 Thessalonians 2:9-11": {
+    ref: "2 Thessalonians 2:9–11",
+    refTB2: "2 Tesalonika 2:9–11",
+    version: "NKJV",
+    text: "9 The coming of the lawless one is according to the working of Satan, with all power, signs, and lying wonders,\n10 and with all unrighteous deception among those who perish, because they did not receive the love of the truth, that they might be saved.\n11 And for this reason God will send them strong delusion, that they should believe the lie,",
+    tb2: "9 Kedatangan si pendurhaka itu adalah pekerjaan Iblis, dan akan disertai rupa-rupa perbuatan ajaib, tanda-tanda dan mujizat-mujizat palsu,\n10 dengan rupa-rupa tipu daya jahat terhadap orang-orang yang harus binasa karena mereka tidak menerima dan mengasihi kebenaran yang dapat menyelamatkan mereka.\n11 Dan itulah sebabnya Allah mendatangkan kesesatan atas mereka, yang menyebabkan mereka percaya akan dusta,"
   },
   "2 Thessalonians 2:14": {
     ref: "2 Thessalonians 2:14",
@@ -19181,6 +20231,13 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "But the Lord is faithful, who will establish you and guard you from the evil one.",
     tb2: "Tetapi Tuhan adalah setia. Ia akan menguatkan hatimu dan memelihara kamu terhadap yang jahat."
+  },
+  "2 Thessalonians 3:5": {
+    ref: "2 Thessalonians 3:5",
+    refTB2: "2 Tesalonika 3:5",
+    version: "NKJV",
+    text: "Now may the Lord direct your hearts into the love of God and into the patience of Christ.",
+    tb2: "Kiranya Tuhan tetap menujukan hatimu kepada kasih Allah dan kepada ketabahan Kristus."
   },
   // --- 1 Timothy ---
   "1 Timothy 1:1": {
@@ -19246,6 +20303,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "who gave Himself a ransom for all, to be testified in due time,",
     tb2: "yang telah menyerahkan diri-Nya sebagai tebusan bagi semua manusia: itu kesaksian pada waktu yang ditentukan."
   },
+  "1 Timothy 2:12": {
+    ref: "1 Timothy 2:12",
+    refTB2: "1 Timotius 2:12",
+    version: "NKJV",
+    text: "And I do not permit a woman to teach or to have authority over a man, but to be in silence.",
+    tb2: "Aku tidak mengizinkan perempuan mengajar dan juga tidak mengizinkannya memerintah laki-laki; hendaklah ia berdiam diri."
+  },
   "1 Timothy 3:2": {
     ref: "1 Timothy 3:2",
     refTB2: "1 Timotius 3:2",
@@ -19309,6 +20373,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "Do not neglect the gift that is in you, which was given to you by prophecy with the laying on of the hands of the eldership.",
     tb2: "Jangan lalai dalam mempergunakan karunia yang ada padamu, yang telah diberikan kepadamu oleh nubuat dan dengan penumpangan tangan sidang penatua."
   },
+  "1 Timothy 5:6": {
+    ref: "1 Timothy 5:6",
+    refTB2: "1 Timotius 5:6",
+    version: "NKJV",
+    text: "But she who lives in pleasure is dead while she lives.",
+    tb2: "Tetapi seorang janda yang hidup mewah dan berlebih-lebihan, ia sudah mati selagi hidup."
+  },
   "1 Timothy 5:14": {
     ref: "1 Timothy 5:14",
     refTB2: "1 Timotius 5:14",
@@ -19329,6 +20400,13 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "No longer drink only water, but use a little wine for your stomach’s sake and your frequent infirmities.",
     tb2: "Janganlah lagi minum air saja, melainkan tambahkanlah anggur sedikit, berhubung pencernaanmu terganggu dan tubuhmu sering lemah."
+  },
+  "1 Timothy 6:9-11": {
+    ref: "1 Timothy 6:9–11",
+    refTB2: "1 Timotius 6:9–11",
+    version: "NKJV",
+    text: "9 But those who desire to be rich fall into temptation and a snare, and into many foolish and harmful lusts which drown men in destruction and perdition.\n10 For the love of money is a root of all kinds of evil, for which some have strayed from the faith in their greediness, and pierced themselves through with many sorrows.\n11 But you, O man of God, flee these things and pursue righteousness, godliness, faith, love, patience, gentleness.",
+    tb2: "9 Tetapi mereka yang ingin kaya terjatuh ke dalam pencobaan, ke dalam jerat dan ke dalam berbagai-bagai nafsu yang hampa dan yang mencelakakan, yang menenggelamkan manusia ke dalam keruntuhan dan kebinasaan.\n10 Karena akar segala kejahatan ialah cinta uang. Sebab oleh memburu uanglah beberapa orang telah menyimpang dari iman dan menyiksa dirinya dengan berbagai-bagai duka.\n11 Tetapi engkau hai manusia Allah, jauhilah semuanya itu, kejarlah keadilan, ibadah, kesetiaan, kasih, kesabaran dan kelembutan."
   },
   "1 Timothy 6:13-14": {
     ref: "1 Timothy 6:13–14",
@@ -19359,6 +20437,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "but has now been revealed by the appearing of our Savior Jesus Christ, who has abolished death and brought life and immortality to light through the gospel,",
     tb2: "dan yang sekarang dinyatakan oleh kedatangan Juruselamat kita Yesus Kristus, yang oleh Injil telah mematahkan kuasa maut dan mendatangkan hidup yang tidak dapat binasa."
   },
+  "2 Timothy 1:12": {
+    ref: "2 Timothy 1:12",
+    refTB2: "2 Timotius 1:12",
+    version: "NKJV",
+    text: "For this reason I also suffer these things; nevertheless I am not ashamed, for I know whom I have believed and am persuaded that He is able to keep what I have committed to Him until that Day.",
+    tb2: "Itulah sebabnya aku menderita semuanya ini, tetapi aku tidak malu; karena aku tahu kepada siapa aku percaya dan aku yakin bahwa Dia berkuasa memeliharakan apa yang telah dipercayakan-Nya kepadaku hingga pada hari Tuhan."
+  },
   "2 Timothy 1:15": {
     ref: "2 Timothy 1:15",
     refTB2: "2 Timotius 1:15",
@@ -19379,6 +20464,20 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "If we endure, We shall also reign with Him. If we deny Him, He also will deny us.",
     tb2: "jika kita bertekun, kita pun akan ikut memerintah dengan Dia; jika kita menyangkal Dia, Dia pun akan menyangkal kita;"
+  },
+  "2 Timothy 2:13": {
+    ref: "2 Timothy 2:13",
+    refTB2: "2 Timotius 2:13",
+    version: "NKJV",
+    text: "If we are faithless, He remains faithful; He cannot deny Himself.",
+    tb2: "jika kita tidak setia, Dia tetap setia, karena Dia tidak dapat menyangkal diri-Nya.\""
+  },
+  "2 Timothy 2:19": {
+    ref: "2 Timothy 2:19",
+    refTB2: "2 Timotius 2:19",
+    version: "NKJV",
+    text: "Nevertheless the solid foundation of God stands, having this seal: \"The Lord knows those who are His,\" and, \"Let everyone who names the name of Christ depart from iniquity.\"",
+    tb2: "Tetapi dasar yang diletakkan Allah itu teguh dan meterainya ialah: \"Tuhan mengenal siapa kepunyaan-Nya\" dan \"Setiap orang yang menyebut nama Tuhan hendaklah meninggalkan kejahatan.\""
   },
   "2 Timothy 2:20": {
     ref: "2 Timothy 2:20",
@@ -19436,12 +20535,33 @@ window.BIBLE_VERSES_NKJV = {
     text: "and that they may come to their senses and escape the snare of the devil, having been taken captive by him to do his will.",
     tb2: "dan dengan demikian mereka menjadi sadar kembali, karena terlepas dari jerat Iblis yang telah mengikat mereka pada kehendaknya."
   },
+  "2 Timothy 3:1": {
+    ref: "2 Timothy 3:1",
+    refTB2: "2 Timotius 3:1",
+    version: "NKJV",
+    text: "But know this, that in the last days perilous times will come:",
+    tb2: "Ketahuilah bahwa pada hari-hari terakhir akan datang masa yang sukar."
+  },
   "2 Timothy 3:1-2": {
     ref: "2 Timothy 3:1–2",
     refTB2: "2 Timotius 3:1–2",
     version: "NKJV",
     text: "1 But know this, that in the last days perilous times will come:\n2 For men will be lovers of themselves, lovers of money, boasters, proud, blasphemers, disobedient to parents, unthankful, unholy,",
     tb2: "1 Ketahuilah bahwa pada hari-hari terakhir akan datang masa yang sukar.\n2 Manusia akan mencintai dirinya sendiri dan menjadi hamba uang. Mereka akan membual dan menyombongkan diri, mereka akan menjadi pemfitnah, mereka akan berontak terhadap orang tua dan tidak tahu berterima kasih, tidak mempedulikan agama,"
+  },
+  "2 Timothy 3:1-5": {
+    ref: "2 Timothy 3:1–5",
+    refTB2: "2 Timotius 3:1–5",
+    version: "NKJV",
+    text: "1 But know this, that in the last days perilous times will come:\n2 For men will be lovers of themselves, lovers of money, boasters, proud, blasphemers, disobedient to parents, unthankful, unholy,\n3 unloving, unforgiving, slanderers, without self-control, brutal, despisers of good,\n4 traitors, headstrong, haughty, lovers of pleasure rather than lovers of God,\n5 having a form of godliness but denying its power. And from such people turn away!",
+    tb2: "1 Ketahuilah bahwa pada hari-hari terakhir akan datang masa yang sukar.\n2 Manusia akan mencintai dirinya sendiri dan menjadi hamba uang. Mereka akan membual dan menyombongkan diri, mereka akan menjadi pemfitnah, mereka akan berontak terhadap orang tua dan tidak tahu berterima kasih, tidak mempedulikan agama,\n3 tidak tahu mengasihi, tidak mau berdamai, suka menjelekkan orang, tidak dapat mengekang diri, garang, tidak suka yang baik,\n4 suka mengkhianat, tidak berpikir panjang, berlagak tahu, lebih menuruti hawa nafsu dari pada menuruti Allah.\n5 Secara lahiriah mereka menjalankan ibadah mereka, tetapi pada hakekatnya mereka memungkiri kekuatannya. Jauhilah mereka itu!"
+  },
+  "2 Timothy 3:2": {
+    ref: "2 Timothy 3:2",
+    refTB2: "2 Timotius 3:2",
+    version: "NKJV",
+    text: "For men will be lovers of themselves, lovers of money, boasters, proud, blasphemers, disobedient to parents, unthankful, unholy,",
+    tb2: "Manusia akan mencintai dirinya sendiri dan menjadi hamba uang. Mereka akan membual dan menyombongkan diri, mereka akan menjadi pemfitnah, mereka akan berontak terhadap orang tua dan tidak tahu berterima kasih, tidak mempedulikan agama,"
   },
   "2 Timothy 3:4-5": {
     ref: "2 Timothy 3:4–5",
@@ -19464,12 +20584,40 @@ window.BIBLE_VERSES_NKJV = {
     text: "But evil men and impostors will grow worse and worse, deceiving and being deceived.",
     tb2: "sedangkan orang jahat dan penipu akan bertambah jahat, mereka menyesatkan dan disesatkan."
   },
+  "2 Timothy 3:14-15": {
+    ref: "2 Timothy 3:14–15",
+    refTB2: "2 Timotius 3:14–15",
+    version: "NKJV",
+    text: "14 But you must continue in the things which you have learned and been assured of, knowing from whom you have learned them,\n15 and that from childhood you have known the Holy Scriptures, which are able to make you wise for salvation through faith which is in Christ Jesus.",
+    tb2: "14 Tetapi hendaklah engkau tetap berpegang pada kebenaran yang telah engkau terima dan engkau yakini, dengan selalu mengingat orang yang telah mengajarkannya kepadamu.\n15 Ingatlah juga bahwa dari kecil engkau sudah mengenal Kitab Suci yang dapat memberi hikmat kepadamu dan menuntun engkau kepada keselamatan oleh iman kepada Kristus Yesus."
+  },
+  "2 Timothy 3:15": {
+    ref: "2 Timothy 3:15",
+    refTB2: "2 Timotius 3:15",
+    version: "NKJV",
+    text: "and that from childhood you have known the Holy Scriptures, which are able to make you wise for salvation through faith which is in Christ Jesus.",
+    tb2: "Ingatlah juga bahwa dari kecil engkau sudah mengenal Kitab Suci yang dapat memberi hikmat kepadamu dan menuntun engkau kepada keselamatan oleh iman kepada Kristus Yesus."
+  },
   "2 Timothy 3:16": {
     ref: "2 Timothy 3:16",
     refTB2: "2 Timotius 3:16",
     version: "NKJV",
     text: "All Scripture is given by inspiration of God, and is profitable for doctrine, for reproof, for correction, for instruction in righteousness,",
     tb2: "Segala tulisan yang diilhamkan Allah memang bermanfaat untuk mengajar, untuk menyatakan kesalahan, untuk memperbaiki kelakuan dan untuk mendidik orang dalam kebenaran."
+  },
+  "2 Timothy 3:16-17": {
+    ref: "2 Timothy 3:16–17",
+    refTB2: "2 Timotius 3:16–17",
+    version: "NKJV",
+    text: "16 All Scripture is given by inspiration of God, and is profitable for doctrine, for reproof, for correction, for instruction in righteousness,\n17 that the man of God may be complete, thoroughly equipped for every good work.",
+    tb2: "16 Segala tulisan yang diilhamkan Allah memang bermanfaat untuk mengajar, untuk menyatakan kesalahan, untuk memperbaiki kelakuan dan untuk mendidik orang dalam kebenaran.\n17 Dengan demikian tiap-tiap manusia kepunyaan Allah diperlengkapi untuk setiap perbuatan baik."
+  },
+  "2 Timothy 4:3": {
+    ref: "2 Timothy 4:3",
+    refTB2: "2 Timotius 4:3",
+    version: "NKJV",
+    text: "For the time will come when they will not endure sound doctrine, but according to their own desires, because they have itching ears, they will heap up for themselves teachers;",
+    tb2: "Karena akan datang waktunya, orang tidak dapat lagi menerima ajaran sehat, tetapi mereka akan mengumpulkan guru-guru menurut kehendaknya untuk memuaskan keinginan telinganya."
   },
   "2 Timothy 4:3-4": {
     ref: "2 Timothy 4:3–4",
@@ -22372,6 +23520,20 @@ window.BIBLE_VERSES_NKJV = {
     text: "Of His own will He brought us forth by the word of truth, that we might be a kind of firstfruits of His creatures.",
     tb2: "Atas kehendak-Nya sendiri Ia telah menjadikan kita oleh firman kebenaran, supaya kita pada tingkat yang tertentu menjadi anak sulung di antara semua ciptaan-Nya."
   },
+  "James 1:27": {
+    ref: "James 1:27",
+    refTB2: "Yakobus 1:27",
+    version: "NKJV",
+    text: "Pure and undefiled religion before God and the Father is this: to visit orphans and widows in their trouble, and to keep oneself unspotted from the world.",
+    tb2: "Ibadah yang murni dan yang tak bercacat di hadapan Allah, Bapa kita, ialah mengunjungi yatim piatu dan janda-janda dalam kesusahan mereka, dan menjaga supaya dirinya sendiri tidak dicemarkan oleh dunia."
+  },
+  "James 2:5": {
+    ref: "James 2:5",
+    refTB2: "Yakobus 2:5",
+    version: "NKJV",
+    text: "Listen, my beloved brethren: Has God not chosen the poor of this world to be rich in faith and heirs of the kingdom which He promised to those who love Him?",
+    tb2: "Dengarlah, hai saudara-saudara yang kukasihi! Bukankah Allah memilih orang-orang yang dianggap miskin oleh dunia ini untuk menjadi kaya dalam iman dan menjadi ahli waris Kerajaan yang telah dijanjikan-Nya kepada barangsiapa yang mengasihi Dia?"
+  },
   "James 2:10": {
     ref: "James 2:10",
     refTB2: "Yakobus 2:10",
@@ -22470,6 +23632,13 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "to an inheritance incorruptible and undefiled and that does not fade away, reserved in heaven for you,",
     tb2: "untuk menerima suatu bagian yang tidak dapat binasa, yang tidak dapat cemar dan yang tidak dapat layu, yang tersimpan di surga bagi kamu."
+  },
+  "1 Peter 1:7": {
+    ref: "1 Peter 1:7",
+    refTB2: "1 Petrus 1:7",
+    version: "NKJV",
+    text: "that the genuineness of your faith, being much more precious than gold that perishes, though it is tested by fire, may be found to praise, honor, and glory at the revelation of Jesus Christ,",
+    tb2: "Maksud semuanya itu ialah untuk membuktikan kemurnian imanmu--yang jauh lebih tinggi nilainya dari pada emas yang fana, yang diuji kemurniannya dengan api--sehingga kamu memperoleh puji-pujian dan kemuliaan dan kehormatan pada hari Yesus Kristus menyatakan diri-Nya."
   },
   "1 Peter 1:9": {
     ref: "1 Peter 1:9",
@@ -22710,6 +23879,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "by which have been given to us exceedingly great and precious promises, that through these you may be partakers of the divine nature, having escaped the corruption that is in the world through lust.",
     tb2: "Dengan jalan itu Ia telah menganugerahkan kepada kita janji-janji yang berharga dan yang sangat besar, supaya olehnya kamu boleh mengambil bagian dalam kodrat ilahi, dan luput dari hawa nafsu duniawi yang membinasakan dunia."
   },
+  "2 Peter 1:5-11": {
+    ref: "2 Peter 1:5–11",
+    refTB2: "2 Petrus 1:5–11",
+    version: "NKJV",
+    text: "5 But also for this very reason, giving all diligence, add to your faith virtue, to virtue knowledge,\n6 to knowledge self-control, to self-control perseverance, to perseverance godliness,\n7 to godliness brotherly kindness, and to brotherly kindness love.\n8 For if these things are yours and abound, you will be neither barren nor unfruitful in the knowledge of our Lord Jesus Christ.\n9 For he who lacks these things is shortsighted, even to blindness, and has forgotten that he was cleansed from his old sins.\n10 Therefore, brethren, be even more diligent to make your call and election sure, for if you do these things you will never stumble;\n11 for so an entrance will be supplied to you abundantly into the everlasting kingdom of our Lord and Savior Jesus Christ.",
+    tb2: "5 Justru karena itu kamu harus dengan sungguh-sungguh berusaha untuk menambahkan kepada imanmu kebajikan, dan kepada kebajikan pengetahuan,\n6 dan kepada pengetahuan penguasaan diri, kepada penguasaan diri ketekunan, dan kepada ketekunan kesalehan,\n7 dan kepada kesalehan kasih akan saudara-saudara, dan kepada kasih akan saudara-saudara kasih akan semua orang.\n8 Sebab apabila semuanya itu ada padamu dengan berlimpah-limpah, kamu akan dibuatnya menjadi giat dan berhasil dalam pengenalanmu akan Yesus Kristus, Tuhan kita.\n9 Tetapi barangsiapa tidak memiliki semuanya itu, ia menjadi buta dan picik, karena ia lupa, bahwa dosa-dosanya yang dahulu telah dihapuskan.\n10 Karena itu, saudara-saudaraku, berusahalah sungguh-sungguh, supaya panggilan dan pilihanmu makin teguh. Sebab jikalau kamu melakukannya, kamu tidak akan pernah tersandung.\n11 Dengan demikian kepada kamu akan dikaruniakan hak penuh untuk memasuki Kerajaan kekal, yaitu Kerajaan Tuhan dan Juruselamat kita, Yesus Kristus."
+  },
   "2 Peter 1:8-9": {
     ref: "2 Peter 1:8–9",
     refTB2: "2 Petrus 1:8–9",
@@ -22758,6 +23934,13 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "For if God did not spare the angels who sinned, but cast them down to hell and delivered them into chains of darkness, to be reserved for judgment;",
     tb2: "Sebab Allah tidak menyayangkan malaikat-malaikat yang berbuat dosa, tetapi menjebloskan mereka ke dalam neraka dan dengan demikian menyerahkannya ke dalam gua-gua yang gelap untuk menyimpan mereka sampai hari penghakiman;"
+  },
+  "2 Peter 3:3-4": {
+    ref: "2 Peter 3:3–4",
+    refTB2: "2 Petrus 3:3–4",
+    version: "NKJV",
+    text: "3 knowing this first: that scoffers will come in the last days, walking according to their own lusts,\n4 and saying, “Where is the promise of His coming? For since the fathers fell asleep, all things continue as they were from the beginning of creation.”",
+    tb2: "3 Yang terutama harus kamu ketahui ialah, bahwa pada hari-hari zaman akhir akan tampil pengejek-pengejek dengan ejekan-ejekannya, yaitu orang-orang yang hidup menuruti hawa nafsunya.\n4 Kata mereka: “Di manakah janji tentang kedatangan-Nya itu? Sebab sejak bapa-bapa leluhur kita meninggal, segala sesuatu tetap seperti semula, pada waktu dunia diciptakan.”"
   },
   "2 Peter 3:4": {
     ref: "2 Peter 3:4",
@@ -22851,6 +24034,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "I write to you, little children, Because your sins are forgiven you for His name’s sake.",
     tb2: "Aku menulis kepada kamu, hai anak-anak, sebab dosamu telah diampuni oleh karena nama-Nya."
   },
+  "1 John 2:13": {
+    ref: "1 John 2:13",
+    refTB2: "1 Yohanes 2:13",
+    version: "NKJV",
+    text: "I write to you, fathers, Because you have known Him who is from the beginning. I write to you, young men, Because you have overcome the wicked one. I write to you, little children, Because you have known the Father.",
+    tb2: "Aku menulis kepada kamu, hai bapa-bapa, karena kamu telah mengenal Dia, yang ada dari mulanya. Aku menulis kepada kamu, hai orang-orang muda, karena kamu telah mengalahkan yang jahat."
+  },
   "1 John 2:14": {
     ref: "1 John 2:14",
     refTB2: "1 Yohanes 2:14",
@@ -22893,12 +24083,26 @@ window.BIBLE_VERSES_NKJV = {
     text: "But you have an anointing from the Holy One, and you know all things.",
     tb2: "Tetapi kamu telah beroleh pengurapan dari Yang Kudus, dan dengan demikian kamu semua mengetahuinya."
   },
+  "1 John 2:26": {
+    ref: "1 John 2:26",
+    refTB2: "1 Yohanes 2:26",
+    version: "NKJV",
+    text: "These things I have written to you concerning those who try to deceive you.",
+    tb2: "Semua itu kutulis kepadamu, yaitu mengenai orang-orang yang berusaha menyesatkan kamu."
+  },
   "1 John 2:27": {
     ref: "1 John 2:27",
     refTB2: "1 Yohanes 2:27",
     version: "NKJV",
     text: "But the anointing which you have received from Him abides in you, and you do not need that anyone teach you; but as the same anointing teaches you concerning all things, and is true, and is not a lie, and just as it has taught you, you will abide in Him.",
     tb2: "Sebab di dalam diri kamu tetap ada pengurapan yang telah kamu terima dari pada-Nya. Karena itu tidak perlu kamu diajar oleh orang lain. Tetapi sebagaimana pengurapan-Nya mengajar kamu tentang segala sesuatu--dan pengajaran-Nya itu benar, tidak dusta--dan sebagaimana Ia dahulu telah mengajar kamu, demikianlah hendaknya kamu tetap tinggal di dalam Dia."
+  },
+  "1 John 2:28": {
+    ref: "1 John 2:28",
+    refTB2: "1 Yohanes 2:28",
+    version: "NKJV",
+    text: "And now, little children, abide in Him, that when He appears, we may have confidence and not be ashamed before Him at His coming.",
+    tb2: "Maka sekarang, anak-anakku, tinggallah di dalam Kristus, supaya apabila Ia menyatakan diri-Nya, kita beroleh keberanian percaya dan tidak usah malu terhadap Dia pada hari kedatangan-Nya."
   },
   "1 John 3:1": {
     ref: "1 John 3:1",
@@ -23040,6 +24244,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "He who has the Son has life; he who does not have the Son of God does not have life.",
     tb2: "Barangsiapa memiliki Anak, ia memiliki hidup; barangsiapa tidak memiliki Anak, ia tidak memiliki hidup."
   },
+  "1 John 5:13": {
+    ref: "1 John 5:13",
+    refTB2: "1 Yohanes 5:13",
+    version: "NKJV",
+    text: "These things I have written to you who believe in the name of the Son of God, that you may know that you have eternal life, and that you may continue to believe in the name of the Son of God.",
+    tb2: "Semuanya itu kutuliskan kepada kamu, supaya kamu yang percaya kepada nama Anak Allah, tahu, bahwa kamu memiliki hidup yang kekal."
+  },
   "1 John 5:18": {
     ref: "1 John 5:18",
     refTB2: "1 Yohanes 5:18",
@@ -23054,6 +24265,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "We know that we are of God, and the whole world lies under the sway of the wicked one.",
     tb2: "Kita tahu, bahwa kita berasal dari Allah dan seluruh dunia berada di bawah kuasa si jahat."
   },
+  "1 John 5:20": {
+    ref: "1 John 5:20",
+    refTB2: "1 Yohanes 5:20",
+    version: "NKJV",
+    text: "And we know that the Son of God has come and has given us an understanding, that we may know Him who is true; and we are in Him who is true, in His Son Jesus Christ. This is the true God and eternal life.",
+    tb2: "Akan tetapi kita tahu, bahwa Anak Allah telah datang dan telah mengaruniakan pengertian kepada kita, supaya kita mengenal Yang Benar; dan kita ada di dalam Yang Benar, di dalam Anak-Nya Yesus Kristus. Dia adalah Allah yang benar dan hidup yang kekal."
+  },
   // --- 2 John ---
   "2 John 1:6-7": {
     ref: "2 John 1:6–7",
@@ -23061,6 +24279,20 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "6 This is love, that we walk according to His commandments. This is the commandment, that as you have heard from the beginning, you should walk in it.\n7 For many deceivers have gone out into the world who do not confess Jesus Christ as coming in the flesh. This is a deceiver and an antichrist.",
     tb2: "6 Dan inilah kasih itu, yaitu bahwa kita harus hidup menurut perintah-Nya. Dan inilah perintah itu, yaitu bahwa kamu harus hidup di dalam kasih, sebagaimana telah kamu dengar dari mulanya.\n7 Sebab banyak penyesat telah muncul dan pergi ke seluruh dunia, yang tidak mengaku, bahwa Yesus Kristus telah datang sebagai manusia. Itu adalah si penyesat dan antikristus."
+  },
+  "2 John 1:7": {
+    ref: "2 John 1:7",
+    refTB2: "2 Yohanes 1:7",
+    version: "NKJV",
+    text: "For many deceivers have gone out into the world who do not confess Jesus Christ as coming in the flesh. This is a deceiver and an antichrist.",
+    tb2: "Sebab banyak penyesat telah muncul dan pergi ke seluruh dunia, yang tidak mengaku, bahwa Yesus Kristus telah datang sebagai manusia. Itu adalah si penyesat dan antikristus."
+  },
+  "2 John 1:8": {
+    ref: "2 John 1:8",
+    refTB2: "2 Yohanes 1:8",
+    version: "NKJV",
+    text: "Look to yourselves, that we do not lose those things we worked for, but that we may receive a full reward.",
+    tb2: "Waspadalah, supaya kamu jangan kehilangan apa yang telah kami kerjakan itu, tetapi supaya kamu mendapat upahmu sepenuhnya."
   },
 
   // --- 3 John ---
@@ -23460,6 +24692,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "saying, “I am the Alpha and the Omega, the First and the Last,” and, “What you see, write in a book and send it to the seven churches which are in Asia: to Ephesus, to Smyrna, to Pergamos, to Thyatira, to Sardis, to Philadelphia, and to Laodicea.”",
     tb2: "katanya: “Apa yang engkau lihat, tuliskanlah di dalam sebuah kitab dan kirimkanlah kepada ketujuh jemaat ini: ke Efesus, ke Smirna, ke Pergamus, ke Tiatira, ke Sardis, ke Filadelfia dan ke Laodikia.”"
   },
+  "Revelation 1:11-12": {
+    ref: "Revelation 1:11–12",
+    refTB2: "Wahyu 1:11–12",
+    version: "NKJV",
+    text: "11 saying, “I am the Alpha and the Omega, the First and the Last,” and, “What you see, write in a book and send it to the seven churches which are in Asia: to Ephesus, to Smyrna, to Pergamos, to Thyatira, to Sardis, to Philadelphia, and to Laodicea.”\n12 Then I turned to see the voice that spoke with me. And having turned I saw seven golden lampstands,",
+    tb2: "11 katanya: “Apa yang engkau lihat, tuliskanlah di dalam sebuah kitab dan kirimkanlah kepada ketujuh jemaat ini: ke Efesus, ke Smirna, ke Pergamus, ke Tiatira, ke Sardis, ke Filadelfia dan ke Laodikia.”\n12 Lalu aku berpaling untuk melihat suara yang berbicara kepadaku. Dan setelah aku berpaling, tampaklah kepadaku tujuh kaki dian dari emas."
+  },
   "Revelation 1:12": {
     ref: "Revelation 1:12",
     refTB2: "Wahyu 1:12",
@@ -23691,12 +24930,33 @@ window.BIBLE_VERSES_NKJV = {
     text: "Nevertheless I have a few things against you, because you allow that woman Jezebel, who calls herself a prophetess, to teach and seduce My servants to commit sexual immorality and eat things sacrificed to idols.",
     tb2: "Tetapi Aku mencela engkau, karena engkau membiarkan wanita Izebel, yang menyebut dirinya nabiah, mengajar dan menyesatkan hamba-hamba-Ku supaya berbuat zinah dan makan persembahan-persembahan berhala."
   },
+  "Revelation 2:21-23": {
+    ref: "Revelation 2:21–23",
+    refTB2: "Wahyu 2:21–23",
+    version: "NKJV",
+    text: "21 And I gave her time to repent of her sexual immorality, and she did not repent.\n22 Indeed I will cast her into a sickbed, and those who commit adultery with her into great tribulation, unless they repent of their deeds.\n23 I will kill her children with death, and all the churches shall know that I am He who searches the minds and hearts. And I will give to each one of you according to your works.",
+    tb2: "21 Dan Aku telah memberikan dia waktu untuk bertobat, tetapi ia tidak mau bertobat dari zinahnya.\n22 Lihatlah, Aku akan melemparkan dia ke atas ranjang orang sakit dan mereka yang berbuat zinah dengan dia akan Kulemparkan ke dalam kesukaran besar, jika mereka tidak bertobat dari perbuatan-perbuatan perempuan itu.\n23 Dan anak-anaknya akan Kumatikan dan semua jemaat akan mengetahui, bahwa Akulah yang menguji batin dan hati orang, dan bahwa Aku akan membalaskan kepada kamu setiap orang menurut perbuatannya."
+  },
+  "Revelation 2:23": {
+    ref: "Revelation 2:23",
+    refTB2: "Wahyu 2:23",
+    version: "NKJV",
+    text: "I will kill her children with death, and all the churches shall know that I am He who searches the minds and hearts. And I will give to each one of you according to your works.",
+    tb2: "Dan anak-anaknya akan Kumatikan dan semua jemaat akan mengetahui, bahwa Akulah yang menguji batin dan hati orang, dan bahwa Aku akan membalaskan kepada kamu setiap orang menurut perbuatannya."
+  },
   "Revelation 2:24": {
     ref: "Revelation 2:24",
     refTB2: "Wahyu 2:24",
     version: "NKJV",
     text: "\"Now to you I say, and to the rest in Thyatira, as many as do not have this doctrine, who have not known the depths of Satan, as they say, I will put on you no other burden.",
     tb2: "Tetapi kepada kamu, yaitu orang-orang lain di Tiatira, yang tidak menganut ajaran itu dan yang tidak menyelami apa yang mereka sebut seluk-beluk Iblis, kepada kamu Aku berkata: Aku tidak mau menanggungkan beban lain kepadamu."
+  },
+  "Revelation 2:24-25": {
+    ref: "Revelation 2:24–25",
+    refTB2: "Wahyu 2:24–25",
+    version: "NKJV",
+    text: "24 \"Now to you I say, and to the rest in Thyatira, as many as do not have this doctrine, who have not known the depths of Satan, as they say, I will put on you no other burden.\n25 But hold fast what you have till I come.",
+    tb2: "24 Tetapi kepada kamu, yaitu orang-orang lain di Tiatira, yang tidak menganut ajaran itu dan yang tidak menyelami apa yang mereka sebut seluk-beluk Iblis, kepada kamu Aku berkata: Aku tidak mau menanggungkan beban lain kepadamu.\n25 Tetapi apa yang ada padamu, peganglah itu sampai Aku datang."
   },
   "Revelation 2:25": {
     ref: "Revelation 2:25",
@@ -23789,6 +25049,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "He who overcomes shall be clothed in white garments, and I will not blot out his name from the Book of Life; but I will confess his name before My Father and before His angels.",
     tb2: "Barangsiapa menang, ia akan dikenakan pakaian putih yang demikian; Aku tidak akan menghapus namanya dari kitab kehidupan, melainkan Aku akan mengaku namanya di hadapan Bapa-Ku dan di hadapan para malaikat-Nya."
   },
+  "Revelation 3:5-6": {
+    ref: "Revelation 3:5–6",
+    refTB2: "Wahyu 3:5–6",
+    version: "NKJV",
+    text: "5 He who overcomes shall be clothed in white garments, and I will not blot out his name from the Book of Life; but I will confess his name before My Father and before His angels.\n6 \"He who has an ear, let him hear what the Spirit says to the churches.\"'",
+    tb2: "5 Barangsiapa menang, ia akan dikenakan pakaian putih yang demikian; Aku tidak akan menghapus namanya dari kitab kehidupan, melainkan Aku akan mengaku namanya di hadapan Bapa-Ku dan di hadapan para malaikat-Nya.\n6 Siapa bertelinga, hendaklah ia mendengarkan apa yang dikatakan Roh kepada jemaat-jemaat.\""
+  },
   "Revelation 3:6": {
     ref: "Revelation 3:6",
     refTB2: "Wahyu 3:6",
@@ -23803,6 +25070,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "\"And to the angel of the church in Philadelphia write, 'These things says He who is holy, He who is true, \"He who has the key of David, He who opens and no one shuts, and shuts and no one opens\":",
     tb2: "\"Dan tuliskanlah kepada malaikat jemaat di Filadelfia: Inilah firman dari Yang Kudus, Yang Benar, yang memegang kunci Daud; apabila Ia membuka, tidak ada yang dapat menutup; apabila Ia menutup, tidak ada yang dapat membuka."
   },
+  "Revelation 3:7-8": {
+    ref: "Revelation 3:7–8",
+    refTB2: "Wahyu 3:7–8",
+    version: "NKJV",
+    text: "7 \"And to the angel of the church in Philadelphia write, 'These things says He who is holy, He who is true, \"He who has the key of David, He who opens and no one shuts, and shuts and no one opens\":\n8 \"I know your works. See, I have set before you an open door, and no one can shut it; for you have a little strength, have kept My word, and have not denied My name.",
+    tb2: "7 \"Dan tuliskanlah kepada malaikat jemaat di Filadelfia: Inilah firman dari Yang Kudus, Yang Benar, yang memegang kunci Daud; apabila Ia membuka, tidak ada yang dapat menutup; apabila Ia menutup, tidak ada yang dapat membuka.\n8 Aku tahu segala pekerjaanmu: lihatlah, Aku telah membuka pintu bagimu, yang tidak dapat ditutup oleh seorang pun. Aku tahu bahwa kekuatanmu tidak seberapa, namun engkau menuruti firman-Ku dan engkau tidak menyangkal nama-Ku."
+  },
   "Revelation 3:7-13": {
     ref: "Revelation 3:7–13",
     refTB2: "Wahyu 3:7–13",
@@ -23816,6 +25090,13 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "\"I know your works. See, I have set before you an open door, and no one can shut it; for you have a little strength, have kept My word, and have not denied My name.",
     tb2: "Aku tahu segala pekerjaanmu: lihatlah, Aku telah membuka pintu bagimu, yang tidak dapat ditutup oleh seorang pun. Aku tahu bahwa kekuatanmu tidak seberapa, namun engkau menuruti firman-Ku dan engkau tidak menyangkal nama-Ku."
+  },
+  "Revelation 3:9": {
+    ref: "Revelation 3:9",
+    refTB2: "Wahyu 3:9",
+    version: "NKJV",
+    text: "Indeed I will make those of the synagogue of Satan, who say they are Jews and are not, but lie—indeed I will make them come and worship before your feet, and to know that I have loved you.",
+    tb2: "Lihatlah, beberapa orang dari jemaah Iblis, yaitu mereka yang menyebut dirinya orang Yahudi, tetapi yang sebenarnya tidak demikian, melainkan berdusta, akan Kuserahkan kepadamu. Sesungguhnya Aku akan menyuruh mereka datang dan tersungkur di depan kakimu dan mengaku, bahwa Aku mengasihi engkau."
   },
   "Revelation 3:10": {
     ref: "Revelation 3:10",
@@ -23873,6 +25154,13 @@ window.BIBLE_VERSES_NKJV = {
     text: "\"I know your works, that you are neither cold nor hot. I could wish you were cold or hot.",
     tb2: "Aku tahu segala pekerjaanmu: engkau tidak dingin dan tidak panas. Alangkah baiknya jika engkau dingin atau panas!"
   },
+  "Revelation 3:15-16": {
+    ref: "Revelation 3:15–16",
+    refTB2: "Wahyu 3:15–16",
+    version: "NKJV",
+    text: "15 \"I know your works, that you are neither cold nor hot. I could wish you were cold or hot.\n16 So then, because you are lukewarm, and neither cold nor hot, I will vomit you out of My mouth.",
+    tb2: "15 Aku tahu segala pekerjaanmu: engkau tidak dingin dan tidak panas. Alangkah baiknya jika engkau dingin atau panas!\n16 Jadi karena engkau suam-suam kuku, dan tidak dingin atau panas, Aku akan memuntahkan engkau dari mulut-Ku."
+  },
   "Revelation 3:16": {
     ref: "Revelation 3:16",
     refTB2: "Wahyu 3:16",
@@ -23886,6 +25174,13 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "Because you say, 'I am rich, have become wealthy, and have need of nothing'—and do not know that you are wretched, miserable, poor, blind, and naked—",
     tb2: "Karena engkau berkata: Aku kaya dan aku telah memperkayakan diriku dan aku tidak kekurangan apa-apa, dan karena engkau tidak tahu, bahwa engkau melarat, dan malang, miskin, buta dan telanjang,"
+  },
+  "Revelation 3:18": {
+    ref: "Revelation 3:18",
+    refTB2: "Wahyu 3:18",
+    version: "NKJV",
+    text: "I counsel you to buy from Me gold refined in the fire, that you may be rich; and white garments, that you may be clothed, that the shame of your nakedness may not be revealed; and anoint your eyes with eye salve, that you may see.",
+    tb2: "maka Aku menasihatkan engkau, supaya engkau membeli dari pada-Ku emas yang telah dimurnikan dalam api, agar engkau menjadi kaya, dan juga pakaian putih, supaya engkau memakainya, agar jangan kelihatan ketelanjanganmu yang memalukan; dan lagi minyak untuk melumas matamu, supaya engkau dapat melihat."
   },
   "Revelation 3:19": {
     ref: "Revelation 3:19",
@@ -24006,12 +25301,33 @@ window.BIBLE_VERSES_NKJV = {
     text: "So I looked, and behold, a pale horse. And the name of him who sat on it was Death, and Hades followed with him. And power was given to them over a fourth of the earth, to kill with sword, with hunger, with death, and by the beasts of the earth.",
     tb2: "Dan aku melihat: sesungguhnya, ada seekor kuda hijau kuning dan nama orang yang menungganginya ialah Maut dan kerajaan maut mengikutinya. Dan kepada mereka diberikan kuasa atas seperempat dari bumi untuk membunuh dengan pedang, dan dengan kelaparan dan sampar, dan dengan binatang-binatang buas yang di bumi."
   },
+  "Revelation 6:15-16": {
+    ref: "Revelation 6:15–16",
+    refTB2: "Wahyu 6:15–16",
+    version: "NKJV",
+    text: "15 And the kings of the earth, the great men, the rich men, the commanders, the mighty men, every slave and every free man, hid themselves in the caves and in the rocks of the mountains,\n16 and said to the mountains and rocks, “Fall on us and hide us from the face of Him who sits on the throne and from the wrath of the Lamb!",
+    tb2: "15 Dan raja-raja di bumi dan orang-orang besar serta perwira-perwira, dan orang-orang kaya serta orang-orang berkuasa, dan semua budak serta orang merdeka bersembunyi ke dalam gua-gua dan celah-celah batu karang di gunung.\n16 Dan mereka berkata kepada gunung-gunung dan kepada batu-batu karang itu: “Runtuhlah menimpa kami dan sembunyikanlah kami terhadap Dia, yang duduk di atas takhta dan terhadap murka Anak Domba itu.”"
+  },
+  "Revelation 6:17": {
+    ref: "Revelation 6:17",
+    refTB2: "Wahyu 6:17",
+    version: "NKJV",
+    text: "For the great day of His wrath has come, and who is able to stand?”",
+    tb2: "Sebab sudah tiba hari besar murka mereka dan siapakah yang dapat bertahan?”"
+  },
   "Revelation 7": {
     ref: "Revelation 7",
     refTB2: "Wahyu 7",
     version: "NKJV",
     text: "1 After these things I saw four angels standing at the four corners of the earth, holding the four winds of the earth, that the wind should not blow on the earth, on the sea, or on any tree.\n2 Then I saw another angel ascending from the east, having the seal of the living God. And he cried with a loud voice to the four angels to whom it was granted to harm the earth and the sea,\n3 saying, “Do not harm the earth, the sea, or the trees till we have sealed the servants of our God on their foreheads.”\n4 And I heard the number of those who were sealed. One hundred and forty-four thousand of all the tribes of the children of Israel were sealed:\n5 of the tribe of Judah twelve thousand were sealed; of the tribe of Reuben twelve thousand were sealed; of the tribe of Gad twelve thousand were sealed;\n6 of the tribe of Asher twelve thousand were sealed; of the tribe of Naphtali twelve thousand were sealed; of the tribe of Manasseh twelve thousand were sealed;\n7 of the tribe of Simeon twelve thousand were sealed; of the tribe of Levi twelve thousand were sealed; of the tribe of Issachar twelve thousand were sealed;\n8 of the tribe of Zebulun twelve thousand were sealed; of the tribe of Joseph twelve thousand were sealed; of the tribe of Benjamin twelve thousand were sealed.\n9 After these things I looked, and behold, a great multitude which no one could number, of all nations, tribes, peoples, and tongues, standing before the throne and before the Lamb, clothed with white robes, with palm branches in their hands,\n10 and crying out with a loud voice, saying, “Salvation belongs to our God who sits on the throne, and to the Lamb!”\n11 All the angels stood around the throne and the elders and the four living creatures, and fell on their faces before the throne and worshiped God,\n12 saying: “Amen! Blessing and glory and wisdom, Thanksgiving and honor and power and might, Be to our God forever and ever. Amen.”\n13 Then one of the elders answered, saying to me, “Who are these arrayed in white robes, and where did they come from?”\n14 And I said to him, “Sir, you know.” So he said to me, “These are the ones who come out of the great tribulation, and washed their robes and made them white in the blood of the Lamb.\n15 Therefore they are before the throne of God, and serve Him day and night in His temple. And He who sits on the throne will dwell among them.\n16 They shall neither hunger anymore nor thirst anymore; the sun shall not strike them, nor any heat;\n17 for the Lamb who is in the midst of the throne will shepherd them and lead them to living fountains of waters. And God will wipe away every tear from their eyes.”",
     tb2: "1 Kemudian dari pada itu aku melihat empat malaikat berdiri pada keempat penjuru bumi dan mereka menahan keempat angin bumi, supaya jangan ada angin bertiup di darat, atau di laut atau di pohon-pohon.\n2 Dan aku melihat seorang malaikat lain muncul dari tempat matahari terbit. Ia membawa meterai Allah yang hidup; dan ia berseru dengan suara nyaring kepada keempat malaikat yang ditugaskan untuk merusakkan bumi dan laut,\n3 katanya: “Janganlah merusakkan bumi atau laut atau pohon-pohon sebelum kami memeteraikan hamba-hamba Allah kami pada dahi mereka!”\n4 Dan aku mendengar jumlah mereka yang dimeteraikan itu: seratus empat puluh empat ribu yang telah dimeteraikan dari semua suku keturunan Israel.\n5 Dari suku Yehuda dua belas ribu yang dimeteraikan, dari suku Ruben dua belas ribu, dari suku Gad dua belas ribu,\n6 dari suku Asyer dua belas ribu, dari suku Naftali dua belas ribu, dari suku Manasye dua belas ribu,\n7 dari suku Simeon dua belas ribu, dari suku Lewi dua belas ribu, dari suku Isakhar dua belas ribu,\n8 dari suku Zebulon dua belas ribu, dari suku Yusuf dua belas ribu, dari suku Benyamin dua belas ribu.\n9 Kemudian dari pada itu aku melihat: sesungguhnya, suatu kumpulan besar orang banyak yang tidak dapat terhitung banyaknya, dari segala bangsa dan suku dan kaum dan bahasa, berdiri di hadapan takhta dan di hadapan Anak Domba, memakai jubah putih dan memegang daun-daun palem di tangan mereka.\n10 Dan dengan suara nyaring mereka berseru: “Keselamatan bagi Allah kami yang duduk di atas takhta dan bagi Anak Domba!”\n11 Dan semua malaikat berdiri mengelilingi takhta dan tua-tua dan keempat makhluk itu; mereka tersungkur di hadapan takhta itu dan menyembah Allah,\n12 sambil berkata: “Amin! puji-pujian dan kemuliaan, dan hikmat dan syukur, dan hormat dan kekuasaan dan kekuatan bagi Allah kita sampai selama-lamanya! Amin!”\n13 Dan seorang dari antara tua-tua itu berkata kepadaku: “Siapakah mereka yang memakai jubah putih itu dan dari manakah mereka datang?”\n14 Maka kataku kepadanya: “Tuanku, tuan mengetahuinya.” Lalu ia berkata kepadaku: “Mereka ini adalah orang-orang yang keluar dari kesusahan yang besar; dan mereka telah mencuci jubah mereka dan membuatnya putih di dalam darah Anak Domba.\n15 Karena itu mereka berdiri di hadapan takhta Allah dan melayani Dia siang malam di Bait Suci-Nya. Dan Ia yang duduk di atas takhta itu akan membentangkan kemah-Nya di atas mereka.\n16 Mereka tidak akan menderita lapar dan dahaga lagi, dan matahari atau panas terik tidak akan menimpa mereka lagi.\n17 Sebab Anak Domba yang di tengah-tengah takhta itu, akan menggembalakan mereka dan akan menuntun mereka ke mata air kehidupan. Dan Allah akan menghapus segala air mata dari mata mereka.”"
+  },
+  "Revelation 7:14": {
+    ref: "Revelation 7:14",
+    refTB2: "Wahyu 7:14",
+    version: "NKJV",
+    text: "And I said to him, “Sir, you know.” So he said to me, “These are the ones who come out of the great tribulation, and washed their robes and made them white in the blood of the Lamb.",
+    tb2: "Maka kataku kepadanya: “Tuanku, tuan mengetahuinya.” Lalu ia berkata kepadaku: “Mereka ini adalah orang-orang yang keluar dari kesusahan yang besar; dan mereka telah mencuci jubah mereka dan membuatnya putih di dalam darah Anak Domba."
   },
   "Revelation 7:17": {
     ref: "Revelation 7:17",
@@ -24125,12 +25441,54 @@ window.BIBLE_VERSES_NKJV = {
     text: "And they overcame him by the blood of the Lamb and by the word of their testimony, and they did not love their lives to the death.",
     tb2: "Dan mereka mengalahkan dia oleh darah Anak Domba, dan oleh perkataan kesaksian mereka. Karena mereka tidak mengasihi nyawa mereka sampai ke dalam maut."
   },
+  "Revelation 12:17": {
+    ref: "Revelation 12:17",
+    refTB2: "Wahyu 12:17",
+    version: "NKJV",
+    text: "And the dragon was enraged with the woman, and he went to make war with the rest of her offspring, who keep the commandments of God and have the testimony of Jesus Christ.",
+    tb2: "Maka marahlah naga itu kepada perempuan itu, lalu pergi memerangi keturunannya yang lain, yang menuruti hukum-hukum Allah dan memiliki kesaksian Yesus."
+  },
   "Revelation 13": {
     ref: "Revelation 13",
     refTB2: "Wahyu 13",
     version: "NKJV",
     text: "1 Then I stood on the sand of the sea. And I saw a beast rising up out of the sea, having seven heads and ten horns, and on his horns ten crowns, and on his heads a blasphemous name.\n2 Now the beast which I saw was like a leopard, his feet were like the feet of a bear, and his mouth like the mouth of a lion. The dragon gave him his power, his throne, and great authority.\n3 And I saw one of his heads as if it had been mortally wounded, and his deadly wound was healed. And all the world marveled and followed the beast.\n4 So they worshiped the dragon who gave authority to the beast; and they worshiped the beast, saying, \"Who is like the beast? Who is able to make war with him?\"\n5 And he was given a mouth speaking great things and blasphemies, and he was given authority to continue for forty-two months.\n6 Then he opened his mouth in blasphemy against God, to blaspheme His name, His tabernacle, and those who dwell in heaven.\n7 It was granted to him to make war with the saints and to overcome them. And authority was given him over every tribe, tongue, and nation.\n8 All who dwell on the earth will worship him, whose names have not been written in the Book of Life of the Lamb slain from the foundation of the world.\n9 If anyone has an ear, let him hear.\n10 He who leads into captivity shall go into captivity; he who kills with the sword must be killed with the sword. Here is the patience and the faith of the saints.\n11 Then I saw another beast coming up out of the earth, and he had two horns like a lamb and spoke like a dragon.\n12 And he exercises all the authority of the first beast in his presence, and causes the earth and those who dwell in it to worship the first beast, whose deadly wound was healed.\n13 He performs great signs, so that he even makes fire come down from heaven on the earth in the sight of men.\n14 And he deceives those who dwell on the earth by those signs which he was granted to do in the sight of the beast, telling those who dwell on the earth to make an image to the beast who was wounded by the sword and lived.\n15 He was granted power to give breath to the image of the beast, that the image of the beast should both speak and cause as many as would not worship the image of the beast to be killed.\n16 He causes all, both small and great, rich and poor, free and slave, to receive a mark on their right hand or on their foreheads,\n17 and that no one may buy or sell except one who has the mark or the name of the beast, or the number of his name.\n18 Here is wisdom. Let him who has understanding calculate the number of the beast, for it is the number of a man: His number is 666.",
     tb2: "1 Lalu aku melihat seekor binatang keluar dari dalam laut, bertanduk sepuluh dan berkepala tujuh; di atas tanduk-tanduknya terdapat sepuluh mahkota dan pada kepalanya tertulis nama-nama hujat.\n2 Binatang yang kulihat itu serupa dengan macan tutul, dan kakinya seperti kaki beruang dan mulutnya seperti mulut singa. Dan naga itu memberikan kepadanya kekuatannya, dan takhtanya dan kekuasaannya yang besar.\n3 Maka tampaklah kepadaku satu dari kepala-kepalanya seperti kena luka yang membahayakan hidupnya, tetapi luka yang membahayakan hidupnya itu sembuh. Seluruh dunia heran, lalu mengikut binatang itu.\n4 Dan mereka menyembah naga itu, karena ia memberikan kekuasaan kepada binatang itu. Dan mereka menyembah binatang itu, sambil berkata: \"Siapakah yang sama seperti binatang ini? Dan siapakah yang dapat berperang melawan dia?\"\n5 Dan kepada binatang itu diberikan mulut, yang penuh kesombongan dan hujat; kepadanya diberikan juga kuasa untuk melakukannya empat puluh dua bulan.\n6 Lalu ia membuka mulutnya untuk menghujat Allah, menghujat nama-Nya dan kemah kediaman-Nya dan semua mereka yang diam di sorga.\n7 Dan ia diperkenankan untuk berperang melawan orang-orang kudus dan untuk mengalahkan mereka; dan kepadanya diberikan kuasa atas setiap suku dan umat dan bahasa dan bangsa.\n8 Dan semua orang yang diam di atas bumi akan menyembahnya, yaitu setiap orang yang namanya tidak tertulis sejak dunia dijadikan di dalam kitab kehidupan dari Anak Domba, yang telah disembelih.\n9 Barangsiapa bertelinga, hendaklah ia mendengar!\n10 Barangsiapa ditentukan untuk ditawan, ia akan ditawan; barangsiapa ditentukan untuk dibunuh dengan pedang, ia harus dibunuh dengan pedang. Yang penting di sini ialah ketekunan dan iman orang-orang kudus.\n11 Dan aku melihat seekor binatang lain keluar dari dalam bumi dan bertanduk dua sama seperti anak domba dan ia berbicara seperti seekor naga.\n12 Dan seluruh kuasa binatang yang pertama itu dijalankannya di depan matanya. Ia menyebabkan seluruh bumi dan semua penghuninya menyembah binatang pertama, yang luka parahnya telah sembuh.\n13 Dan ia mengadakan tanda-tanda yang dahsyat, bahkan ia menurunkan api dari langit ke bumi di depan mata semua orang.\n14 Ia menyesatkan mereka yang diam di bumi dengan tanda-tanda, yang telah diberikan kepadanya untuk dilakukannya di depan mata binatang itu. Dan ia menyuruh mereka yang diam di bumi, supaya mereka mendirikan patung untuk menghormati binatang yang luka oleh pedang, namun yang tetap hidup itu.\n15 Dan kepadanya diberikan kuasa untuk memberikan nyawa kepada patung binatang itu, sehingga patung binatang itu berbicara juga, dan bertindak begitu rupa, sehingga semua orang, yang tidak menyembah patung binatang itu, dibunuh.\n16 Dan ia menyebabkan, sehingga kepada semua orang, kecil atau besar, kaya atau miskin, merdeka atau hamba, diberi tanda pada tangan kanannya atau pada dahinya,\n17 dan tidak seorangpun yang dapat membeli atau menjual selain dari pada mereka yang memakai tanda itu, yaitu nama binatang itu atau bilangan namanya.\n18 Yang penting di sini ialah hikmat: barangsiapa yang bijaksana, baiklah ia menghitung bilangan binatang itu, karena bilangan itu adalah bilangan seorang manusia, dan bilangannya ialah enam ratus enam puluh enam."
+  },
+  "Revelation 13:6": {
+    ref: "Revelation 13:6",
+    refTB2: "Wahyu 13:6",
+    version: "NKJV",
+    text: "Then he opened his mouth in blasphemy against God, to blaspheme His name, His tabernacle, and those who dwell in heaven.",
+    tb2: "Lalu ia membuka mulutnya untuk menghujat Allah, menghujat nama-Nya dan kemah kediaman-Nya dan semua mereka yang diam di sorga."
+  },
+  "Revelation 13:7": {
+    ref: "Revelation 13:7",
+    refTB2: "Wahyu 13:7",
+    version: "NKJV",
+    text: "It was granted to him to make war with the saints and to overcome them. And authority was given him over every tribe, tongue, and nation.",
+    tb2: "Dan ia diperkenankan untuk berperang melawan orang-orang kudus dan untuk mengalahkan mereka; dan kepadanya diberikan kuasa atas setiap suku dan umat dan bahasa dan bangsa."
+  },
+  "Revelation 13:7-8": {
+    ref: "Revelation 13:7–8",
+    refTB2: "Wahyu 13:7–8",
+    version: "NKJV",
+    text: "7 It was granted to him to make war with the saints and to overcome them. And authority was given him over every tribe, tongue, and nation.\n8 All who dwell on the earth will worship him, whose names have not been written in the Book of Life of the Lamb slain from the foundation of the world.",
+    tb2: "7 Dan ia diperkenankan untuk berperang melawan orang-orang kudus dan untuk mengalahkan mereka; dan kepadanya diberikan kuasa atas setiap suku dan umat dan bahasa dan bangsa.\n8 Dan semua orang yang diam di atas bumi akan menyembahnya, yaitu setiap orang yang namanya tidak tertulis sejak dunia dijadikan di dalam kitab kehidupan dari Anak Domba, yang telah disembelih."
+  },
+  "Revelation 13:10": {
+    ref: "Revelation 13:10",
+    refTB2: "Wahyu 13:10",
+    version: "NKJV",
+    text: "He who leads into captivity shall go into captivity; he who kills with the sword must be killed with the sword. Here is the patience and the faith of the saints.",
+    tb2: "Barangsiapa ditentukan untuk ditawan, ia akan ditawan; barangsiapa ditentukan untuk dibunuh dengan pedang, ia harus dibunuh dengan pedang. Yang penting di sini ialah ketekunan dan iman orang-orang kudus."
+  },
+  "Revelation 13:17": {
+    ref: "Revelation 13:17",
+    refTB2: "Wahyu 13:17",
+    version: "NKJV",
+    text: "and that no one may buy or sell except one who has the mark or the name of the beast, or the number of his name.",
+    tb2: "dan tidak seorangpun yang dapat membeli atau menjual selain dari pada mereka yang memakai tanda itu, yaitu nama binatang itu atau bilangan namanya."
   },
   "Revelation 14": {
     ref: "Revelation 14",
@@ -24195,12 +25553,26 @@ window.BIBLE_VERSES_NKJV = {
     text: "Then I heard a loud voice from the temple saying to the seven angels, “Go and pour out the bowls of the wrath of God on the earth.”",
     tb2: "Dan aku mendengar suara yang nyaring dari dalam Bait Suci berkata kepada ketujuh malaikat itu: “Pergilah dan tumpahkanlah ketujuh cawan murka Allah itu ke atas bumi.”"
   },
+  "Revelation 16:14": {
+    ref: "Revelation 16:14",
+    refTB2: "Wahyu 16:14",
+    version: "NKJV",
+    text: "For they are spirits of demons, performing signs, which go out to the kings of the earth and of the whole world, to gather them to the battle of that great day of God Almighty.",
+    tb2: "Itulah roh-roh setan yang mengadakan perbuatan-perbuatan ajaib, dan mereka pergi mendapatkan raja-raja di seluruh dunia, untuk mengumpulkan mereka guna peperangan pada hari besar, yaitu hari Allah Yang Mahakuasa."
+  },
   "Revelation 17": {
     ref: "Revelation 17",
     refTB2: "Wahyu 17",
     version: "NKJV",
     text: "1 Then one of the seven angels who had the seven bowls came and talked with me, saying to me, “Come, I will show you the judgment of the great harlot who sits on many waters,\n2 with whom the kings of the earth committed fornication, and the inhabitants of the earth were made drunk with the wine of her fornication.”\n3 So he carried me away in the Spirit into the wilderness. And I saw a woman sitting on a scarlet beast which was full of names of blasphemy, having seven heads and ten horns.\n4 The woman was arrayed in purple and scarlet, and adorned with gold and precious stones and pearls, having in her hand a golden cup full of abominations and the filthiness of her fornication.\n5 And on her forehead a name was written: MYSTERY, BABYLON THE GREAT, THE MOTHER OF HARLOTS AND OF THE ABOMINATIONS OF THE EARTH.\n6 I saw the woman, drunk with the blood of the saints and with the blood of the martyrs of Jesus. And when I saw her, I marveled with great amazement.\n7 But the angel said to me, “Why did you marvel? I will tell you the mystery of the woman and of the beast that carries her, which has the seven heads and the ten horns.\n8 The beast that you saw was, and is not, and will ascend out of the bottomless pit and go to perdition. And those who dwell on the earth will marvel, whose names are not written in the Book of Life from the foundation of the world, when they see the beast that was, and is not, and yet is.\n9 “Here is the mind which has wisdom: The seven heads are seven mountains on which the woman sits.\n10 There are also seven kings. Five have fallen, one is, and the other has not yet come. And when he comes, he must continue a short time.\n11 The beast that was, and is not, is himself also the eighth, and is of the seven, and is going to perdition.\n12 “The ten horns which you saw are ten kings who have received no kingdom as yet, but they receive authority for one hour as kings with the beast.\n13 These are of one mind, and they will give their power and authority to the beast.\n14 These will make war with the Lamb, and the Lamb will overcome them, for He is Lord of lords and King of kings; and those who are with Him are called, chosen, and faithful.”\n15 Then he said to me, “The waters which you saw, where the harlot sits, are peoples, multitudes, nations, and tongues.\n16 And the ten horns which you saw on the beast, these will hate the harlot, make her desolate and naked, eat her flesh and burn her with fire.\n17 For God has put it into their hearts to fulfill His purpose, to be of one mind, and to give their kingdom to the beast, until the words of God are fulfilled.\n18 And the woman whom you saw is that great city which reigns over the kings of the earth.”",
     tb2: "1 Lalu datanglah seorang dari ketujuh malaikat, yang membawa ketujuh cawan itu dan berkata kepadaku: “Mari ke sini, aku akan menunjukkan kepadamu putusan atas pelacur besar, yang duduk di tempat yang banyak airnya.\n2 Dengan dia raja-raja di bumi telah berbuat cabul, dan penghuni-penghuni bumi telah mabuk oleh anggur percabulannya.”\n3 Dalam roh aku dibawanya ke padang gurun. Dan aku melihat seorang perempuan duduk di atas seekor binatang yang merah ungu, yang penuh tertulis dengan nama-nama hujat. Binatang itu mempunyai tujuh kepala dan sepuluh tanduk.\n4 Dan perempuan itu memakai kain ungu dan kain kirmizi yang dihiasi dengan emas, permata dan mutiara, dan di tangannya ada suatu cawan emas penuh dengan segala kekejian dan kenajisan percabulannya.\n5 Dan pada dahinya tertulis suatu nama, suatu rahasia: “Babel besar, ibu dari wanita-wanita pelacur dan dari kekejian bumi.”\n6 Dan aku melihat perempuan itu mabuk oleh darah orang-orang kudus dan darah saksi-saksi Yesus. Dan ketika aku melihatnya, aku sangat heran.\n7 Lalu kata malaikat itu kepadaku: “Mengapa engkau heran? Aku akan mengatakan kepadamu rahasia perempuan itu dan rahasia binatang yang memikulnya, binatang yang berkepala tujuh dan bertanduk sepuluh itu.\n8 Binatang yang telah kaulihat itu telah ada, dan tidak ada, ia akan muncul dari jurang maut, dan ia menuju kepada kebinasaan. Dan penduduk bumi, yaitu mereka yang namanya tidak tertulis di dalam kitab kehidupan sejak dunia dijadikan, akan heran tercengang, apabila mereka melihat binatang itu, bahwa ia telah ada, dan tidak ada, dan akan datang lagi.\n9 Yang penting di sini ialah akal yang mengandung hikmat: ketujuh kepala itu adalah tujuh gunung, yang di atasnya perempuan itu duduk,\n10 ketujuhnya adalah juga tujuh raja: lima di antaranya sudah jatuh, yang satu ada dan yang lain belum datang, dan jika ia datang, ia akan tinggal seketika saja.\n11 Dan binatang yang pernah ada dan yang sekarang tidak ada itu, ia sendiri adalah raja kedelapan dan namun demikian satu dari ketujuh itu dan ia menuju kepada kebinasaan.\n12 Dan kesepuluh tanduk yang telah kaulihat itu adalah sepuluh raja, yang belum mulai memerintah, tetapi satu jam lamanya mereka akan menerima kuasa sebagai raja, bersama-sama dengan binatang itu.\n13 Mereka seia sekata, kekuatan dan kekuasaan mereka mereka berikan kepada binatang itu.\n14 Mereka akan berperang melawan Anak Domba. Tetapi Anak Domba akan mengalahkan mereka, karena Ia adalah Tuan di atas segala tuan dan Raja di atas segala raja. Mereka bersama-sama dengan Dia juga akan menang, yaitu mereka yang terpanggil, yang telah dipilih dan yang setia.”\n15 Lalu ia berkata kepadaku: “Semua air yang telah kaulihat, di mana wanita pelacur itu duduk, adalah bangsa-bangsa dan rakyat banyak dan kaum dan bahasa.\n16 Dan kesepuluh tanduk yang telah kaulihat itu serta binatang itu akan membenci pelacur itu dan mereka akan membuat dia menjadi sunyi dan telanjang, dan mereka akan memakan dagingnya dan membakarnya dengan api.\n17 Sebab Allah telah menerangi hati mereka untuk melakukan kehendak-Nya dengan seia sekata dan untuk memberikan pemerintahan mereka kepada binatang itu, sampai segala firman Allah telah digenapi.\n18 Dan perempuan yang telah kaulihat itu, adalah kota besar yang memerintah atas raja-raja di bumi.”"
+  },
+  "Revelation 17:5": {
+    ref: "Revelation 17:5",
+    refTB2: "Wahyu 17:5",
+    version: "NKJV",
+    text: "And on her forehead a name was written: MYSTERY, BABYLON THE GREAT, THE MOTHER OF HARLOTS AND OF THE ABOMINATIONS OF THE EARTH.",
+    tb2: "Dan pada dahinya tertulis suatu nama, suatu rahasia: “Babel besar, ibu dari wanita-wanita pelacur dan dari kekejian bumi.”"
   },
   "Revelation 17:8": {
     ref: "Revelation 17:8",
@@ -24230,6 +25602,20 @@ window.BIBLE_VERSES_NKJV = {
     text: "1 After these things I heard a loud voice of a great multitude in heaven, saying, \"Alleluia! Salvation and glory and honor and power belong to the Lord our God!\n2 For true and righteous are His judgments, because He has judged the great harlot who corrupted the earth with her fornication; and He has avenged on her the blood of His servants shed by her.\"\n3 Again they said, \"Alleluia! Her smoke rises up forever and ever!\"\n4 And the twenty-four elders and the four living creatures fell down and worshiped God who sat on the throne, saying, \"Amen! Alleluia!\"\n5 Then a voice came from the throne, saying, \"Praise our God, all you His servants and those who fear Him, both small and great!\"\n6 And I heard, as it were, the voice of a great multitude, as the sound of many waters and as the sound of mighty thunderings, saying, \"Alleluia! For the Lord God Omnipotent reigns!\n7 Let us be glad and rejoice and give Him glory, for the marriage of the Lamb has come, and His wife has made herself ready.\n8 And to her it was granted to be arrayed in fine linen, clean and bright, for the fine linen is the righteous acts of the saints.\n9 Then he said to me, \"Write: 'Blessed are those who are called to the marriage supper of the Lamb!'\" And he said to me, \"These are the true sayings of God.\"\n10 And I fell at his feet to worship him. But he said to me, \"See that you do not do that! I am your fellow servant, and of your brethren who have the testimony of Jesus. Worship God! For the testimony of Jesus is the spirit of prophecy.\"\n11 Now I saw heaven opened, and behold, a white horse. And He who sat on him was called Faithful and True, and in righteousness He judges and makes war.\n12 His eyes were like a flame of fire, and on His head were many crowns. He had a name written that no one knew except Himself.\n13 He was clothed with a robe dipped in blood, and His name is called The Word of God.\n14 And the armies in heaven, clothed in fine linen, white and clean, followed Him on white horses.\n15 Now out of His mouth goes a sharp sword, that with it He should strike the nations. And He Himself will rule them with a rod of iron. He Himself treads the winepress of the fierceness and wrath of Almighty God.\n16 And He has on His robe and on His thigh a name written: KING OF KINGS AND LORD OF LORDS.\n17 Then I saw an angel standing in the sun; and he cried with a loud voice, saying to all the birds that fly in the midst of heaven, \"Come and gather together for the supper of the great God,\n18 that you may eat the flesh of kings, the flesh of captains, the flesh of mighty men, the flesh of horses and of those who sit on them, and the flesh of all people, free and slave, both small and great.\"\n19 And I saw the beast, the kings of the earth, and their armies, gathered together to make war against Him who sat on the horse and against His army.\n20 Then the beast was captured, and with him the false prophet who worked signs in his presence, by which he deceived those who received the mark of the beast and those who worshiped his image. These two were cast alive into the lake of fire burning with brimstone.\n21 And the rest were killed with the sword which proceeded from the mouth of Him who sat on the horse. And all the birds were filled with their flesh.",
     tb2: "1 Kemudian dari pada itu aku mendengar seperti suara yang nyaring dari himpunan besar orang banyak di sorga, katanya: \"Haleluya! Keselamatan dan kemuliaan dan kekuasaan adalah pada Allah kita,\n2 sebab benar dan adil segala penghakiman-Nya, karena Ialah yang telah menghakimi pelacur besar itu, yang merusakkan bumi dengan percabulannya; dan Ialah yang telah membalaskan darah hamba-hamba-Nya atas pelacur itu.\"\n3 Dan untuk kedua kalinya mereka berkata: \"Haleluya! Dan asapnya naik ke atas sampai selama-lamanya.\"\n4 Dan kedua puluh empat tua-tua dan keempat makhluk itu tersungkur dan menyembah Allah yang duduk di atas takhta itu, dan mereka berkata: \"Amin, Haleluya.\"\n5 Maka kedengaranlah suatu suara dari takhta itu: \"Pujilah Allah kita, hai kamu semua hamba-Nya, kamu yang takut akan Dia, baik kecil maupun besar!\"\n6 Lalu aku mendengar seperti suara himpunan besar orang banyak, seperti desau air bah dan seperti deru guruh yang dahsyat, katanya: \"Haleluya! Karena Tuhan, Allah kita, Yang Mahakuasa, telah menjadi raja.\n7 Marilah kita bersukacita dan bersorak-sorai, dan memuliakan Dia! Karena hari perkawinan Anak Domba telah tiba, dan pengantin-Nya telah siap sedia.\n8 Dan kepadanya dikaruniakan supaya memakai kain lenan halus yang berkilau-kilauan dan yang putih bersih!\" (Lenan halus itu adalah perbuatan-perbuatan yang benar dari orang-orang kudus.)\n9 Lalu ia berkata kepadaku: \"Tuliskanlah: Berbahagialah mereka yang diundang ke perjamuan kawin Anak Domba.\" Katanya lagi kepadaku: \"Perkataan ini adalah benar, perkataan-perkataan dari Allah.\"\n10 Maka tersungkurlah aku di depan kakinya untuk menyembah dia, tetapi ia berkata kepadaku: \"Janganlah berbuat demikian! Aku adalah hamba, sama dengan engkau dan saudara-saudaramu, yang memiliki kesaksian Yesus. Sembahlah Allah! Karena kesaksian Yesus adalah roh nubuat.\"\n11 Lalu aku melihat sorga terbuka: sesungguhnya, ada seekor kuda putih; dan Ia yang menungganginya bernama: \"Yang Setia dan Yang Benar\", Ia menghakimi dan berperang dengan adil.\n12 Dan mata-Nya bagaikan nyala api dan di atas kepala-Nya terdapat banyak mahkota dan pada-Nya ada tertulis suatu nama yang tidak diketahui seorang pun, kecuali Ia sendiri.\n13 Dan Ia memakai jubah yang telah dicelup dalam darah dan nama-Nya ialah: \"Firman Allah.\"\n14 Dan semua pasukan yang di sorga mengikuti Dia; mereka menunggang kuda putih dan memakai lenan halus yang putih bersih.\n15 Dan dari mulut-Nya keluarlah sebilah pedang tajam yang akan memukul segala bangsa. Dan Ia akan menggembalakan mereka dengan gada besi dan Ia akan memeras anggur dalam kilangan anggur, yaitu kegeraman murka Allah, Yang Mahakuasa.\n16 Dan pada jubah-Nya dan paha-Nya tertulis suatu nama, yaitu: \"Raja segala raja dan Tuan di atas segala tuan.\"\n17 Lalu aku melihat seorang malaikat berdiri di dalam matahari dan ia berseru dengan suara nyaring kepada semua burung yang terbang di tengah langit, katanya: \"Marilah ke sini dan berkumpullah untuk turut dalam perjamuan Allah, perjamuan yang besar,\n18 supaya kamu makan daging semua raja dan daging semua panglima dan daging semua pahlawan dan daging semua kuda dan daging semua penunggangnya dan daging semua orang, baik yang merdeka maupun hamba, baik yang kecil maupun yang besar.\"\n19 Dan aku melihat binatang itu dan raja-raja di bumi serta tentara-tentara mereka telah berkumpul untuk melakukan peperangan melawan Penunggang kuda itu dan tentara-Nya.\n20 Maka tertangkaplah binatang itu dan bersama-sama dengan dia nabi palsu, yang telah mengadakan tanda-tanda di depan matanya, dan dengan demikian ia menyesatkan mereka yang telah menerima tanda dari binatang itu dan yang telah menyembah patungnya. Keduanya dilemparkan hidup-hidup ke dalam lautan api yang menyala-nyala oleh belerang.\n21 Dan semua orang lain dibunuh dengan pedang, yang keluar dari mulut Penunggang kuda itu; dan semua burung kenyang oleh daging mereka."
   },
+  "Revelation 19:1-3": {
+    ref: "Revelation 19:1–3",
+    refTB2: "Wahyu 19:1–3",
+    version: "NKJV",
+    text: "1 After these things I heard a loud voice of a great multitude in heaven, saying, \"Alleluia! Salvation and glory and honor and power belong to the Lord our God!\n2 For true and righteous are His judgments, because He has judged the great harlot who corrupted the earth with her fornication; and He has avenged on her the blood of His servants shed by her.\"\n3 Again they said, \"Alleluia! Her smoke rises up forever and ever!\"",
+    tb2: "1 Kemudian dari pada itu aku mendengar seperti suara yang nyaring dari himpunan besar orang banyak di sorga, katanya: \"Haleluya! Keselamatan dan kemuliaan dan kekuasaan adalah pada Allah kita,\n2 sebab benar dan adil segala penghakiman-Nya, karena Ialah yang telah menghakimi pelacur besar itu, yang merusakkan bumi dengan percabulannya; dan Ialah yang telah membalaskan darah hamba-hamba-Nya atas pelacur itu.\"\n3 Dan untuk kedua kalinya mereka berkata: \"Haleluya! Dan asapnya naik ke atas sampai selama-lamanya.\""
+  },
+  "Revelation 19:8": {
+    ref: "Revelation 19:8",
+    refTB2: "Wahyu 19:8",
+    version: "NKJV",
+    text: "And to her it was granted to be arrayed in fine linen, clean and bright, for the fine linen is the righteous acts of the saints.",
+    tb2: "Dan kepadanya dikaruniakan supaya memakai kain lenan halus yang berkilau-kilauan dan yang putih bersih!\" (Lenan halus itu adalah perbuatan-perbuatan yang benar dari orang-orang kudus.)"
+  },
   "Revelation 19:13": {
     ref: "Revelation 19:13",
     refTB2: "Wahyu 19:13",
@@ -24243,6 +25629,13 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "Now out of His mouth goes a sharp sword, that with it He should strike the nations. And He Himself will rule them with a rod of iron. He Himself treads the winepress of the fierceness and wrath of Almighty God.",
     tb2: "Dan dari mulut-Nya keluarlah sebilah pedang tajam yang akan memukul segala bangsa. Dan Ia akan menggembalakan mereka dengan gada besi dan Ia akan memeras anggur dalam kilangan anggur, yaitu kegeraman murka Allah, Yang Mahakuasa."
+  },
+  "Revelation 19:15-21": {
+    ref: "Revelation 19:15–21",
+    refTB2: "Wahyu 19:15–21",
+    version: "NKJV",
+    text: "15 Now out of His mouth goes a sharp sword, that with it He should strike the nations. And He Himself will rule them with a rod of iron. He Himself treads the winepress of the fierceness and wrath of Almighty God.\n16 And He has on His robe and on His thigh a name written: KING OF KINGS AND LORD OF LORDS.\n17 Then I saw an angel standing in the sun; and he cried with a loud voice, saying to all the birds that fly in the midst of heaven, \"Come and gather together for the supper of the great God,\n18 that you may eat the flesh of kings, the flesh of captains, the flesh of mighty men, the flesh of horses and of those who sit on them, and the flesh of all people, free and slave, both small and great.\"\n19 And I saw the beast, the kings of the earth, and their armies, gathered together to make war against Him who sat on the horse and against His army.\n20 Then the beast was captured, and with him the false prophet who worked signs in his presence, by which he deceived those who received the mark of the beast and those who worshiped his image. These two were cast alive into the lake of fire burning with brimstone.\n21 And the rest were killed with the sword which proceeded from the mouth of Him who sat on the horse. And all the birds were filled with their flesh.",
+    tb2: "15 Dan dari mulut-Nya keluarlah sebilah pedang tajam yang akan memukul segala bangsa. Dan Ia akan menggembalakan mereka dengan gada besi dan Ia akan memeras anggur dalam kilangan anggur, yaitu kegeraman murka Allah, Yang Mahakuasa.\n16 Dan pada jubah-Nya dan paha-Nya tertulis suatu nama, yaitu: \"Raja segala raja dan Tuan di atas segala tuan.\"\n17 Lalu aku melihat seorang malaikat berdiri di dalam matahari dan ia berseru dengan suara nyaring kepada semua burung yang terbang di tengah langit, katanya: \"Marilah ke sini dan berkumpullah untuk turut dalam perjamuan Allah, perjamuan yang besar,\n18 supaya kamu makan daging semua raja dan daging semua panglima dan daging semua pahlawan dan daging semua kuda dan daging semua penunggangnya dan daging semua orang, baik yang merdeka maupun hamba, baik yang kecil maupun yang besar.\"\n19 Dan aku melihat binatang itu dan raja-raja di bumi serta tentara-tentara mereka telah berkumpul untuk melakukan peperangan melawan Penunggang kuda itu dan tentara-Nya.\n20 Maka tertangkaplah binatang itu dan bersama-sama dengan dia nabi palsu, yang telah mengadakan tanda-tanda di depan matanya, dan dengan demikian ia menyesatkan mereka yang telah menerima tanda dari binatang itu dan yang telah menyembah patungnya. Keduanya dilemparkan hidup-hidup ke dalam lautan api yang menyala-nyala oleh belerang.\n21 Dan semua orang lain dibunuh dengan pedang, yang keluar dari mulut Penunggang kuda itu; dan semua burung kenyang oleh daging mereka."
   },
   "Revelation 19:20": {
     ref: "Revelation 19:20",
@@ -24285,6 +25678,13 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "He laid hold of the dragon, that serpent of old, who is the Devil and Satan, and bound him for a thousand years;",
     tb2: "ia menangkap naga, si ular tua itu, yaitu Iblis dan Satan. Dan ia mengikatnya seribu tahun lamanya,"
+  },
+  "Revelation 20:2-3": {
+    ref: "Revelation 20:2–3",
+    refTB2: "Wahyu 20:2–3",
+    version: "NKJV",
+    text: "2 He laid hold of the dragon, that serpent of old, who is the Devil and Satan, and bound him for a thousand years;\n3 and he cast him into the bottomless pit, and shut him up, and set a seal on him, so that he should deceive the nations no more till the thousand years were finished. But after these things he must be released for a little while.",
+    tb2: "2 ia menangkap naga, si ular tua itu, yaitu Iblis dan Satan. Dan ia mengikatnya seribu tahun lamanya,\n3 lalu melemparkannya ke dalam jurang maut, dan menutup jurang maut itu dan memeteraikannya di atasnya, supaya ia jangan lagi menyesatkan bangsa-bangsa, sebelum berakhir masa seribu tahun itu; kemudian dari pada itu ia akan dilepaskan untuk sedikit waktu lamanya."
   },
   "Revelation 20:3": {
     ref: "Revelation 20:3",
@@ -24537,6 +25937,13 @@ window.BIBLE_VERSES_NKJV = {
     version: "NKJV",
     text: "“I, Jesus, have sent My angel to testify to you these things in the churches. I am the Root and the Offspring of David, the Bright and Morning Star.”",
     tb2: "“Aku, Yesus, telah mengutus malaikat-Ku untuk memberi kesaksian tentang semuanya ini kepadamu bagi jemaat-jemaat. Aku adalah tunas, yaitu keturunan Daud, bintang timur yang gilang-gemilang.”"
+  },
+  "Revelation 22:16-17": {
+    ref: "Revelation 22:16–17",
+    refTB2: "Wahyu 22:16–17",
+    version: "NKJV",
+    text: "16 “I, Jesus, have sent My angel to testify to you these things in the churches. I am the Root and the Offspring of David, the Bright and Morning Star.”\n17 And the Spirit and the bride say, \"Come!\" And let him who hears say, \"Come!\" And let him who thirsts come. Whoever desires, let him take the water of life freely.",
+    tb2: "16 “Aku, Yesus, telah mengutus malaikat-Ku untuk memberi kesaksian tentang semuanya ini kepadamu bagi jemaat-jemaat. Aku adalah tunas, yaitu keturunan Daud, bintang timur yang gilang-gemilang.”\n17 Roh dan pengantin perempuan itu berkata: \"Marilah!\" Dan barangsiapa yang mendengarnya, hendaklah ia berkata: \"Marilah!\" Dan barangsiapa yang haus, hendaklah ia datang, dan barangsiapa yang mau, hendaklah ia mengambil air kehidupan dengan cuma-cuma!"
   },
   "Revelation 22:18": {
     ref: "Revelation 22:18",
