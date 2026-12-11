@@ -1,8 +1,8 @@
 /* ==========================================================================
-   Life-Study Review Guides — design system
+   Ministry Review Guides — design system
    One accent, light + dark (follows the device), reading-first.
    Components: bar · page-head · recap · cards · flow · figure · table ·
-               callout · questions · pager · toc/search · verse sheet
+               callout · questions · pager · toc/search/toc-group · verse sheet
    ========================================================================== */
 
 :root {
@@ -101,7 +101,8 @@ a { color: var(--accent); }
 figcaption,
 .recap h2,
 .pager small,
-.keyverses > span {
+.keyverses > span,
+.toc-group-head {
   font-family: var(--font-sans);
   font-size: 0.72rem;
   font-weight: 700;
@@ -496,6 +497,10 @@ p.callout { font-weight: 700; color: var(--heading); text-align: center; border-
 .toc a:hover .toc-title { color: var(--accent); }
 .toc-num { flex: none; min-width: 2.2rem; font: 600 0.85rem var(--font-sans); color: var(--accent); font-variant-numeric: tabular-nums; }
 .toc-meta { margin-left: auto; flex: none; font: 0.8rem var(--font-sans); color: var(--muted); }
+
+/* Library index: one group per collection (Life-Study, CWWN) */
+.toc-group { margin: 0 0 2rem; }
+.toc-group-head { margin: 0 0 0.6rem; }
 
 .empty { display: none; padding: 2rem 0; text-align: center; color: var(--muted); }
 
