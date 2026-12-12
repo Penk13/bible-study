@@ -44,7 +44,7 @@ BibleStudy/
 │   └── index-filter.js               # Live search for index pages (one or more lists)
 ├── life-study-of-exodus/             # Matches Penk13/WebToEpub results/life-study-of-exodus
 │   ├── index.html                    # Searchable message directory
-│   └── 001-…html – 060-…html         # One page per message
+│   └── 001-…html – 070-…html         # One page per message
 ├── life-study-of-romans/             # 001–069
 ├── life-study-of-hebrews/            # 001–069
 └── cwwn-set-1-vol-NN/                # CWWN volumes, added as chapters are written
