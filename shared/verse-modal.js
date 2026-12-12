@@ -179,7 +179,7 @@
             <button type="button" class="verse-tab" data-lang="nkjv" aria-pressed="true" title="New King James Version">NKJV</button>
             <button type="button" class="verse-tab" data-lang="tb2" aria-pressed="false" title="Terjemahan Baru Edisi 2">TB2</button>
           </span>
-          <button type="button" class="verse-modal-close" id="verse-modal-close-btn" aria-label="Close">✕</button>
+          <button type="button" class="verse-modal-close" id="verse-modal-close-btn">Close</button>
         </header>
         <div class="verse-modal-body" id="verse-modal-body" aria-live="polite"></div>
       </div>
@@ -432,11 +432,7 @@
         renderStreamItem(item, idx);
       };
 
-      const toggleIcon = el("span", { className: "verse-stream-toggle", textContent: "▸" });
-      toggleIcon.setAttribute("aria-hidden", "true");
-
       const headChildren = [
-        toggleIcon,
         el("span", { className: "verse-stream-num", textContent: numText }),
         el("span", { className: "verse-stream-ref", textContent: formatStreamHeading(data, refKey, itemLang) })
       ];

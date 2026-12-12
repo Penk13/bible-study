@@ -12,12 +12,12 @@ recap         Rapid recall — 3–5 bullets
 section × 2–4 h2 · p · one component
 reflect       3–5 questions, each opens to an answer
 verses-stream Scriptures in original message order — every cited ref, in order
-pager         ← Previous      Next →
+pager         Previous        Next
 ```
 
 Every section above is required on every message page, `verses-stream` included (rules: [TEMPLATE.md › Scripture list rules](TEMPLATE.md#scripture-list-rules-verses-stream)).
 
-- **Message outline:** the main points of the message in its own order, taken from its headings (I, II, III). If the message has no headings, list its main movements in order. 3–7 short items; no sub-points. Pages written before this rule (Exodus, Romans, Hebrews) have no outline and are left as they are.
+- **Message outline:** the main points of the message in its own order, taken from its headings (I, II, III). If the message has no headings, list its main movements in order. 3–7 short items; no sub-points.
 
 ## Full page
 
@@ -100,8 +100,8 @@ Every section above is required on every message page, `verses-stream` included 
     </section>
 
     <nav class="pager" aria-label="Messages">
-      <a class="prev" href="{{PREV}}.html"><small>← Previous</small>{{PREV_NNN}} · {{PREV_TITLE}}</a>
-      <a class="next" href="{{NEXT}}.html"><small>Next →</small>{{NEXT_NNN}} · {{NEXT_TITLE}}</a>
+      <a class="prev" href="{{PREV}}.html"><small>Previous</small>{{PREV_NNN}} · {{PREV_TITLE}}</a>
+      <a class="next" href="{{NEXT}}.html"><small>Next</small>{{NEXT_NNN}} · {{NEXT_TITLE}}</a>
     </nav>
   </main>
 

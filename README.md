@@ -7,10 +7,10 @@ A visual, concise review companion for the ministry of Witness Lee and Watchman 
 
 **Live site:** https://bible-study.penk13.workers.dev
 
-## 🔗 Canonical Naming Standard
+## Canonical Naming Standard
 
 All book and volume folders and page file names strictly follow the structure from:
-👉 [https://github.com/Penk13/WebToEpub/tree/main/results](https://github.com/Penk13/WebToEpub/tree/main/results)
+[https://github.com/Penk13/WebToEpub/tree/main/results](https://github.com/Penk13/WebToEpub/tree/main/results)
 
 - **Folder:** Matches the folder name under `results/` (e.g. `life-study-of-romans`, `cwwn-set-1-vol-01`).
 - **Page name:** Matches the `.epub` filename, replacing `.epub` with `.html` (e.g. `001-A-Foreword.epub` → `001-A-Foreword.html`).

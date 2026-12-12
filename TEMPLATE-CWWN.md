@@ -14,7 +14,7 @@ recap           Rapid recall — 3–5 bullets
 section × 2–6   h2 · p · one component
 reflect         Examine and practice — 3–5 questions, each opens to an answer
 verses-stream   Scriptures in chapter order — every cited ref, in order
-pager           ← Previous      Next →
+pager           Previous        Next
 ```
 
 - **Every file gets a page**, prefaces, forewords and appendices included. A short item (a one-page preface) may have one section with a single card and 3 questions, but keeps every block above except key verses.
@@ -104,8 +104,8 @@ pager           ← Previous      Next →
     </section>
 
     <nav class="pager" aria-label="Chapters">
-      <a class="prev" href="{{PREV}}.html"><small>← Previous</small>{{PREV_NNN}} · {{PREV_TITLE}}</a>
-      <a class="next" href="{{NEXT}}.html"><small>Next →</small>{{NEXT_NNN}} · {{NEXT_TITLE}}</a>
+      <a class="prev" href="{{PREV}}.html"><small>Previous</small>{{PREV_NNN}} · {{PREV_TITLE}}</a>
+      <a class="next" href="{{NEXT}}.html"><small>Next</small>{{NEXT_NNN}} · {{NEXT_TITLE}}</a>
     </nav>
   </main>
 

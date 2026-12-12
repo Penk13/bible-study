@@ -225,32 +225,14 @@ figcaption,
 .card.key { background: var(--accent-soft); border-color: var(--accent-line); }
 .card.key .card-label { color: var(--accent); }
 .card-label { display: block; margin-bottom: 0.4rem; }
-.card-icon { display: block; font-size: 1.6rem; line-height: 1; margin-bottom: 0.6rem; }
 .card p:last-child, .card ul:last-child { margin-bottom: 0; }
 .card ul { margin-top: 0.5rem; }
 
-/* Two cards joined by an arrow: shadow → reality, before → after */
-.cards.pair { grid-template-columns: 1fr; gap: 2rem; }
-.cards.pair > .card + .card { position: relative; }
-.cards.pair > .card + .card::before {
-  content: "↓";
-  position: absolute;
-  top: -1.75rem;
-  left: 50%;
-  transform: translateX(-50%);
-  color: var(--accent);
-  font-family: var(--font-sans);
-  font-weight: 700;
-}
+/* Two cards side by side: shadow and reality, before and after */
+.cards.pair { grid-template-columns: 1fr; }
 
 @media (min-width: 640px) {
-  .cards.pair { grid-template-columns: 1fr 1fr; gap: 2.25rem; }
-  .cards.pair > .card + .card::before {
-    content: "→";
-    top: 50%;
-    left: -1.5rem;
-    transform: translate(-50%, -50%);
-  }
+  .cards.pair { grid-template-columns: 1fr 1fr; }
 }
 
 /* ---------- Figure + flow (journeys, stages, progressions) ---------- */
@@ -391,7 +373,7 @@ p.callout { font-weight: 700; color: var(--heading); text-align: center; border-
 
 .q summary {
   display: grid;
-  grid-template-columns: auto 1fr auto;
+  grid-template-columns: auto 1fr;
   column-gap: 0.75rem;
   padding: 1rem 1.1rem;
   cursor: pointer;
@@ -407,19 +389,8 @@ p.callout { font-weight: 700; color: var(--heading); text-align: center; border-
   color: var(--accent);
 }
 
-.q summary::after {
-  content: "+";
-  grid-row: 1;
-  grid-column: 3;
-  font: 400 1.4rem/1.1 var(--font-sans);
-  color: var(--muted);
-  transition: transform 150ms ease;
-}
-
-.q[open] summary::after { transform: rotate(45deg); }
-
 .q-text { grid-column: 2; font-size: 1rem; font-weight: 700; color: var(--heading); line-height: 1.45; }
-.q-hint { grid-column: 2 / 4; margin-top: 0.35rem; font-size: 0.92rem; color: var(--muted); line-height: 1.5; }
+.q-hint { grid-column: 2; margin-top: 0.35rem; font-size: 0.92rem; color: var(--muted); line-height: 1.5; }
 
 .answer {
   margin: 0 1.1rem 1.1rem;
@@ -563,13 +534,13 @@ p.callout { font-weight: 700; color: var(--heading); text-align: center; border-
 .verse-modal-book { flex: 1; font-size: 1.2rem; font-weight: 700; color: var(--heading); }
 
 .verse-modal-close {
-  width: 36px;
-  height: 36px;
+  min-height: 36px;
+  padding: 0 0.9rem;
   border: 0;
-  border-radius: 50%;
+  border-radius: 999px;
   background: var(--surface-2);
   color: var(--muted);
-  font-size: 1rem;
+  font: 600 0.85rem/1 var(--font-sans);
   cursor: pointer;
 }
 
@@ -679,20 +650,6 @@ p.callout { font-weight: 700; color: var(--heading); text-align: center; border-
 .verse-stream-head:hover { background: var(--surface-2); }
 .verse-stream-item.is-open > .verse-stream-head { margin-bottom: 0.2rem; }
 
-.verse-stream-toggle {
-  flex: none;
-  width: 0.9rem;
-  text-align: center;
-  font-size: 0.78rem;
-  color: var(--muted);
-  transition: transform 150ms ease, color 150ms ease;
-}
-
-.verse-stream-item.is-open .verse-stream-toggle {
-  transform: rotate(90deg);
-  color: var(--accent);
-}
-
 .verse-stream-num {
   flex: none;
   font-size: 0.75rem;
@@ -786,7 +743,7 @@ p.callout { font-weight: 700; color: var(--heading); text-align: center; border-
 }
 
 @media print {
-  .bar, .pager, .search, #reading-progress, .verses-toolbar .verse-tabs, .verse-stream-flip, .verse-stream-toggle { display: none; }
+  .bar, .pager, .search, #reading-progress, .verses-toolbar .verse-tabs, .verse-stream-flip { display: none; }
   .verses-toolbar { position: static; }
   .q .answer, .verse-stream-item:not(.is-open) > .verse-stream-body { display: block; }
 }

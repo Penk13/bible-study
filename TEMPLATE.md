@@ -43,7 +43,7 @@ Required. One `<li data-ref>` per Scripture citation in the original bibleread.o
 
 ### Cards — contrasts, sets of 2–4 items
 
-Use for law vs. grace, three aspects, items of furniture. Add `key` to the card that is the point (usually the positive or New Testament side). Label, icon and list are optional.
+Use for law vs. grace, three aspects, items of furniture. Add `key` to the card that is the point (usually the positive or New Testament side). Label and list are optional. No emoji, icons or images anywhere: pages are pure text.
 
 ```html
 <div class="cards">
@@ -62,25 +62,22 @@ Use for law vs. grace, three aspects, items of furniture. Add `key` to the card 
 
 ```html
 <div class="card">
-  <span class="card-icon" aria-hidden="true">💡</span>
   <h4>Light</h4>
   <p>Dispels inward darkness.</p>
 </div>
 ```
 
-### Pair — type → reality, before → after
+### Pair — type and reality, before and after
 
-Same as cards, plus `pair`: exactly two cards joined by an arrow (↓ on phones, → on wider screens).
+Same as cards, plus `pair`: exactly two cards, stacked on phones and side by side on wider screens.
 
 ```html
 <div class="cards pair">
   <div class="card">
-    <span class="card-icon" aria-hidden="true">🐑</span>
     <h4>The Passover Lamb</h4>
     <p>Slain and eaten in Egypt.</p>
   </div>
   <div class="card key">
-    <span class="card-icon" aria-hidden="true">✝️</span>
     <h4>Christ Our Passover</h4>
     <p>The Lamb of God (<button type="button" class="verse-ref" data-ref="John 1:29">John 1:29</button>).</p>
   </div>
@@ -89,7 +86,7 @@ Same as cards, plus `pair`: exactly two cards joined by an arrow (↓ on phones,
 
 ### Flow — journeys, stages, progressions
 
-A numbered timeline inside a figure. Each step: a title, an optional `shift` (from → to), and an optional `via` line (what causes the move). Don't number the titles; the dots do it.
+A numbered timeline inside a figure. Each step: a title, an optional `shift` (from, to), and an optional `via` line (what causes the move). Don't number the titles; the dots do it.
 
 ```html
 <figure class="figure">
@@ -97,7 +94,7 @@ A numbered timeline inside a figure. Each step: a title, an optional `shift` (fr
   <ol class="flow">
     <li>
       <h4>Out of Egypt <button type="button" class="verse-ref" data-ref="Hebrews 1:3">Heb. 1:3</button></h4>
-      <p class="shift"><span>Slavery in Egypt</span><span class="arrow" aria-hidden="true">→</span><span>Initial Salvation</span></p>
+      <p class="shift"><span>Slavery in Egypt</span><span class="arrow">to</span><span>Initial Salvation</span></p>
       <p class="via"><strong>Passover &amp; Red Sea</strong> — Purification of sins</p>
     </li>
   </ol>
