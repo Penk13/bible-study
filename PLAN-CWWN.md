@@ -2,7 +2,7 @@
 
 The site grows from a Life-Study-only site into a home for several collections. CWWN (Set 1) is the second collection.
 
-Status: vols 1, 4 and 5 complete; next: vol 2, 3, 12–14. Source confirmed (see [Source & volumes](#source--volumes)).
+Status: vols 1, 2, 4 and 5 complete; next: vol 3, 12–14. Source confirmed (see [Source & volumes](#source--volumes)).
 
 ## Decisions
 
